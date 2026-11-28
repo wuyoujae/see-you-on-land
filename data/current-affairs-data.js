@@ -237376,7 +237376,574 @@ window.CURRENT_AFFAIRS_DATA = {
           "duration": 54.6
         }
       ]
+    },
+    {
+      "date": "2026-11-29",
+      "keyword": "艾森科特",
+      "keywords": [
+        {
+          "name": "艾森科特",
+          "count": 4
+        },
+        {
+          "name": "内塔尼亚胡",
+          "count": 3
+        },
+        {
+          "name": "任联合政府总",
+          "count": 2
+        },
+        {
+          "name": "先出任联合政",
+          "count": 2
+        },
+        {
+          "name": "出任联合政府",
+          "count": 2
+        },
+        {
+          "name": "愿让艾森科特",
+          "count": 2
+        },
+        {
+          "name": "森科特先出任",
+          "count": 2
+        },
+        {
+          "name": "特先出任联合",
+          "count": 2
+        }
+      ],
+      "articles": [
+        {
+          "id": "46b952a44d0ee9",
+          "source": "新华社",
+          "title": "内塔尼亚胡称愿让艾森科特先出任联合政府总理",
+          "url": "https://www.news.cn/world/20261129/b1d57fbf4a2c4ff894d52306277bf21b/c.html",
+          "date": "2026-11-29",
+          "keyword": "艾森科特"
+        },
+        {
+          "id": "2cd5d9ca16153c",
+          "source": "新华社",
+          "title": "内塔尼亚胡：愿让艾森科特先出任联合政府总理",
+          "url": "https://www.news.cn/20261129/459ff614bd57458aae1389e966dd07eb/c.html",
+          "date": "2026-11-29",
+          "keyword": "艾森科特"
+        },
+        {
+          "id": "9573967181f9e1",
+          "source": "新华社",
+          "title": "艾森科特回应“轮值总理”提议 邀内塔尼亚胡面谈",
+          "url": "https://www.news.cn/20261129/956dadc55ccc47b79e228b074dfd4a0a/c.html",
+          "date": "2026-11-29",
+          "keyword": "艾森科特"
+        },
+        {
+          "id": "7ee7c7006320d8",
+          "source": "新华社",
+          "title": "艾森科特邀其面谈",
+          "url": "https://www.news.cn/world/20261129/464b3744585b41f2b77daaf34fe15c96/c.html",
+          "date": "2026-11-29",
+          "keyword": "艾森科特"
+        },
+        {
+          "id": "5b2c2b6e1e506f",
+          "source": "人民日报",
+          "title": "2026中国—巴西文明交流互鉴论坛举行",
+          "url": "https://paper.people.com.cn/rmrb/pc/content/202611/29/content_30193710.html",
+          "date": "2026-11-29",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "2ec732076a3f25",
+          "source": "人民日报",
+          "title": "“合作是深圳的力量之源”",
+          "url": "https://paper.people.com.cn/rmrb/pc/content/202611/29/content_30193703.html",
+          "date": "2026-11-29",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "786c0a680aa058",
+          "source": "人民日报",
+          "title": "“深化湾区合作 共促亚太发展”学术研讨会举办",
+          "url": "https://paper.people.com.cn/rmrb/pc/content/202611/29/content_30193709.html",
+          "date": "2026-11-29",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "c797a434d89dbe",
+          "source": "人民日报",
+          "title": "一场深刻变革背后的绿色动能（经济新方位·八大重点任务看落实）",
+          "url": "https://paper.people.com.cn/rmrb/pc/content/202611/29/content_30193711.html",
+          "date": "2026-11-29",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "352fd6c53c6b01",
+          "source": "人民日报",
+          "title": "中国为全球贡献“发展红利”（国际论坛·读懂中国·读懂中国式现代化）",
+          "url": "https://paper.people.com.cn/rmrb/pc/content/202611/29/content_30193704.html",
+          "date": "2026-11-29",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "31ebf622852d73",
+          "source": "人民日报",
+          "title": "为互联网发展与治理提供中国方案",
+          "url": "https://paper.people.com.cn/rmrb/pc/content/202611/29/content_30193707.html",
+          "date": "2026-11-29",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "99a68c3bbfeb09",
+          "source": "人民日报",
+          "title": "促进志愿服务事业持续健康发展",
+          "url": "https://paper.people.com.cn/rmrb/pc/content/202611/29/content_30193721.html",
+          "date": "2026-11-29",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "74072b72963d29",
+          "source": "人民日报",
+          "title": "全国人大常委会副委员长彭清华率团访问意大利",
+          "url": "https://paper.people.com.cn/rmrb/pc/content/202611/29/content_30193708.html",
+          "date": "2026-11-29",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "c72b9e8c57cedb",
+          "source": "人民日报",
+          "title": "共绘发展合作新图景",
+          "url": "https://paper.people.com.cn/rmrb/pc/content/202611/29/content_30193706.html",
+          "date": "2026-11-29",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "b8d146382f49a7",
+          "source": "人民日报",
+          "title": "减排交易，电站增收有新路",
+          "url": "https://paper.people.com.cn/rmrb/pc/content/202611/29/content_30193713.html",
+          "date": "2026-11-29",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "3711dfafe90759",
+          "source": "人民日报",
+          "title": "前10月全国社会物流总额同比增长4.8%",
+          "url": "https://paper.people.com.cn/rmrb/pc/content/202611/29/content_30193701.html",
+          "date": "2026-11-29",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "4e396429f096da",
+          "source": "人民日报",
+          "title": "匠心护非遗 文脉续新篇",
+          "url": "https://paper.people.com.cn/rmrb/pc/content/202611/29/content_30193696.html",
+          "date": "2026-11-29",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "505ce98e671b35",
+          "source": "人民日报",
+          "title": "国有可移动革命文物达151万余件/套",
+          "url": "https://paper.people.com.cn/rmrb/pc/content/202611/29/content_30193702.html",
+          "date": "2026-11-29",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "2c6218509443c9",
+          "source": "人民日报",
+          "title": "大额存单个人认购起点降为十万元（政策速递）",
+          "url": "https://paper.people.com.cn/rmrb/pc/content/202611/29/content_30193714.html",
+          "date": "2026-11-29",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "511f78b3d71304",
+          "source": "人民日报",
+          "title": "宁波不断塑造外贸发展新优势",
+          "url": "https://paper.people.com.cn/rmrb/pc/content/202611/29/content_30193699.html",
+          "date": "2026-11-29",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "a6bad5160f4dc1",
+          "source": "人民日报",
+          "title": "巡河日记里的绿水青山",
+          "url": "https://paper.people.com.cn/rmrb/pc/content/202611/29/content_30193719.html",
+          "date": "2026-11-29",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "0f72367a18ad1e",
+          "source": "人民日报",
+          "title": "广东奋力构筑文化创新高地",
+          "url": "https://paper.people.com.cn/rmrb/pc/content/202611/29/content_30193697.html",
+          "date": "2026-11-29",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "6f0c09d5a920a6",
+          "source": "人民日报",
+          "title": "持续创新，绿电应用再扩大",
+          "url": "https://paper.people.com.cn/rmrb/pc/content/202611/29/content_30193712.html",
+          "date": "2026-11-29",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "1783bfa3428e25",
+          "source": "人民日报",
+          "title": "新房子 好日子",
+          "url": "https://paper.people.com.cn/rmrb/pc/content/202611/29/content_30193720.html",
+          "date": "2026-11-29",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "119b3703b79bc2",
+          "source": "人民日报",
+          "title": "海南打造新时代对外开放重要门户（活力中国调研行）",
+          "url": "https://paper.people.com.cn/rmrb/pc/content/202611/29/content_30193698.html",
+          "date": "2026-11-29",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "470a37e4728417",
+          "source": "人民日报",
+          "title": "盾构机“江海号”穿越长江",
+          "url": "https://paper.people.com.cn/rmrb/pc/content/202611/29/content_30193715.html",
+          "date": "2026-11-29",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "07f90dcfd41da5",
+          "source": "人民日报",
+          "title": "神舟二十三号和神舟二十四号航天员完成在轨交接",
+          "url": "https://paper.people.com.cn/rmrb/pc/content/202611/29/content_30193716.html",
+          "date": "2026-11-29",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "0dfe789ed548a6",
+          "source": "人民日报",
+          "title": "铁凝副委员长率全国人大代表团访问柬埔寨",
+          "url": "https://paper.people.com.cn/rmrb/pc/content/202611/29/content_30193705.html",
+          "date": "2026-11-29",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "369ad60d3c75c4",
+          "source": "光明日报",
+          "title": "“退件清单”管住窗口微权力",
+          "url": "https://epaper.gmw.cn/gmrb/html/content/202611/29/content_31572.html",
+          "date": "2026-11-29",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "4a899ff338530a",
+          "source": "光明日报",
+          "title": "“重庆村T”走起来",
+          "url": "https://epaper.gmw.cn/gmrb/html/content/202611/29/content_31561.html",
+          "date": "2026-11-29",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "f952bddf7af301",
+          "source": "光明日报",
+          "title": "《考古学报》创刊90周年",
+          "url": "https://epaper.gmw.cn/gmrb/html/content/202611/29/content_31559.html",
+          "date": "2026-11-29",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "01187731cf0777",
+          "source": "光明日报",
+          "title": "【人与自然和谐相处的温暖瞬间】“黑鹳01”回来了！",
+          "url": "https://epaper.gmw.cn/gmrb/html/content/202611/29/content_31576.html",
+          "date": "2026-11-29",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "3b8582bf3345d6",
+          "source": "光明日报",
+          "title": "【人民需要这样的科学家43】飞鸟为知己 山河作书案",
+          "url": "https://epaper.gmw.cn/gmrb/html/content/202611/29/content_31573.html",
+          "date": "2026-11-29",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "4bc604e9019e74",
+          "source": "光明日报",
+          "title": "【体育大看台】这种铁血与豪迈，何时归来？",
+          "url": "https://epaper.gmw.cn/gmrb/html/content/202611/29/content_31578.html",
+          "date": "2026-11-29",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "e811dcde1085dd",
+          "source": "光明日报",
+          "title": "【大美中国】赏花",
+          "url": "https://epaper.gmw.cn/gmrb/html/content/202611/29/content_31575.html",
+          "date": "2026-11-29",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "4c0781f28c35c9",
+          "source": "光明日报",
+          "title": "【我在现场】跨省借书不用跑",
+          "url": "https://epaper.gmw.cn/gmrb/html/content/202611/29/content_31577.html",
+          "date": "2026-11-29",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "6c4383e96e8cbb",
+          "source": "光明日报",
+          "title": "上海海关深化再制造产品进口试点",
+          "url": "https://epaper.gmw.cn/gmrb/html/content/202611/29/content_31568.html",
+          "date": "2026-11-29",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "72722a00900d61",
+          "source": "光明日报",
+          "title": "世界最高输电铁塔完成首次检修",
+          "url": "https://epaper.gmw.cn/gmrb/html/content/202611/29/content_31566.html",
+          "date": "2026-11-29",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "b06a040f7db4a8",
+          "source": "光明日报",
+          "title": "中国科技伦理学会成立",
+          "url": "https://epaper.gmw.cn/gmrb/html/content/202611/29/content_31562.html",
+          "date": "2026-11-29",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "78876f69594e1e",
+          "source": "光明日报",
+          "title": "依托航展平台 助推产业发展",
+          "url": "https://epaper.gmw.cn/gmrb/html/content/202611/29/content_31580.html",
+          "date": "2026-11-29",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "c44d4cbd6f4c51",
+          "source": "光明日报",
+          "title": "做强再制造产业集群",
+          "url": "https://epaper.gmw.cn/gmrb/html/content/202611/29/content_31585.html",
+          "date": "2026-11-29",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "b2a6c52e0fb6b0",
+          "source": "光明日报",
+          "title": "全国首部促进文商旅融合发展的省级地方性法规在天津发布",
+          "url": "https://epaper.gmw.cn/gmrb/html/content/202611/29/content_31584.html",
+          "date": "2026-11-29",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "b6f3d0e34c18fe",
+          "source": "光明日报",
+          "title": "共享校服暖民心",
+          "url": "https://epaper.gmw.cn/gmrb/html/content/202611/29/content_31582.html",
+          "date": "2026-11-29",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "db77cff9659b15",
+          "source": "光明日报",
+          "title": "冬日雪峰迎客来",
+          "url": "https://epaper.gmw.cn/gmrb/html/content/202611/29/content_31583.html",
+          "date": "2026-11-29",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "471a5438066e74",
+          "source": "光明日报",
+          "title": "天津地铁8号线及延伸线开通初期运营",
+          "url": "https://epaper.gmw.cn/gmrb/html/content/202611/29/content_31570.html",
+          "date": "2026-11-29",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "d8d4a00c046fb6",
+          "source": "光明日报",
+          "title": "小阵地“融”出大幸福",
+          "url": "https://epaper.gmw.cn/gmrb/html/content/202611/29/content_31586.html",
+          "date": "2026-11-29",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "b3d8eb698552fe",
+          "source": "光明日报",
+          "title": "总额平稳增长 需求向新升级",
+          "url": "https://epaper.gmw.cn/gmrb/html/content/202611/29/content_31574.html",
+          "date": "2026-11-29",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "3dcc12e7523037",
+          "source": "光明日报",
+          "title": "我国近半数成年公民具备初级及以上人工智能素养",
+          "url": "https://epaper.gmw.cn/gmrb/html/content/202611/29/content_31558.html",
+          "date": "2026-11-29",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "823c18a2f374f2",
+          "source": "光明日报",
+          "title": "技术启智 思政铸魂 塑造卓越化学师范生培养新格局",
+          "url": "https://epaper.gmw.cn/gmrb/html/content/202611/29/content_31563.html",
+          "date": "2026-11-29",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "ceaa6968436cfc",
+          "source": "光明日报",
+          "title": "提升城市品质 做优文旅服务",
+          "url": "https://epaper.gmw.cn/gmrb/html/content/202611/29/content_31581.html",
+          "date": "2026-11-29",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "615da0559652e7",
+          "source": "光明日报",
+          "title": "智慧监管助力生态保护",
+          "url": "https://epaper.gmw.cn/gmrb/html/content/202611/29/content_31571.html",
+          "date": "2026-11-29",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "d13e53cd4cb4d9",
+          "source": "光明日报",
+          "title": "校园体育节 健体润童心",
+          "url": "https://epaper.gmw.cn/gmrb/html/content/202611/29/content_31560.html",
+          "date": "2026-11-29",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "d761fd5cda147c",
+          "source": "光明日报",
+          "title": "用心用情绘就善治画卷",
+          "url": "https://epaper.gmw.cn/gmrb/html/content/202611/29/content_31569.html",
+          "date": "2026-11-29",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "603336fab4e1e6",
+          "source": "光明日报",
+          "title": "西气东输二三线北疆首个零散气上载项目投产",
+          "url": "https://epaper.gmw.cn/gmrb/html/content/202611/29/content_31565.html",
+          "date": "2026-11-29",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "818c87a5bf8f81",
+          "source": "光明日报",
+          "title": "让游客畅享“黔途”",
+          "url": "https://epaper.gmw.cn/gmrb/html/content/202611/29/content_31564.html",
+          "date": "2026-11-29",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "2423b771b1af62",
+          "source": "光明日报",
+          "title": "雪地龙舟划进“中国雪乡”",
+          "url": "https://epaper.gmw.cn/gmrb/html/content/202611/29/content_31567.html",
+          "date": "2026-11-29",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "3a182b9804e609",
+          "source": "光明日报",
+          "title": "青海共和盆地发现南方猛犸象完整头骨化石",
+          "url": "https://epaper.gmw.cn/gmrb/html/content/202611/29/content_31557.html",
+          "date": "2026-11-29",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "70c079155e8020",
+          "source": "新华社",
+          "title": "中国队历史首次晋级世界棒球12强赛",
+          "url": "https://www.news.cn/20261129/21b2e6a5088e4088a9ad7bc812aa25fc/c.html",
+          "date": "2026-11-29",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "3d0b75ac161e56",
+          "source": "新华社",
+          "title": "八国外长呼吁巴勒斯坦于2027年第一季度举行选举",
+          "url": "https://www.news.cn/20261129/813ed51aff654c6aa3e85c1c78ead792/c.html",
+          "date": "2026-11-29",
+          "keyword": "综合时政"
+        }
+      ],
+      "sourceStatus": [
+        {
+          "source": "新闻联播",
+          "status": "error",
+          "count": 0,
+          "duration": 11.8,
+          "message": "404 Client Error: Not Found for url: https://tv.cctv.com/lm/xwlb/day/20261129.shtml"
+        },
+        {
+          "source": "人民日报",
+          "status": "ok",
+          "count": 23,
+          "duration": 1.9
+        },
+        {
+          "source": "新华社",
+          "status": "ok",
+          "count": 6,
+          "duration": 2.3
+        },
+        {
+          "source": "半月谈",
+          "status": "ok",
+          "count": 0,
+          "duration": 14.5
+        },
+        {
+          "source": "求是",
+          "status": "ok",
+          "count": 0,
+          "duration": 5.8
+        },
+        {
+          "source": "光明日报",
+          "status": "ok",
+          "count": 29,
+          "duration": 1.7
+        },
+        {
+          "source": "南方周末",
+          "status": "ok",
+          "count": 0,
+          "duration": 14.7
+        },
+        {
+          "source": "学习强国",
+          "status": "ok",
+          "count": 0,
+          "duration": 2.2
+        },
+        {
+          "source": "中国政府网",
+          "status": "ok",
+          "count": 0,
+          "duration": 8.3
+        },
+        {
+          "source": "广东发布",
+          "status": "ok",
+          "count": 0,
+          "duration": 71.5
+        }
+      ]
     }
   ],
-  "generatedAt": "2026-11-28T22:55:09+08:00"
+  "generatedAt": "2026-11-29T06:01:12+08:00"
 };
