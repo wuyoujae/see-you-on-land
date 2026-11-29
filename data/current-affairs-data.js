@@ -237379,19 +237379,59 @@ window.CURRENT_AFFAIRS_DATA = {
     },
     {
       "date": "2026-11-29",
-      "keyword": "经济",
+      "keyword": "习近平",
       "keywords": [
         {
+          "name": "习近平",
+          "count": 4
+        },
+        {
           "name": "经济",
+          "count": 4
+        },
+        {
+          "name": "中国经济",
+          "count": 2
+        },
+        {
+          "name": "教育",
+          "count": 2
+        },
+        {
+          "name": "消费",
           "count": 2
         }
       ],
       "articles": [
         {
+          "id": "ec16387bdbdc2d",
+          "source": "中国政府网",
+          "title": "习近平文化思想引领非物质文化遗产保护传承谱写新篇章",
+          "url": "https://www.gov.cn/yaowen/liebiao/202611/content_7087541.htm",
+          "date": "2026-11-29",
+          "keyword": "习近平"
+        },
+        {
+          "id": "9fde7e24a92aaa",
+          "source": "中国政府网",
+          "title": "让法治精神春风化雨深入人心——贯彻习近平法治思想推动新时代法治宣传教育开创新局面",
+          "url": "https://www.gov.cn/yaowen/liebiao/202611/content_7087548.htm",
+          "date": "2026-11-29",
+          "keyword": "习近平"
+        },
+        {
           "id": "c797a434d89dbe",
           "source": "人民日报",
           "title": "一场深刻变革背后的绿色动能（经济新方位·八大重点任务看落实）",
           "url": "https://paper.people.com.cn/rmrb/pc/content/202611/29/content_30193711.html",
+          "date": "2026-11-29",
+          "keyword": "经济"
+        },
+        {
+          "id": "9cf9289d4987cc",
+          "source": "广东发布",
+          "title": "第二十一届中国经济论坛在广州举行",
+          "url": "https://www.gd.gov.cn/gdywdt/gdyw/content/post_4986537.html",
           "date": "2026-11-29",
           "keyword": "经济"
         },
@@ -237402,6 +237442,54 @@ window.CURRENT_AFFAIRS_DATA = {
           "url": "https://www.news.cn/fortune/20261129/36d5669874c84feaa1b74a56ad8fb7aa/c.html",
           "date": "2026-11-29",
           "keyword": "经济"
+        },
+        {
+          "id": "8d87e938bead5e",
+          "source": "新华社",
+          "title": "习近平文化思想引领非物质文化遗产保护传承谱写新篇章",
+          "url": "https://www.news.cn/politics/leaders/20261129/f52d475960ec41e996a62a28b6830fef/c.html",
+          "date": "2026-11-29",
+          "keyword": "习近平"
+        },
+        {
+          "id": "46d5407c283450",
+          "source": "新华社",
+          "title": "蓄势聚能阔步行——11月全国各地经济社会发展观察",
+          "url": "https://www.news.cn/fortune/20261129/f8aed46c7740480192b96ca220d6fc49/c.html",
+          "date": "2026-11-29",
+          "keyword": "经济"
+        },
+        {
+          "id": "b830185e7b0fe2",
+          "source": "新华社",
+          "title": "贯彻习近平法治思想推动新时代法治宣传教育开创新局面",
+          "url": "https://www.news.cn/politics/leaders/20261129/cf275d22232646708a89986f3512f0e1/c.html",
+          "date": "2026-11-29",
+          "keyword": "习近平"
+        },
+        {
+          "id": "bf0d9e75280de5",
+          "source": "新闻联播",
+          "title": "县域流通短板加速补齐 消费供给扩容提质",
+          "url": "https://tv.cctv.com/2026/11/29/VIDEoPOcU5VPSBqAlZhuInjA261129.shtml",
+          "date": "2026-11-29",
+          "keyword": "消费"
+        },
+        {
+          "id": "34d16e4ea8e4d2",
+          "source": "求是",
+          "title": "“南客北上”，“冰雪+”释放消费热动能",
+          "url": "https://www.qstheory.cn/20261129/6b2acfaf9a2c473a9da449ad10b3a70f/c.html",
+          "date": "2026-11-29",
+          "keyword": "消费"
+        },
+        {
+          "id": "83a3d55de2239c",
+          "source": "中国政府网",
+          "title": "刘国中在山东调研时强调 扎实做好冬季农业生产工作",
+          "url": "https://www.gov.cn/yaowen/liebiao/202611/content_7087560.htm",
+          "date": "2026-11-29",
+          "keyword": "综合时政"
         },
         {
           "id": "5b2c2b6e1e506f",
@@ -237828,10 +237916,58 @@ window.CURRENT_AFFAIRS_DATA = {
           "keyword": "综合时政"
         },
         {
+          "id": "00794f59daa804",
+          "source": "新华社",
+          "title": "2026年国际乒联混团世界杯参赛规模创新高",
+          "url": "https://www.news.cn/20261129/63baf71eccc94c21b523512bb6fb17aa/c.html",
+          "date": "2026-11-29",
+          "keyword": "综合时政"
+        },
+        {
           "id": "122f1c716082f6",
           "source": "新华社",
           "title": "2027国考今日开考：345万人报名过审 报录比97：1",
           "url": "https://www.news.cn/20261129/5cfe71d498e54b7a9300dbceb0c58327/c.html",
+          "date": "2026-11-29",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "7d7ea2fcf95471",
+          "source": "新华社",
+          "title": "2027年度“国考”开考",
+          "url": "https://www.news.cn/photo/20261129/9df17151d21246cc83d130675e791558/c.html",
+          "date": "2026-11-29",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "4be9e2d9fbbee0",
+          "source": "新华社",
+          "title": "2027年度“国考”开考 270.4万人参加考试",
+          "url": "https://www.news.cn/politics/20261129/bd649c11b5b24a39ad9230b0af4cc29c/c.html",
+          "date": "2026-11-29",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "b457f4135ada71",
+          "source": "新华社",
+          "title": "“七一勋章”获得者：赤诚，镌刻岁月",
+          "url": "https://www.news.cn/politics/20261129/c46eaeed55d14ca2bff492e8e4cfe167/c.html",
+          "date": "2026-11-29",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "e462ec7f7d2856",
+          "source": "新华社",
+          "title": "“三星伴月”、",
+          "url": "https://www.news.cn/politics/20261129/43111af9c4a9450e882c8aa937d549aa/c.html",
+          "date": "2026-11-29",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "1fb52b8d9d34c6",
+          "source": "新华社",
+          "title": "“伊斯兰堡至中国空间站”——航天员故事点亮巴基斯坦青年太空梦",
+          "url": "https://www.news.cn/world/20261129/3274a935ee1248e48695bb1227b35b8a/c.html",
           "date": "2026-11-29",
           "keyword": "综合时政"
         },
@@ -237844,26 +237980,50 @@ window.CURRENT_AFFAIRS_DATA = {
           "keyword": "综合时政"
         },
         {
-          "id": "70c079155e8020",
+          "id": "7f509aa400a8c6",
           "source": "新华社",
-          "title": "中国队历史首次晋级世界棒球12强赛",
-          "url": "https://www.news.cn/20261129/21b2e6a5088e4088a9ad7bc812aa25fc/c.html",
+          "title": "不上锁不扫码不收费 这所大学把“僵尸车”盘活了",
+          "url": "https://education.news.cn/20261129/f6bc16a17d3545bbb6f531e9d1a19bc7/c.html",
           "date": "2026-11-29",
           "keyword": "综合时政"
         },
         {
-          "id": "8d87e938bead5e",
+          "id": "3e6c19c95b549e",
           "source": "新华社",
-          "title": "习近平文化思想引领非物质文化遗产保护传承谱写新篇章",
-          "url": "https://www.news.cn/politics/leaders/20261129/f52d475960ec41e996a62a28b6830fef/c.html",
+          "title": "专家学者共话舞蹈艺术与文明互鉴",
+          "url": "https://www.news.cn/20261129/1a34e7ce38b7499b9e8749a52624b693/c.html",
           "date": "2026-11-29",
           "keyword": "综合时政"
         },
         {
-          "id": "3f833eb4f777d4",
+          "id": "91205e5444ba6c",
           "source": "新华社",
-          "title": "今天，我们格外怀念孔繁森",
-          "url": "https://www.news.cn/politics/20261129/0e3d10c52469421ab975c0d450440f2a/c.html",
+          "title": "东风着陆场准备就绪",
+          "url": "https://www.news.cn/tech/20261129/351fff97687043e5b583676c0ffc9b0c/c.html",
+          "date": "2026-11-29",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "f5a30123ae201e",
+          "source": "新华社",
+          "title": "中国人民解放军南部战区位中国黄岩岛领海领空及周边区域组织战备警巡",
+          "url": "https://www.news.cn/20261129/176dec59186149a9b156f41d0891dbc8/c.html",
+          "date": "2026-11-29",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "ba1a8cb58536e1",
+          "source": "新华社",
+          "title": "中国海警位中国黄岩岛领海及周边区域执法巡查",
+          "url": "https://www.news.cn/politics/20261129/a4837148960c4d1bb9530122ae957f83/c.html",
+          "date": "2026-11-29",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "f051c1fc7855bb",
+          "source": "新华社",
+          "title": "中国航展丨珠海籍飞行员郭晓军驾驶歼-10C“回家”",
+          "url": "https://www.news.cn/politics/20261129/4dae7032f9a445f08dd21ce2b63c1a5a/c.html",
           "date": "2026-11-29",
           "keyword": "综合时政"
         },
@@ -237876,50 +238036,50 @@ window.CURRENT_AFFAIRS_DATA = {
           "keyword": "综合时政"
         },
         {
-          "id": "f7d8de4e24bda4",
+          "id": "d37d546b65d203",
           "source": "新华社",
-          "title": "以媒：阿拉伯裔政党领导人“承认哈马斯是恐怖组织”",
-          "url": "https://www.news.cn/20261129/aea81595040146d98cc1406c347564c7/c.html",
+          "title": "伊拉克判处7名法国籍“伊斯兰国”成员终身监禁",
+          "url": "https://www.news.cn/20261129/455313b9cc9d4fa9b435525185692899/c.html",
           "date": "2026-11-29",
           "keyword": "综合时政"
         },
         {
-          "id": "4558f015174ea3",
+          "id": "73c44bc800e9ef",
           "source": "新华社",
-          "title": "以法为光 沁润人心",
-          "url": "https://www.news.cn/legal/20261129/fa59a0901ee142118f48a6346cf72325/c.html",
+          "title": "伊朗军方称美军无人机击中伊朗渔船",
+          "url": "https://www.news.cn/20261129/e9b76029dcd34c7db702f0dc78c469ac/c.html",
           "date": "2026-11-29",
           "keyword": "综合时政"
         },
         {
-          "id": "df86216e686cd3",
+          "id": "cd8284864940ea",
           "source": "新华社",
-          "title": "伊朗称一艘油轮在霍尔木兹海峡触雷起火",
-          "url": "https://www.news.cn/20261129/3cb209176a614bd7a0a510424328ab14/c.html",
+          "title": "伊朗海军：霍尔木兹海峡将继续保持关闭状态",
+          "url": "https://www.news.cn/world/20261129/f9caf65f419b44c88b58ce69e108ca98/c.html",
           "date": "2026-11-29",
           "keyword": "综合时政"
         },
         {
-          "id": "530c6939dc3bd5",
+          "id": "c1e3c0f90d0849",
           "source": "新华社",
-          "title": "全球树冠层三维图集发布 助力保护相关生态系统",
-          "url": "https://www.news.cn/20261129/10ee6767ccfb4373aa66455b01408456/c.html",
+          "title": "伊朗称两艘油轮在霍尔木兹海峡触雷爆炸",
+          "url": "https://www.news.cn/20261129/38e0a4f753334e7f92fce87177d9a88b/c.html",
           "date": "2026-11-29",
           "keyword": "综合时政"
         },
         {
-          "id": "3d0b75ac161e56",
+          "id": "a5b82e39bd724e",
           "source": "新华社",
-          "title": "八国外长呼吁巴勒斯坦于2027年第一季度举行选举",
-          "url": "https://www.news.cn/20261129/813ed51aff654c6aa3e85c1c78ead792/c.html",
+          "title": "你不知道的“开板”",
+          "url": "https://www.news.cn/sports/20261129/16695537356b4e8da2064a038389bc52/c.html",
           "date": "2026-11-29",
           "keyword": "综合时政"
         },
         {
-          "id": "46b952a44d0ee9",
+          "id": "4c32b89f9fed29",
           "source": "新华社",
-          "title": "内塔尼亚胡称愿让艾森科特先出任联合政府总理",
-          "url": "https://www.news.cn/world/20261129/b1d57fbf4a2c4ff894d52306277bf21b/c.html",
+          "title": "八闽文脉承古出新——福建非遗在守护中焕发新生",
+          "url": "https://www.news.cn/local/20261129/62d425a0a30f4b0bafe1df27a914d9b4/c.html",
           "date": "2026-11-29",
           "keyword": "综合时政"
         },
@@ -237932,50 +238092,98 @@ window.CURRENT_AFFAIRS_DATA = {
           "keyword": "综合时政"
         },
         {
-          "id": "2cd5d9ca16153c",
+          "id": "d7829cde0c63a3",
           "source": "新华社",
-          "title": "内塔尼亚胡：愿让艾森科特先出任联合政府总理",
-          "url": "https://www.news.cn/20261129/459ff614bd57458aae1389e966dd07eb/c.html",
+          "title": "刘国中在山东调研",
+          "url": "https://www.news.cn/politics/leaders/20261129/b42e7c778f5d45ff9cae4ed29ba530ba/c.html",
           "date": "2026-11-29",
           "keyword": "综合时政"
         },
         {
-          "id": "e5f4422dce48ed",
+          "id": "5176d8747cc979",
           "source": "新华社",
-          "title": "国台办发言人就台湾地区“九合一”选举结果答问",
-          "url": "https://www.news.cn/tw/20261129/10586527911f4572ae388f7339488cfd/c.html",
+          "title": "初心，融入奉献",
+          "url": "https://www.news.cn/politics/20261129/2ec03f456160428987395c57042d903c/c.html",
           "date": "2026-11-29",
           "keyword": "综合时政"
         },
         {
-          "id": "6e918110713344",
+          "id": "bd9537550b4f43",
           "source": "新华社",
-          "title": "国际乒联混团世界杯中国队取得“开门红”",
-          "url": "https://www.news.cn/20261129/7c2f4ea29dd34ff98f70dfbee21d7953/c.html",
+          "title": "南京举行大屠杀死难者家庭祭告活动",
+          "url": "https://www.news.cn/local/20261129/a2aa20f6ee044544ac0dc2e813345000/c.html",
           "date": "2026-11-29",
           "keyword": "综合时政"
         },
         {
-          "id": "a27114b1e78643",
+          "id": "f6fc2a1e7f3bb4",
           "source": "新华社",
-          "title": "塞内加尔总统：塞中合作助力改善农村供水条件",
-          "url": "https://www.news.cn/20261129/1d2695865405482d85b52969e742e29c/c.html",
+          "title": "南水北调中线工程核心水源区的生态富民路",
+          "url": "https://www.news.cn/local/20261129/455adffa6ed545798103b3f7ff0cec28/c.html",
           "date": "2026-11-29",
           "keyword": "综合时政"
         },
         {
-          "id": "eb178d9acaefd7",
+          "id": "f61113d409014b",
           "source": "新华社",
-          "title": "大风蓝色预警：内蒙古河北等7省区阵风可达7至9级",
-          "url": "https://www.news.cn/20261129/2ed80a9c07d543849645547e5ad2a2c8/c.html",
+          "title": "南部战区位中国黄岩岛领海领空及周边区域组织战备警巡",
+          "url": "https://www.news.cn/politics/20261129/c0d781a74b00452cbad16cad6a40c240/c.html",
           "date": "2026-11-29",
           "keyword": "综合时政"
         },
         {
-          "id": "a19657019cf246",
+          "id": "94f82373f86dc1",
           "source": "新华社",
-          "title": "巴基斯坦总理与巴航天员天地通话并问候中国航天员",
-          "url": "https://www.news.cn/world/20261129/05dd51880e0943fb92d595b9a58d9d06/c.html",
+          "title": "双子座流星雨、年度最大满月将登场",
+          "url": "https://www.news.cn/politics/20261129/31507820e4bb4df89ae550cc61c402e7/c.html",
+          "date": "2026-11-29",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "8696cb163e8599",
+          "source": "新华社",
+          "title": "吞吐量超亿吨 运河岸边崛起内陆港",
+          "url": "https://www.news.cn/fortune/20261129/1ba8dadc42f14bf8ae22c9d546c0f944/c.html",
+          "date": "2026-11-29",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "a305f788cc90b1",
+          "source": "新华社",
+          "title": "国际乒联混团世界杯中国队获两连胜",
+          "url": "https://www.news.cn/sports/20261129/a4c6688442d74b27a304d98a98cdcc18/c.html",
+          "date": "2026-11-29",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "f7cffdaef40cf3",
+          "source": "新华社",
+          "title": "图片故事丨跟着“猴导”去巡山",
+          "url": "https://www.news.cn/photo/20261129/657b59847e8946fcb2378c2f62ba37e2/c.html",
+          "date": "2026-11-29",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "d08deff52ee345",
+          "source": "新华社",
+          "title": "守望长城，从山到海",
+          "url": "https://www.news.cn/politics/20261129/ed5526003d864b45917c8986116d969a/c.html",
+          "date": "2026-11-29",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "6753c5614d0f5b",
+          "source": "新华社",
+          "title": "宽视角丨这片戈壁荒滩，为何总让我们热泪盈眶",
+          "url": "https://www.news.cn/politics/20261129/2374772f636d4b0482401d9b3e024002/c.html",
+          "date": "2026-11-29",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "152f181595c633",
+          "source": "新华社",
+          "title": "山西非常规天然气增储上产 迎峰度冬“底气”足",
+          "url": "https://www.news.cn/local/20261129/4e6492f570b14a02bb8692a939a90f15/c.html",
           "date": "2026-11-29",
           "keyword": "综合时政"
         },
@@ -237988,106 +238196,250 @@ window.CURRENT_AFFAIRS_DATA = {
           "keyword": "综合时政"
         },
         {
-          "id": "03a613e7d9e8a2",
+          "id": "4498ce6a848f1a",
           "source": "新华社",
-          "title": "权威医者说丨年轻人的胃正在经历什么？",
-          "url": "https://www.news.cn/politics/20261129/07b8faf8d680473d9606fd72a3949b84/c.html",
+          "title": "拿起手机“新农具”，村播比拼促振兴",
+          "url": "https://www.news.cn/politics/20261129/9fa9f1ab88604904a44e45630b83ca8c/c.html",
           "date": "2026-11-29",
           "keyword": "综合时政"
         },
         {
-          "id": "f42af58b785be1",
+          "id": "d4222b3c7ccd1c",
           "source": "新华社",
-          "title": "权威数读·观中国【11月22日-11月28日】",
-          "url": "https://www.news.cn/fortune/20261129/bd747a0b93444429946ba9b109c2d62f/c.html",
+          "title": "普法宣传在基层",
+          "url": "https://www.news.cn/photo/20261129/9df8887e2ec948a09191badc68bb9695/c.html",
           "date": "2026-11-29",
           "keyword": "综合时政"
         },
         {
-          "id": "3ce0fe969c7b15",
+          "id": "87daa2c1743e7a",
           "source": "新华社",
-          "title": "比利时喜迎中国大熊猫“冉冉”",
-          "url": "https://www.news.cn/20261129/4471849233d346319b1f613e51f189fa/c.html",
+          "title": "泉州蟳埔：非遗火爆出圈 古村焕发新生",
+          "url": "https://www.news.cn/photo/20261129/bf36b9d1edca43768460d9a289ed4f72/c.html",
           "date": "2026-11-29",
           "keyword": "综合时政"
         },
         {
-          "id": "5833ba0c573b82",
+          "id": "7ebae6683d4bac",
           "source": "新华社",
-          "title": "第五届中国与墨西哥大学校长论坛在墨举行",
-          "url": "https://www.news.cn/world/20261129/74a998dc69704e0496b7609d014d7004/c.html",
+          "title": "海南发现茜草科雪花属新物种",
+          "url": "https://www.news.cn/20261129/2ab12dd99f7048cf8433688cde630d3a/c.html",
           "date": "2026-11-29",
           "keyword": "综合时政"
         },
         {
-          "id": "9d3464be723bbb",
+          "id": "6e1a7e1c86dabe",
           "source": "新华社",
-          "title": "美丽中国丨雾凇连绵造就冬日“十里画廊”",
-          "url": "https://www.news.cn/photo/20261129/ee06469a1d9042ed9c161eb5a62a541a/c.html",
+          "title": "涉及食品安全、交通出行等，一起来看12月新规",
+          "url": "https://www.news.cn/politics/20261129/35f87e7f7c6a4b17a0f0ce0be35a3dc7/c.html",
           "date": "2026-11-29",
           "keyword": "综合时政"
         },
         {
-          "id": "33d7c44f1d54ec",
+          "id": "07201734c6c608",
           "source": "新华社",
-          "title": "美国大洛杉矶地区发生5级地震及数十次余震",
-          "url": "https://www.news.cn/20261129/824b3a1317ed4ba88bca2ce765caa637/c.html",
+          "title": "王志军当选湖南省委书记",
+          "url": "https://www.news.cn/politics/20261129/4a66f17652eb4840b308e027b14860e9/c.html",
           "date": "2026-11-29",
           "keyword": "综合时政"
         },
         {
-          "id": "36370dc22d4356",
+          "id": "018ce01ae1fd09",
           "source": "新华社",
-          "title": "美媒：伊朗曾使用“星链”为打击美军提供支持",
-          "url": "https://www.news.cn/20261129/24e6ee3d5db34c0d999fb82be518ceca/c.html",
+          "title": "神舟二十三号返回舱即将返回",
+          "url": "https://www.news.cn/tech/20261129/b7392db1ee3e4d928cdadcd0e69b7993/c.html",
           "date": "2026-11-29",
           "keyword": "综合时政"
         },
         {
-          "id": "9573967181f9e1",
+          "id": "02de356b57524e",
           "source": "新华社",
-          "title": "艾森科特回应“轮值总理”提议 邀内塔尼亚胡面谈",
-          "url": "https://www.news.cn/20261129/956dadc55ccc47b79e228b074dfd4a0a/c.html",
+          "title": "粤桂协作助力苗乡农文旅融合发展",
+          "url": "https://www.news.cn/photo/20261129/7c0e5f4122ec4153b2738b0502347ad7/c.html",
           "date": "2026-11-29",
           "keyword": "综合时政"
         },
         {
-          "id": "7ee7c7006320d8",
+          "id": "a0f691143a3da8",
           "source": "新华社",
-          "title": "艾森科特邀其面谈",
-          "url": "https://www.news.cn/world/20261129/464b3744585b41f2b77daaf34fe15c96/c.html",
+          "title": "红气球校园挑战赛暨世界艾滋病日科普宣传活动在京举办",
+          "url": "https://www.news.cn/20261129/4b3b9426fcae4734b10124d0a7d78bc4/c.html",
           "date": "2026-11-29",
           "keyword": "综合时政"
         },
         {
-          "id": "3ac0241ca2b89e",
+          "id": "fd2840a4ea1df6",
           "source": "新华社",
-          "title": "西藏推进中华民族共同体建设：休戚与共 血脉相连",
-          "url": "https://www.news.cn/20261129/6e5d41a18711466f84ac2b2777a643d5/c.html",
+          "title": "罗文当选河北省委书记",
+          "url": "https://www.news.cn/politics/20261129/4461b4a549ef4ffc8229049f4a28cf25/c.html",
           "date": "2026-11-29",
           "keyword": "综合时政"
         },
         {
-          "id": "43ebc249c08b51",
+          "id": "726bcd3732f2b3",
           "source": "新华社",
-          "title": "追光丨中年人不只有保温杯 还可以打破吉尼斯世界纪录",
-          "url": "https://www.news.cn/sports/20261129/e2054b7c4baf44feb42be6ea28484b24/c.html",
+          "title": "美丽中国丨冬日晨光绘东湖 湖山晓色醉江城",
+          "url": "https://www.news.cn/photo/20261129/70316bdff05541ceb2e75b57c8bf30ae/c.html",
           "date": "2026-11-29",
           "keyword": "综合时政"
         },
         {
-          "id": "8074bd5345bdfc",
+          "id": "4de67aa006eda0",
           "source": "新华社",
-          "title": "阿富汗库纳尔省一中学发生爆炸致人员伤亡",
-          "url": "https://www.news.cn/world/20261129/8028191ba68245318fae7df3a2cec23e/c.html",
+          "title": "美国大学入学考试组织方遭网攻 部分用户信息恐外泄",
+          "url": "https://www.news.cn/20261129/a4a43b7a424545d695beb121f8e650ca/c.html",
           "date": "2026-11-29",
           "keyword": "综合时政"
         },
         {
-          "id": "e585589294968e",
+          "id": "a39f0828f300d2",
           "source": "新华社",
-          "title": "香港故事丨天韵相机背后的香港贡献",
-          "url": "https://www.news.cn/gangao/20261129/e4717dd00f8e40b8a17faf39fed40d04/c.html",
+          "title": "美媒爆料：伊朗打击美国，“星链”有功？",
+          "url": "https://www.news.cn/world/20261129/5c335f4a6971485c97668881b90dc203/c.html",
+          "date": "2026-11-29",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "3d6e9d50ffd813",
+          "source": "新华社",
+          "title": "艾森科特与内塔尼亚胡面谈组阁可能性",
+          "url": "https://www.news.cn/20261129/34aea891f8894d419efd9e0274e40153/c.html",
+          "date": "2026-11-29",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "1a9e8f3b09875d",
+          "source": "新华社",
+          "title": "莫高义当选云南省委书记",
+          "url": "https://www.news.cn/politics/20261129/78a4c3f38c0341909dfb872a446b4135/c.html",
+          "date": "2026-11-29",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "1fa5576295026d",
+          "source": "新华社",
+          "title": "西藏阿里地区首个风电项目全容量并网发电",
+          "url": "https://www.news.cn/local/20261129/3c23f0cfa02541388d9d2b6530901c44/c.html",
+          "date": "2026-11-29",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "6e9ffbdaeb7a1d",
+          "source": "新华社",
+          "title": "赵龙当选福建省委书记",
+          "url": "https://www.news.cn/politics/20261129/c601ba9094ea4385aed1f984b2431eef/c.html",
+          "date": "2026-11-29",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "f4b89bc8a97fbd",
+          "source": "新华社",
+          "title": "踏雪穿林海 锅香暖寒冬 伊春今冬冰雪旅游正式启幕",
+          "url": "https://www.news.cn/20261129/55e7d75ae003442091a175955db05a58/c.html",
+          "date": "2026-11-29",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "eaea9ce5881adc",
+          "source": "新华社",
+          "title": "踏雪追风 即刻开滑！",
+          "url": "https://www.news.cn/local/20261129/7165ab4a6ab7434ea3917ec7d6bdd911/c.html",
+          "date": "2026-11-29",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "9d9cb6d23bd76c",
+          "source": "新华社",
+          "title": "香港举行2026年度勋衔颁授典礼",
+          "url": "https://www.news.cn/20261129/85da0d04ff714fe38414c3998862b3e5/c.html",
+          "date": "2026-11-29",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "7dabbbc442343c",
+          "source": "新闻联播",
+          "title": "2026电影贺岁档开启 “跟着电影游中国”海外放映启动",
+          "url": "https://tv.cctv.com/2026/11/29/VIDEuW0HKW84YzNvJg9Afz85261129.shtml",
+          "date": "2026-11-29",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "cb633510b94030",
+          "source": "新闻联播",
+          "title": "《新闻联播》 20261129 19:00",
+          "url": "https://tv.cctv.com/2026/11/29/VIDEtfjEqHPIjhPqSd4ufooP261129.shtml",
+          "date": "2026-11-29",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "84f5588317b369",
+          "source": "新闻联播",
+          "title": "【学习贯彻五中全会精神在基层】辽宁本溪：让路灯亮到百姓的心坎上 新疆乌鲁木齐：回应群众关切 办好民生实事",
+          "url": "https://tv.cctv.com/2026/11/29/VIDEx20oJF2yPj5NX5ah2sbY261129.shtml",
+          "date": "2026-11-29",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "697bce3e8788b5",
+          "source": "新闻联播",
+          "title": "【新思想引领新征程】厚植全民法治信仰 筑牢法治中国根基",
+          "url": "https://tv.cctv.com/2026/11/29/VIDEKcqLUKZA9sAidrQAg2Rz261129.shtml",
+          "date": "2026-11-29",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "970328e373f82a",
+          "source": "新闻联播",
+          "title": "中国第43次南极考察队“雪龙”号平稳穿越西风带",
+          "url": "https://tv.cctv.com/2026/11/29/VIDEK8qaURrQtlpsQ2Tc7JS5261129.shtml",
+          "date": "2026-11-29",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "a88a6dedac9b39",
+          "source": "新闻联播",
+          "title": "各地小麦田间管理有序开展",
+          "url": "https://tv.cctv.com/2026/11/29/VIDEwxaFTKFKLHE8dvYdpp5X261129.shtml",
+          "date": "2026-11-29",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "313f1e12fb5667",
+          "source": "新闻联播",
+          "title": "国内联播快讯",
+          "url": "https://tv.cctv.com/2026/11/29/VIDEQwciKo4ki7SHTEyINwuR261129.shtml",
+          "date": "2026-11-29",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "d930451fd2a356",
+          "source": "新闻联播",
+          "title": "国际联播快讯",
+          "url": "https://tv.cctv.com/2026/11/29/VIDENJ91pxs2n3UJVaRq52t3261129.shtml",
+          "date": "2026-11-29",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "095fea37079f3d",
+          "source": "新闻联播",
+          "title": "地下管网加快建设 筑牢城市运行“生命线”",
+          "url": "https://tv.cctv.com/2026/11/29/VIDErEP647OQuvuJwbd6GrPJ261129.shtml",
+          "date": "2026-11-29",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "6787f357fd5af5",
+          "source": "新闻联播",
+          "title": "我国新能源装备循环利用体系加快成型",
+          "url": "https://tv.cctv.com/2026/11/29/VIDExl3PxVfO3YolbIoDYQS6261129.shtml",
+          "date": "2026-11-29",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "ce6cd64e48c572",
+          "source": "新闻联播",
+          "title": "日本人士表示长崎修改南京大屠杀展陈表述是篡改历史的错误行为",
+          "url": "https://tv.cctv.com/2026/11/29/VIDEaS7VlTp4y5v1wHXhkAQK261129.shtml",
           "date": "2026-11-29",
           "keyword": "综合时政"
         },
@@ -238096,14 +238448,6 @@ window.CURRENT_AFFAIRS_DATA = {
           "source": "求是",
           "title": "2027国考今日开考：345万人报名过审，报录比97：1",
           "url": "https://www.qstheory.cn/20261129/5c6a5bce083445aa95142e6aa7fc3139/c.html",
-          "date": "2026-11-29",
-          "keyword": "综合时政"
-        },
-        {
-          "id": "34d16e4ea8e4d2",
-          "source": "求是",
-          "title": "“南客北上”，“冰雪+”释放消费热动能",
-          "url": "https://www.qstheory.cn/20261129/6b2acfaf9a2c473a9da449ad10b3a70f/c.html",
           "date": "2026-11-29",
           "keyword": "综合时政"
         },
@@ -238175,67 +238519,66 @@ window.CURRENT_AFFAIRS_DATA = {
       "sourceStatus": [
         {
           "source": "新闻联播",
-          "status": "error",
-          "count": 0,
-          "duration": 10.4,
-          "message": "404 Client Error: Not Found for url: https://tv.cctv.com/lm/xwlb/day/20261129.shtml"
+          "status": "ok",
+          "count": 12,
+          "duration": 0.9
         },
         {
           "source": "人民日报",
           "status": "ok",
           "count": 23,
-          "duration": 1.3
+          "duration": 1.8
         },
         {
           "source": "新华社",
           "status": "ok",
-          "count": 35,
-          "duration": 4.4
+          "count": 60,
+          "duration": 2.2
         },
         {
           "source": "半月谈",
           "status": "ok",
           "count": 0,
-          "duration": 18.2
+          "duration": 17.7
         },
         {
           "source": "求是",
           "status": "ok",
           "count": 10,
-          "duration": 5.5
+          "duration": 6.1
         },
         {
           "source": "光明日报",
           "status": "ok",
           "count": 29,
-          "duration": 1.8
+          "duration": 6.1
         },
         {
           "source": "南方周末",
           "status": "ok",
           "count": 0,
-          "duration": 15.1
+          "duration": 14.4
         },
         {
           "source": "学习强国",
           "status": "ok",
           "count": 0,
-          "duration": 2.7
+          "duration": 2.5
         },
         {
           "source": "中国政府网",
           "status": "ok",
-          "count": 0,
-          "duration": 7.3
+          "count": 3,
+          "duration": 9.3
         },
         {
           "source": "广东发布",
           "status": "ok",
-          "count": 1,
-          "duration": 75.9
+          "count": 2,
+          "duration": 73.9
         }
       ]
     }
   ],
-  "generatedAt": "2026-11-29T13:01:15+08:00"
+  "generatedAt": "2026-11-29T22:01:56+08:00"
 };
