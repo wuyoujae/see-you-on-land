@@ -238578,7 +238578,315 @@
           "duration": 73.9
         }
       ]
+    },
+    {
+      "date": "2026-11-30",
+      "keyword": "习近平",
+      "keywords": [
+        {
+          "name": "习近平",
+          "count": 3
+        }
+      ],
+      "articles": [
+        {
+          "id": "0795e24dc7a837",
+          "source": "光明日报",
+          "title": "《习近平的文化情缘》（土耳其语版）在土耳其主流媒体播出",
+          "url": "https://epaper.gmw.cn/gmrb/html/content/202611/30/content_31634.html",
+          "date": "2026-11-30",
+          "keyword": "习近平"
+        },
+        {
+          "id": "d9364b2debd604",
+          "source": "学习强国",
+          "title": "《习近平的文化情缘》（土耳其语版）在土耳其主流媒体播出",
+          "url": "https://www.xuexi.cn/lgpage/detail/index.html?id=6844322444301183676&item_id=6844322444301183676",
+          "date": "2026-11-30",
+          "keyword": "习近平"
+        },
+        {
+          "id": "1c9d772cd1a453",
+          "source": "新华社",
+          "title": "《习近平的文化情缘》（土耳其语版）在土耳其主流媒体播出",
+          "url": "https://www.news.cn/politics/leaders/20261130/0d31a64c14dc4d3997fe24b1ff4eb17d/c.html",
+          "date": "2026-11-30",
+          "keyword": "习近平"
+        },
+        {
+          "id": "d0eb1265e0d743",
+          "source": "光明日报",
+          "title": "2026年全国“宪法宣传周”活动12月1日启动",
+          "url": "https://epaper.gmw.cn/gmrb/html/content/202611/30/content_31607.html",
+          "date": "2026-11-30",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "7b53eef22e43e3",
+          "source": "光明日报",
+          "title": "“把握好新闻工作的基点”",
+          "url": "https://epaper.gmw.cn/gmrb/html/content/202611/30/content_31637.html",
+          "date": "2026-11-30",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "e88f3c2e0256d9",
+          "source": "光明日报",
+          "title": "【光明时评】把全谷物请回餐桌",
+          "url": "https://epaper.gmw.cn/gmrb/html/content/202611/30/content_31616.html",
+          "date": "2026-11-30",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "55f334d78b4708",
+          "source": "光明日报",
+          "title": "【光明时评】推动托育服务从“有”向“优”发展",
+          "url": "https://epaper.gmw.cn/gmrb/html/content/202611/30/content_31615.html",
+          "date": "2026-11-30",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "f46f33cf7f1be7",
+          "source": "光明日报",
+          "title": "【光明论坛】为老有所为创造更好条件",
+          "url": "https://epaper.gmw.cn/gmrb/html/content/202611/30/content_31614.html",
+          "date": "2026-11-30",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "5a0f2d9d62d845",
+          "source": "光明日报",
+          "title": "【大美中国】滨湖披彩",
+          "url": "https://epaper.gmw.cn/gmrb/html/content/202611/30/content_31636.html",
+          "date": "2026-11-30",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "58f7f93c3f016c",
+          "source": "光明日报",
+          "title": "【新闻随笔】依托乡土资源 探索发展乡村旅游新业态",
+          "url": "https://epaper.gmw.cn/gmrb/html/content/202611/30/content_31617.html",
+          "date": "2026-11-30",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "a0a3c273eb03c0",
+          "source": "光明日报",
+          "title": "守悠悠文脉 绘传承新篇",
+          "url": "https://epaper.gmw.cn/gmrb/html/content/202611/30/content_31606.html",
+          "date": "2026-11-30",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "936e7e11798970",
+          "source": "光明日报",
+          "title": "山东师范大学齐鲁文化研究院：党建领航“有组织科研” 学术筑基育时代新人",
+          "url": "https://epaper.gmw.cn/gmrb/html/content/202611/30/content_31613.html",
+          "date": "2026-11-30",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "21d0b597446c1b",
+          "source": "光明日报",
+          "title": "弦歌不辍 薪火相传",
+          "url": "https://epaper.gmw.cn/gmrb/html/content/202611/30/content_31635.html",
+          "date": "2026-11-30",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "dc83387725f468",
+          "source": "光明日报",
+          "title": "江西工业工程职业技术学院：党建引领聚合力 社区育人启新篇",
+          "url": "https://epaper.gmw.cn/gmrb/html/content/202611/30/content_31619.html",
+          "date": "2026-11-30",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "7f3723f9fcd3d4",
+          "source": "光明日报",
+          "title": "河北工业大学：根植百廿校史沃土 创新美育育人范式",
+          "url": "https://epaper.gmw.cn/gmrb/html/content/202611/30/content_31618.html",
+          "date": "2026-11-30",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "a9b682eca731c5",
+          "source": "光明日报",
+          "title": "王志军当选中共湖南省委书记",
+          "url": "https://epaper.gmw.cn/gmrb/html/content/202611/30/content_31611.html",
+          "date": "2026-11-30",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "8960378ee2094d",
+          "source": "光明日报",
+          "title": "罗文当选中共河北省委书记",
+          "url": "https://epaper.gmw.cn/gmrb/html/content/202611/30/content_31609.html",
+          "date": "2026-11-30",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "f4a904cf686007",
+          "source": "光明日报",
+          "title": "莫高义当选中共云南省委书记",
+          "url": "https://epaper.gmw.cn/gmrb/html/content/202611/30/content_31612.html",
+          "date": "2026-11-30",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "acdf3e288ab302",
+          "source": "光明日报",
+          "title": "让法治精神春风化雨深入人心",
+          "url": "https://epaper.gmw.cn/gmrb/html/content/202611/30/content_31633.html",
+          "date": "2026-11-30",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "3bb8d245f09884",
+          "source": "光明日报",
+          "title": "赵龙当选中共福建省委书记",
+          "url": "https://epaper.gmw.cn/gmrb/html/content/202611/30/content_31610.html",
+          "date": "2026-11-30",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "8cd065214c08ac",
+          "source": "新华社",
+          "title": "厦门航空开通至埃塞俄比亚航线",
+          "url": "https://www.news.cn/20261130/e458f65300c14f71981de8f6242292c9/c.html",
+          "date": "2026-11-30",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "468811e51aceb3",
+          "source": "新华社",
+          "title": "受厄尔尼诺现象影响 厄瓜多尔提前举行地方选举",
+          "url": "https://www.news.cn/20261130/7ba0b9e96e7d465487c1620fcb33b840/c.html",
+          "date": "2026-11-30",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "8074532257a7aa",
+          "source": "新华社",
+          "title": "新华社快讯：神舟二十三号载人飞船返回舱与推进舱分离，张志远、黎家盈、齐尚·阿里3名航天员正式踏上归途",
+          "url": "https://www.news.cn/20261130/7eade066ea384f488689720ae4559859/c.html",
+          "date": "2026-11-30",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "3287c7a9eb4d20",
+          "source": "新华社",
+          "title": "新华社快讯：神舟二十三号载人飞船返回舱主伞打开",
+          "url": "https://www.news.cn/20261130/d1143a1b69984cb296183a40bacab624/c.html",
+          "date": "2026-11-30",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "13a520f8f3c95d",
+          "source": "新华社",
+          "title": "新华社快讯：神舟二十三号载人飞船返回舱在东风着陆场着陆",
+          "url": "https://www.news.cn/20261130/6ffd095abc9f44b38446bcad96c60321/c.html",
+          "date": "2026-11-30",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "55b5e2ecbce18b",
+          "source": "新华社",
+          "title": "新华社快讯：神舟二十三号载人飞船返回舱舱门打开，张志远、黎家盈、齐尚·阿里3名航天员即将出舱",
+          "url": "https://www.news.cn/20261130/b4335cebd7db49c6bcb96365588bc1f5/c.html",
+          "date": "2026-11-30",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "8a43c133d6400f",
+          "source": "新华社",
+          "title": "神舟二十三号载人飞船返回舱在东风着陆场着陆",
+          "url": "https://www.news.cn/tech/20261130/cf15b7f4ceb84bbd9d38e7d2ab6a502a/c.html",
+          "date": "2026-11-30",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "8e257b5dfb676e",
+          "source": "新华社",
+          "title": "缅甸中部一客车侧翻坠入山谷 致22死14伤",
+          "url": "https://www.news.cn/20261130/7e3eae7a755543d1ab14262b2877a24a/c.html",
+          "date": "2026-11-30",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "e21884fa24a26b",
+          "source": "新华社",
+          "title": "联合国教科文组织保护非物质文化遗产政府间委员会第21届常会即将开幕",
+          "url": "https://www.news.cn/photo/20261130/f52906514b024d15beb39cd1a85a0ea1/c.html",
+          "date": "2026-11-30",
+          "keyword": "综合时政"
+        }
+      ],
+      "sourceStatus": [
+        {
+          "source": "新闻联播",
+          "status": "error",
+          "count": 0,
+          "duration": 9.8,
+          "message": "404 Client Error: Not Found for url: https://tv.cctv.com/lm/xwlb/day/20261130.shtml"
+        },
+        {
+          "source": "人民日报",
+          "status": "error",
+          "count": 0,
+          "duration": 5.5,
+          "message": "404 Client Error: Not Found for url: https://paper.people.com.cn/rmrb/pc/layout/202611/30/node_01.html"
+        },
+        {
+          "source": "新华社",
+          "status": "ok",
+          "count": 10,
+          "duration": 3.5
+        },
+        {
+          "source": "半月谈",
+          "status": "ok",
+          "count": 0,
+          "duration": 9.0
+        },
+        {
+          "source": "求是",
+          "status": "ok",
+          "count": 0,
+          "duration": 6.0
+        },
+        {
+          "source": "光明日报",
+          "status": "ok",
+          "count": 18,
+          "duration": 1.8
+        },
+        {
+          "source": "南方周末",
+          "status": "ok",
+          "count": 0,
+          "duration": 13.2
+        },
+        {
+          "source": "学习强国",
+          "status": "ok",
+          "count": 1,
+          "duration": 2.3
+        },
+        {
+          "source": "中国政府网",
+          "status": "ok",
+          "count": 0,
+          "duration": 8.8
+        },
+        {
+          "source": "广东发布",
+          "status": "ok",
+          "count": 0,
+          "duration": 74.1
+        }
+      ]
     }
   ],
-  "generatedAt": "2026-11-29T22:01:56+08:00"
+  "generatedAt": "2026-11-30T05:40:14+08:00"
 }
