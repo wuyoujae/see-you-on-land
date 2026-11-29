@@ -237394,6 +237394,10 @@ window.CURRENT_AFFAIRS_DATA = {
           "count": 2
         },
         {
+          "name": "作是深圳的力",
+          "count": 2
+        },
+        {
           "name": "先出任联合政",
           "count": 2
         },
@@ -237402,15 +237406,11 @@ window.CURRENT_AFFAIRS_DATA = {
           "count": 2
         },
         {
+          "name": "圳的力量之源",
+          "count": 2
+        },
+        {
           "name": "愿让艾森科特",
-          "count": 2
-        },
-        {
-          "name": "森科特先出任",
-          "count": 2
-        },
-        {
-          "name": "特先出任联合",
           "count": 2
         }
       ],
@@ -237448,18 +237448,26 @@ window.CURRENT_AFFAIRS_DATA = {
           "keyword": "艾森科特"
         },
         {
-          "id": "5b2c2b6e1e506f",
-          "source": "人民日报",
-          "title": "2026中国—巴西文明交流互鉴论坛举行",
-          "url": "https://paper.people.com.cn/rmrb/pc/content/202611/29/content_30193710.html",
-          "date": "2026-11-29",
-          "keyword": "综合时政"
-        },
-        {
           "id": "2ec732076a3f25",
           "source": "人民日报",
           "title": "“合作是深圳的力量之源”",
           "url": "https://paper.people.com.cn/rmrb/pc/content/202611/29/content_30193703.html",
+          "date": "2026-11-29",
+          "keyword": "作是深圳的力"
+        },
+        {
+          "id": "3c8a4644e39b96",
+          "source": "求是",
+          "title": "“合作是深圳的力量之源”",
+          "url": "https://www.qstheory.cn/20261129/5638e693ad7d48b983a2ec6e7a274803/c.html",
+          "date": "2026-11-29",
+          "keyword": "作是深圳的力"
+        },
+        {
+          "id": "5b2c2b6e1e506f",
+          "source": "人民日报",
+          "title": "2026中国—巴西文明交流互鉴论坛举行",
+          "url": "https://paper.people.com.cn/rmrb/pc/content/202611/29/content_30193710.html",
           "date": "2026-11-29",
           "keyword": "综合时政"
         },
@@ -237864,10 +237872,58 @@ window.CURRENT_AFFAIRS_DATA = {
           "keyword": "综合时政"
         },
         {
+          "id": "8c79cff3b6c40e",
+          "source": "广东发布",
+          "title": "第二十八届高交会闭幕 3天累计吸引48万余人次到场 意向成交金额超1750亿元",
+          "url": "https://www.gd.gov.cn/gdywdt/tzdt/content/post_4986503.html",
+          "date": "2026-11-29",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "122f1c716082f6",
+          "source": "新华社",
+          "title": "2027国考今日开考：345万人报名过审 报录比97：1",
+          "url": "https://www.news.cn/20261129/5cfe71d498e54b7a9300dbceb0c58327/c.html",
+          "date": "2026-11-29",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "75fbc1f4681449",
+          "source": "新华社",
+          "title": "三部门部署开展2026年全国“宪法宣传周”活动",
+          "url": "https://www.news.cn/politics/20261129/0ce10ae0695d43c68acd07308f5762b4/c.html",
+          "date": "2026-11-29",
+          "keyword": "综合时政"
+        },
+        {
           "id": "70c079155e8020",
           "source": "新华社",
           "title": "中国队历史首次晋级世界棒球12强赛",
           "url": "https://www.news.cn/20261129/21b2e6a5088e4088a9ad7bc812aa25fc/c.html",
+          "date": "2026-11-29",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "3f833eb4f777d4",
+          "source": "新华社",
+          "title": "今天，我们格外怀念孔繁森",
+          "url": "https://www.news.cn/politics/20261129/0e3d10c52469421ab975c0d450440f2a/c.html",
+          "date": "2026-11-29",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "4558f015174ea3",
+          "source": "新华社",
+          "title": "以法为光 沁润人心",
+          "url": "https://www.news.cn/legal/20261129/fa59a0901ee142118f48a6346cf72325/c.html",
+          "date": "2026-11-29",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "df86216e686cd3",
+          "source": "新华社",
+          "title": "伊朗称一艘油轮在霍尔木兹海峡触雷起火",
+          "url": "https://www.news.cn/20261129/3cb209176a614bd7a0a510424328ab14/c.html",
           "date": "2026-11-29",
           "keyword": "综合时政"
         },
@@ -237878,6 +237934,126 @@ window.CURRENT_AFFAIRS_DATA = {
           "url": "https://www.news.cn/20261129/813ed51aff654c6aa3e85c1c78ead792/c.html",
           "date": "2026-11-29",
           "keyword": "综合时政"
+        },
+        {
+          "id": "e5f4422dce48ed",
+          "source": "新华社",
+          "title": "国台办发言人就台湾地区“九合一”选举结果答问",
+          "url": "https://www.news.cn/tw/20261129/10586527911f4572ae388f7339488cfd/c.html",
+          "date": "2026-11-29",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "a27114b1e78643",
+          "source": "新华社",
+          "title": "塞内加尔总统：塞中合作助力改善农村供水条件",
+          "url": "https://www.news.cn/20261129/1d2695865405482d85b52969e742e29c/c.html",
+          "date": "2026-11-29",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "eb178d9acaefd7",
+          "source": "新华社",
+          "title": "大风蓝色预警：内蒙古河北等7省区阵风可达7至9级",
+          "url": "https://www.news.cn/20261129/2ed80a9c07d543849645547e5ad2a2c8/c.html",
+          "date": "2026-11-29",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "a19657019cf246",
+          "source": "新华社",
+          "title": "巴基斯坦总理与巴航天员天地通话并问候中国航天员",
+          "url": "https://www.news.cn/world/20261129/05dd51880e0943fb92d595b9a58d9d06/c.html",
+          "date": "2026-11-29",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "0c031b81519902",
+          "source": "新华社",
+          "title": "我国大部持续偏暖江南多地或破纪录 新疆北部多雪",
+          "url": "https://www.news.cn/politics/20261129/3a2f25d522c2458e9820db706fb97d31/c.html",
+          "date": "2026-11-29",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "03a613e7d9e8a2",
+          "source": "新华社",
+          "title": "权威医者说丨年轻人的胃正在经历什么？",
+          "url": "https://www.news.cn/politics/20261129/07b8faf8d680473d9606fd72a3949b84/c.html",
+          "date": "2026-11-29",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "3ce0fe969c7b15",
+          "source": "新华社",
+          "title": "比利时喜迎中国大熊猫“冉冉”",
+          "url": "https://www.news.cn/20261129/4471849233d346319b1f613e51f189fa/c.html",
+          "date": "2026-11-29",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "5833ba0c573b82",
+          "source": "新华社",
+          "title": "第五届中国与墨西哥大学校长论坛在墨举行",
+          "url": "https://www.news.cn/world/20261129/74a998dc69704e0496b7609d014d7004/c.html",
+          "date": "2026-11-29",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "33d7c44f1d54ec",
+          "source": "新华社",
+          "title": "美国大洛杉矶地区发生5级地震及数十次余震",
+          "url": "https://www.news.cn/20261129/824b3a1317ed4ba88bca2ce765caa637/c.html",
+          "date": "2026-11-29",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "36370dc22d4356",
+          "source": "新华社",
+          "title": "美媒：伊朗曾使用“星链”为打击美军提供支持",
+          "url": "https://www.news.cn/20261129/24e6ee3d5db34c0d999fb82be518ceca/c.html",
+          "date": "2026-11-29",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "3ac0241ca2b89e",
+          "source": "新华社",
+          "title": "西藏推进中华民族共同体建设：休戚与共 血脉相连",
+          "url": "https://www.news.cn/20261129/6e5d41a18711466f84ac2b2777a643d5/c.html",
+          "date": "2026-11-29",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "43ebc249c08b51",
+          "source": "新华社",
+          "title": "追光丨中年人不只有保温杯 还可以打破吉尼斯世界纪录",
+          "url": "https://www.news.cn/sports/20261129/e2054b7c4baf44feb42be6ea28484b24/c.html",
+          "date": "2026-11-29",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "8074bd5345bdfc",
+          "source": "新华社",
+          "title": "阿富汗库纳尔省一中学发生爆炸致人员伤亡",
+          "url": "https://www.news.cn/world/20261129/8028191ba68245318fae7df3a2cec23e/c.html",
+          "date": "2026-11-29",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "e585589294968e",
+          "source": "新华社",
+          "title": "香港故事丨天韵相机背后的香港贡献",
+          "url": "https://www.news.cn/gangao/20261129/e4717dd00f8e40b8a17faf39fed40d04/c.html",
+          "date": "2026-11-29",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "079445e75bb67a",
+          "source": "求是",
+          "title": "我国扩大有效投资潜力巨大",
+          "url": "https://www.qstheory.cn/20261129/9d242661553f4f5787f0425549d0384a/c.html",
+          "date": "2026-11-29",
+          "keyword": "综合时政"
         }
       ],
       "sourceStatus": [
@@ -237885,65 +238061,65 @@ window.CURRENT_AFFAIRS_DATA = {
           "source": "新闻联播",
           "status": "error",
           "count": 0,
-          "duration": 11.8,
+          "duration": 4.8,
           "message": "404 Client Error: Not Found for url: https://tv.cctv.com/lm/xwlb/day/20261129.shtml"
         },
         {
           "source": "人民日报",
           "status": "ok",
           "count": 23,
-          "duration": 1.9
+          "duration": 0.5
         },
         {
           "source": "新华社",
           "status": "ok",
-          "count": 6,
-          "duration": 2.3
+          "count": 25,
+          "duration": 3.0
         },
         {
           "source": "半月谈",
           "status": "ok",
           "count": 0,
-          "duration": 14.5
+          "duration": 7.6
         },
         {
           "source": "求是",
           "status": "ok",
-          "count": 0,
-          "duration": 5.8
+          "count": 2,
+          "duration": 6.5
         },
         {
           "source": "光明日报",
           "status": "ok",
           "count": 29,
-          "duration": 1.7
+          "duration": 1.8
         },
         {
           "source": "南方周末",
           "status": "ok",
           "count": 0,
-          "duration": 14.7
+          "duration": 14.4
         },
         {
           "source": "学习强国",
           "status": "ok",
           "count": 0,
-          "duration": 2.2
+          "duration": 2.9
         },
         {
           "source": "中国政府网",
           "status": "ok",
           "count": 0,
-          "duration": 8.3
+          "duration": 9.8
         },
         {
           "source": "广东发布",
           "status": "ok",
-          "count": 0,
-          "duration": 71.5
+          "count": 1,
+          "duration": 18.8
         }
       ]
     }
   ],
-  "generatedAt": "2026-11-29T06:01:12+08:00"
+  "generatedAt": "2026-11-29T10:54:32+08:00"
 };
