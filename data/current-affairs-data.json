@@ -237379,89 +237379,29 @@
     },
     {
       "date": "2026-11-29",
-      "keyword": "艾森科特",
+      "keyword": "经济",
       "keywords": [
         {
-          "name": "艾森科特",
-          "count": 4
-        },
-        {
-          "name": "内塔尼亚胡",
-          "count": 3
-        },
-        {
-          "name": "任联合政府总",
-          "count": 2
-        },
-        {
-          "name": "作是深圳的力",
-          "count": 2
-        },
-        {
-          "name": "先出任联合政",
-          "count": 2
-        },
-        {
-          "name": "出任联合政府",
-          "count": 2
-        },
-        {
-          "name": "圳的力量之源",
-          "count": 2
-        },
-        {
-          "name": "愿让艾森科特",
+          "name": "经济",
           "count": 2
         }
       ],
       "articles": [
         {
-          "id": "46b952a44d0ee9",
-          "source": "新华社",
-          "title": "内塔尼亚胡称愿让艾森科特先出任联合政府总理",
-          "url": "https://www.news.cn/world/20261129/b1d57fbf4a2c4ff894d52306277bf21b/c.html",
-          "date": "2026-11-29",
-          "keyword": "艾森科特"
-        },
-        {
-          "id": "2cd5d9ca16153c",
-          "source": "新华社",
-          "title": "内塔尼亚胡：愿让艾森科特先出任联合政府总理",
-          "url": "https://www.news.cn/20261129/459ff614bd57458aae1389e966dd07eb/c.html",
-          "date": "2026-11-29",
-          "keyword": "艾森科特"
-        },
-        {
-          "id": "9573967181f9e1",
-          "source": "新华社",
-          "title": "艾森科特回应“轮值总理”提议 邀内塔尼亚胡面谈",
-          "url": "https://www.news.cn/20261129/956dadc55ccc47b79e228b074dfd4a0a/c.html",
-          "date": "2026-11-29",
-          "keyword": "艾森科特"
-        },
-        {
-          "id": "7ee7c7006320d8",
-          "source": "新华社",
-          "title": "艾森科特邀其面谈",
-          "url": "https://www.news.cn/world/20261129/464b3744585b41f2b77daaf34fe15c96/c.html",
-          "date": "2026-11-29",
-          "keyword": "艾森科特"
-        },
-        {
-          "id": "2ec732076a3f25",
+          "id": "c797a434d89dbe",
           "source": "人民日报",
-          "title": "“合作是深圳的力量之源”",
-          "url": "https://paper.people.com.cn/rmrb/pc/content/202611/29/content_30193703.html",
+          "title": "一场深刻变革背后的绿色动能（经济新方位·八大重点任务看落实）",
+          "url": "https://paper.people.com.cn/rmrb/pc/content/202611/29/content_30193711.html",
           "date": "2026-11-29",
-          "keyword": "作是深圳的力"
+          "keyword": "经济"
         },
         {
-          "id": "3c8a4644e39b96",
-          "source": "求是",
-          "title": "“合作是深圳的力量之源”",
-          "url": "https://www.qstheory.cn/20261129/5638e693ad7d48b983a2ec6e7a274803/c.html",
+          "id": "30182d138100a2",
+          "source": "新华社",
+          "title": "中国经济面面观丨赛事经济下一程：从“万亿蓝海”到“山花烂漫”",
+          "url": "https://www.news.cn/fortune/20261129/36d5669874c84feaa1b74a56ad8fb7aa/c.html",
           "date": "2026-11-29",
-          "keyword": "作是深圳的力"
+          "keyword": "经济"
         },
         {
           "id": "5b2c2b6e1e506f",
@@ -237472,18 +237412,18 @@
           "keyword": "综合时政"
         },
         {
-          "id": "786c0a680aa058",
+          "id": "2ec732076a3f25",
           "source": "人民日报",
-          "title": "“深化湾区合作 共促亚太发展”学术研讨会举办",
-          "url": "https://paper.people.com.cn/rmrb/pc/content/202611/29/content_30193709.html",
+          "title": "“合作是深圳的力量之源”",
+          "url": "https://paper.people.com.cn/rmrb/pc/content/202611/29/content_30193703.html",
           "date": "2026-11-29",
           "keyword": "综合时政"
         },
         {
-          "id": "c797a434d89dbe",
+          "id": "786c0a680aa058",
           "source": "人民日报",
-          "title": "一场深刻变革背后的绿色动能（经济新方位·八大重点任务看落实）",
-          "url": "https://paper.people.com.cn/rmrb/pc/content/202611/29/content_30193711.html",
+          "title": "“深化湾区合作 共促亚太发展”学术研讨会举办",
+          "url": "https://paper.people.com.cn/rmrb/pc/content/202611/29/content_30193709.html",
           "date": "2026-11-29",
           "keyword": "综合时政"
         },
@@ -237880,6 +237820,14 @@
           "keyword": "综合时政"
         },
         {
+          "id": "6f89fdfb56bde5",
+          "source": "新华社",
+          "title": "2026年全国“宪法宣传周”活动12月1日启动",
+          "url": "https://www.news.cn/politics/20261129/e745704cb22846a3bdbd03b1d73d02c4/c.html",
+          "date": "2026-11-29",
+          "keyword": "综合时政"
+        },
+        {
           "id": "122f1c716082f6",
           "source": "新华社",
           "title": "2027国考今日开考：345万人报名过审 报录比97：1",
@@ -237888,10 +237836,10 @@
           "keyword": "综合时政"
         },
         {
-          "id": "75fbc1f4681449",
+          "id": "70f37b026af7b3",
           "source": "新华社",
-          "title": "三部门部署开展2026年全国“宪法宣传周”活动",
-          "url": "https://www.news.cn/politics/20261129/0ce10ae0695d43c68acd07308f5762b4/c.html",
+          "title": "一箭四星 长征六号丙遥三运载火箭发射成功",
+          "url": "https://www.news.cn/tech/20261129/607dbce17bf640bab3823dee8deb9d37/c.html",
           "date": "2026-11-29",
           "keyword": "综合时政"
         },
@@ -237904,10 +237852,34 @@
           "keyword": "综合时政"
         },
         {
+          "id": "8d87e938bead5e",
+          "source": "新华社",
+          "title": "习近平文化思想引领非物质文化遗产保护传承谱写新篇章",
+          "url": "https://www.news.cn/politics/leaders/20261129/f52d475960ec41e996a62a28b6830fef/c.html",
+          "date": "2026-11-29",
+          "keyword": "综合时政"
+        },
+        {
           "id": "3f833eb4f777d4",
           "source": "新华社",
           "title": "今天，我们格外怀念孔繁森",
           "url": "https://www.news.cn/politics/20261129/0e3d10c52469421ab975c0d450440f2a/c.html",
+          "date": "2026-11-29",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "6c12ea6619a1e6",
+          "source": "新华社",
+          "title": "从保安到文物“医生” 他用爱守护石刻",
+          "url": "https://www.news.cn/local/20261129/074b8982c79d4949a6bcde2252466ecd/c.html",
+          "date": "2026-11-29",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "f7d8de4e24bda4",
+          "source": "新华社",
+          "title": "以媒：阿拉伯裔政党领导人“承认哈马斯是恐怖组织”",
+          "url": "https://www.news.cn/20261129/aea81595040146d98cc1406c347564c7/c.html",
           "date": "2026-11-29",
           "keyword": "综合时政"
         },
@@ -237928,6 +237900,14 @@
           "keyword": "综合时政"
         },
         {
+          "id": "530c6939dc3bd5",
+          "source": "新华社",
+          "title": "全球树冠层三维图集发布 助力保护相关生态系统",
+          "url": "https://www.news.cn/20261129/10ee6767ccfb4373aa66455b01408456/c.html",
+          "date": "2026-11-29",
+          "keyword": "综合时政"
+        },
+        {
           "id": "3d0b75ac161e56",
           "source": "新华社",
           "title": "八国外长呼吁巴勒斯坦于2027年第一季度举行选举",
@@ -237936,10 +237916,42 @@
           "keyword": "综合时政"
         },
         {
+          "id": "46b952a44d0ee9",
+          "source": "新华社",
+          "title": "内塔尼亚胡称愿让艾森科特先出任联合政府总理",
+          "url": "https://www.news.cn/world/20261129/b1d57fbf4a2c4ff894d52306277bf21b/c.html",
+          "date": "2026-11-29",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "daf66f4c723e97",
+          "source": "新华社",
+          "title": "内塔尼亚胡：总理可轮替并愿意后当 艾森科特：面谈",
+          "url": "https://www.news.cn/20261129/27433caebef249bebec95f95462e5078/c.html",
+          "date": "2026-11-29",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "2cd5d9ca16153c",
+          "source": "新华社",
+          "title": "内塔尼亚胡：愿让艾森科特先出任联合政府总理",
+          "url": "https://www.news.cn/20261129/459ff614bd57458aae1389e966dd07eb/c.html",
+          "date": "2026-11-29",
+          "keyword": "综合时政"
+        },
+        {
           "id": "e5f4422dce48ed",
           "source": "新华社",
           "title": "国台办发言人就台湾地区“九合一”选举结果答问",
           "url": "https://www.news.cn/tw/20261129/10586527911f4572ae388f7339488cfd/c.html",
+          "date": "2026-11-29",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "6e918110713344",
+          "source": "新华社",
+          "title": "国际乒联混团世界杯中国队取得“开门红”",
+          "url": "https://www.news.cn/20261129/7c2f4ea29dd34ff98f70dfbee21d7953/c.html",
           "date": "2026-11-29",
           "keyword": "综合时政"
         },
@@ -237984,6 +237996,14 @@
           "keyword": "综合时政"
         },
         {
+          "id": "f42af58b785be1",
+          "source": "新华社",
+          "title": "权威数读·观中国【11月22日-11月28日】",
+          "url": "https://www.news.cn/fortune/20261129/bd747a0b93444429946ba9b109c2d62f/c.html",
+          "date": "2026-11-29",
+          "keyword": "综合时政"
+        },
+        {
           "id": "3ce0fe969c7b15",
           "source": "新华社",
           "title": "比利时喜迎中国大熊猫“冉冉”",
@@ -238000,6 +238020,14 @@
           "keyword": "综合时政"
         },
         {
+          "id": "9d3464be723bbb",
+          "source": "新华社",
+          "title": "美丽中国丨雾凇连绵造就冬日“十里画廊”",
+          "url": "https://www.news.cn/photo/20261129/ee06469a1d9042ed9c161eb5a62a541a/c.html",
+          "date": "2026-11-29",
+          "keyword": "综合时政"
+        },
+        {
           "id": "33d7c44f1d54ec",
           "source": "新华社",
           "title": "美国大洛杉矶地区发生5级地震及数十次余震",
@@ -238012,6 +238040,22 @@
           "source": "新华社",
           "title": "美媒：伊朗曾使用“星链”为打击美军提供支持",
           "url": "https://www.news.cn/20261129/24e6ee3d5db34c0d999fb82be518ceca/c.html",
+          "date": "2026-11-29",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "9573967181f9e1",
+          "source": "新华社",
+          "title": "艾森科特回应“轮值总理”提议 邀内塔尼亚胡面谈",
+          "url": "https://www.news.cn/20261129/956dadc55ccc47b79e228b074dfd4a0a/c.html",
+          "date": "2026-11-29",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "7ee7c7006320d8",
+          "source": "新华社",
+          "title": "艾森科特邀其面谈",
+          "url": "https://www.news.cn/world/20261129/464b3744585b41f2b77daaf34fe15c96/c.html",
           "date": "2026-11-29",
           "keyword": "综合时政"
         },
@@ -238048,10 +238092,82 @@
           "keyword": "综合时政"
         },
         {
+          "id": "2438328fefec76",
+          "source": "求是",
+          "title": "2027国考今日开考：345万人报名过审，报录比97：1",
+          "url": "https://www.qstheory.cn/20261129/5c6a5bce083445aa95142e6aa7fc3139/c.html",
+          "date": "2026-11-29",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "34d16e4ea8e4d2",
+          "source": "求是",
+          "title": "“南客北上”，“冰雪+”释放消费热动能",
+          "url": "https://www.qstheory.cn/20261129/6b2acfaf9a2c473a9da449ad10b3a70f/c.html",
+          "date": "2026-11-29",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "3c8a4644e39b96",
+          "source": "求是",
+          "title": "“合作是深圳的力量之源”",
+          "url": "https://www.qstheory.cn/20261129/5638e693ad7d48b983a2ec6e7a274803/c.html",
+          "date": "2026-11-29",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "85c213c4a8b39f",
+          "source": "求是",
+          "title": "三部门部署开展2026年全国“宪法宣传周”活动",
+          "url": "https://www.qstheory.cn/20261129/09f28b27e9024fba9753a5dae8d5df1a/c.html",
+          "date": "2026-11-29",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "1a147314d4933d",
+          "source": "求是",
+          "title": "我国大部持续偏暖江南多地或暖到破纪录 新疆北部仍多降雪",
+          "url": "https://www.qstheory.cn/20261129/49e4320570a34ce9b2472ceec394545c/c.html",
+          "date": "2026-11-29",
+          "keyword": "综合时政"
+        },
+        {
           "id": "079445e75bb67a",
           "source": "求是",
           "title": "我国扩大有效投资潜力巨大",
           "url": "https://www.qstheory.cn/20261129/9d242661553f4f5787f0425549d0384a/c.html",
+          "date": "2026-11-29",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "8b82e51a972ba2",
+          "source": "求是",
+          "title": "我国探索全生命周期城市更新规划设计新路径",
+          "url": "https://www.qstheory.cn/20261129/6ea64a6f040b4a0d9ffdfcbe5d02bc04/c.html",
+          "date": "2026-11-29",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "d83855c3285958",
+          "source": "求是",
+          "title": "我国首次发现南方猛犸象完整头骨化石",
+          "url": "https://www.qstheory.cn/20261129/319f2a7a54314b3e9498dd6d1355d446/c.html",
+          "date": "2026-11-29",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "2503cf8b55049b",
+          "source": "求是",
+          "title": "神舟二十三号和神舟二十四号航天员完成在轨交接",
+          "url": "https://www.qstheory.cn/20261129/32c04d1b9f584c798ea4ad137c5106f5/c.html",
+          "date": "2026-11-29",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "a696be3d1f037a",
+          "source": "求是",
+          "title": "第二十八届高交会意向成交金额突破1750亿元",
+          "url": "https://www.qstheory.cn/20261129/a1fd87d85b424278a74b99ffb0166026/c.html",
           "date": "2026-11-29",
           "keyword": "综合时政"
         }
@@ -238061,32 +238177,32 @@
           "source": "新闻联播",
           "status": "error",
           "count": 0,
-          "duration": 4.8,
+          "duration": 10.4,
           "message": "404 Client Error: Not Found for url: https://tv.cctv.com/lm/xwlb/day/20261129.shtml"
         },
         {
           "source": "人民日报",
           "status": "ok",
           "count": 23,
-          "duration": 0.5
+          "duration": 1.3
         },
         {
           "source": "新华社",
           "status": "ok",
-          "count": 25,
-          "duration": 3.0
+          "count": 35,
+          "duration": 4.4
         },
         {
           "source": "半月谈",
           "status": "ok",
           "count": 0,
-          "duration": 7.6
+          "duration": 18.2
         },
         {
           "source": "求是",
           "status": "ok",
-          "count": 2,
-          "duration": 6.5
+          "count": 10,
+          "duration": 5.5
         },
         {
           "source": "光明日报",
@@ -238098,28 +238214,28 @@
           "source": "南方周末",
           "status": "ok",
           "count": 0,
-          "duration": 14.4
+          "duration": 15.1
         },
         {
           "source": "学习强国",
           "status": "ok",
           "count": 0,
-          "duration": 2.9
+          "duration": 2.7
         },
         {
           "source": "中国政府网",
           "status": "ok",
           "count": 0,
-          "duration": 9.8
+          "duration": 7.3
         },
         {
           "source": "广东发布",
           "status": "ok",
           "count": 1,
-          "duration": 18.8
+          "duration": 75.9
         }
       ]
     }
   ],
-  "generatedAt": "2026-11-29T10:54:32+08:00"
+  "generatedAt": "2026-11-29T13:01:15+08:00"
 }
