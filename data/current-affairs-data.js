@@ -243869,7 +243869,108 @@ window.CURRENT_AFFAIRS_DATA = {
           "duration": 53.6
         }
       ]
+    },
+    {
+      "date": "2026-12-03",
+      "keyword": "今日时政",
+      "keywords": [
+        {
+          "name": "今日时政",
+          "count": 3
+        }
+      ],
+      "articles": [
+        {
+          "id": "54deb78ee1a577",
+          "source": "新华社",
+          "title": "乌克兰称俄无人机袭击德国驻乌使馆",
+          "url": "https://www.news.cn/20261203/0c4d784efdd14b24b531a7fdccac0d39/c.html",
+          "date": "2026-12-03",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "d9e5f1b230a15e",
+          "source": "新华社",
+          "title": "以色列拆除约旦河西岸8处“非法定居点”",
+          "url": "https://www.news.cn/20261203/69c8bb7765404f44a5e6cd61fcf0e644/c.html",
+          "date": "2026-12-03",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "310a4266d05cdc",
+          "source": "新华社",
+          "title": "俄表示日本再军事化和歪曲二战历史危及亚太稳定安全",
+          "url": "https://www.news.cn/20261203/64addfdd2d604956abac4519ebc7103a/c.html",
+          "date": "2026-12-03",
+          "keyword": "综合时政"
+        }
+      ],
+      "sourceStatus": [
+        {
+          "source": "新闻联播",
+          "status": "error",
+          "count": 0,
+          "duration": 10.2,
+          "message": "404 Client Error: Not Found for url: https://tv.cctv.com/lm/xwlb/day/20261203.shtml"
+        },
+        {
+          "source": "人民日报",
+          "status": "error",
+          "count": 0,
+          "duration": 5.9,
+          "message": "404 Client Error: Not Found for url: https://paper.people.com.cn/rmrb/pc/layout/202612/03/node_01.html"
+        },
+        {
+          "source": "新华社",
+          "status": "ok",
+          "count": 3,
+          "duration": 2.1
+        },
+        {
+          "source": "半月谈",
+          "status": "ok",
+          "count": 0,
+          "duration": 11.5
+        },
+        {
+          "source": "求是",
+          "status": "ok",
+          "count": 0,
+          "duration": 5.9
+        },
+        {
+          "source": "光明日报",
+          "status": "error",
+          "count": 0,
+          "duration": 5.3,
+          "message": "404 Client Error: Not Found for url: https://epaper.gmw.cn/gmrb/html/layout/202612/03/node_01.html"
+        },
+        {
+          "source": "南方周末",
+          "status": "ok",
+          "count": 0,
+          "duration": 14.9
+        },
+        {
+          "source": "学习强国",
+          "status": "ok",
+          "count": 0,
+          "duration": 2.5
+        },
+        {
+          "source": "中国政府网",
+          "status": "ok",
+          "count": 0,
+          "duration": 9.3
+        },
+        {
+          "source": "广东发布",
+          "status": "ok",
+          "count": 0,
+          "duration": 60.8
+        }
+      ]
     }
   ],
-  "generatedAt": "2026-12-02T20:11:08+08:00"
+  "generatedAt": "2026-12-03T01:19:33+08:00"
 };
