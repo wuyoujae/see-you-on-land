@@ -245819,7 +245819,287 @@
           "duration": 69.4
         }
       ]
+    },
+    {
+      "date": "2026-12-04",
+      "keyword": "二十大以来重",
+      "keywords": [
+        {
+          "name": "二十大以来重",
+          "count": 2
+        },
+        {
+          "name": "以来重要文献",
+          "count": 2
+        },
+        {
+          "name": "十大以来重要",
+          "count": 2
+        },
+        {
+          "name": "大以来重要文",
+          "count": 2
+        },
+        {
+          "name": "来重要文献选",
+          "count": 2
+        },
+        {
+          "name": "重要文献选编",
+          "count": 2
+        }
+      ],
+      "articles": [
+        {
+          "id": "bd8175519c85b2",
+          "source": "光明日报",
+          "title": "《二十大以来重要文献选编》中册主要篇目介绍",
+          "url": "https://epaper.gmw.cn/gmrb/html/content/202612/04/content_32038.html",
+          "date": "2026-12-04",
+          "keyword": "二十大以来重"
+        },
+        {
+          "id": "dda4e6a4f1de13",
+          "source": "光明日报",
+          "title": "《二十大以来重要文献选编》中册出版发行",
+          "url": "https://epaper.gmw.cn/gmrb/html/content/202612/04/content_32050.html",
+          "date": "2026-12-04",
+          "keyword": "二十大以来重"
+        },
+        {
+          "id": "7d2c77d2b68f20",
+          "source": "光明日报",
+          "title": "【人与自然和谐相处的温暖瞬间】箍牙记",
+          "url": "https://epaper.gmw.cn/gmrb/html/content/202612/04/content_32055.html",
+          "date": "2026-12-04",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "6887990296e999",
+          "source": "光明日报",
+          "title": "【体育大看台】负责，可别成了“挡箭牌”",
+          "url": "https://epaper.gmw.cn/gmrb/html/content/202612/04/content_32056.html",
+          "date": "2026-12-04",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "33e7ea5d531b4c",
+          "source": "光明日报",
+          "title": "【大美中国】水上彩林",
+          "url": "https://epaper.gmw.cn/gmrb/html/content/202612/04/content_32053.html",
+          "date": "2026-12-04",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "d8ecbb54cde1ba",
+          "source": "光明日报",
+          "title": "【民生总关情】双管齐下“解疙瘩”",
+          "url": "https://epaper.gmw.cn/gmrb/html/content/202612/04/content_32054.html",
+          "date": "2026-12-04",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "c22b22e8b1c15b",
+          "source": "光明日报",
+          "title": "中北大学材料科学与工程学院：铸魂育才强根基 先锋领航促发展",
+          "url": "https://epaper.gmw.cn/gmrb/html/content/202612/04/content_32002.html",
+          "date": "2026-12-04",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "792abb8a944edd",
+          "source": "光明日报",
+          "title": "中央军委印发《关于加强和改进选人用人工作的若干措施》",
+          "url": "https://epaper.gmw.cn/gmrb/html/content/202612/04/content_32052.html",
+          "date": "2026-12-04",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "951705f8411a55",
+          "source": "光明日报",
+          "title": "北京东城：以首都意识建设首善之区",
+          "url": "https://epaper.gmw.cn/gmrb/html/content/202612/04/content_31999.html",
+          "date": "2026-12-04",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "f059797d81ba18",
+          "source": "光明日报",
+          "title": "北疆物流通道再添新动能",
+          "url": "https://epaper.gmw.cn/gmrb/html/content/202612/04/content_32018.html",
+          "date": "2026-12-04",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "a89cc3de118ec3",
+          "source": "光明日报",
+          "title": "在统筹发展和安全中更加彰显法治担当",
+          "url": "https://epaper.gmw.cn/gmrb/html/content/202612/04/content_32014.html",
+          "date": "2026-12-04",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "0b2a422a9f7456",
+          "source": "光明日报",
+          "title": "携手推动构建人类命运共同体",
+          "url": "https://epaper.gmw.cn/gmrb/html/content/202612/04/content_32051.html",
+          "date": "2026-12-04",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "96511b684d88e1",
+          "source": "光明日报",
+          "title": "民政部开展“助扶万家”专项行动",
+          "url": "https://epaper.gmw.cn/gmrb/html/content/202612/04/content_32016.html",
+          "date": "2026-12-04",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "6d6be068461e84",
+          "source": "光明日报",
+          "title": "王沪宁陪同朝鲜劳动党总书记、国务委员长金正恩访问天津",
+          "url": "https://epaper.gmw.cn/gmrb/html/content/202612/04/content_32013.html",
+          "date": "2026-12-04",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "593d6fcf905b45",
+          "source": "光明日报",
+          "title": "第四届湖南省先进制造新材料博览会开幕",
+          "url": "https://epaper.gmw.cn/gmrb/html/content/202612/04/content_32017.html",
+          "date": "2026-12-04",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "71e58af35bd435",
+          "source": "光明日报",
+          "title": "让科技力量深深扎根每一亩田地",
+          "url": "https://epaper.gmw.cn/gmrb/html/content/202612/04/content_31998.html",
+          "date": "2026-12-04",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "4563927e9286e1",
+          "source": "光明日报",
+          "title": "重庆垫江：城区“微改造”精准破解民生难题",
+          "url": "https://epaper.gmw.cn/gmrb/html/content/202612/04/content_32000.html",
+          "date": "2026-12-04",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "bf7a7034dd23c0",
+          "source": "光明日报",
+          "title": "黑龙江绥棱县：在细微处提升城市文明温度",
+          "url": "https://epaper.gmw.cn/gmrb/html/content/202612/04/content_32015.html",
+          "date": "2026-12-04",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "c8a2b5283b16a1",
+          "source": "新华社",
+          "title": "叙利亚证实海军司令在沙特执行联合训练项目时身亡",
+          "url": "https://www.news.cn/20261204/c1625a23d0324a4aba13a08c38fa778b/c.html",
+          "date": "2026-12-04",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "7c232e3cea6172",
+          "source": "新华社",
+          "title": "当前中国经济问答④丨如何看待当前投资形势？",
+          "url": "https://www.news.cn/fortune/20261204/43a5e7616d014f149032984b3d86d85c/c.html",
+          "date": "2026-12-04",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "09b5f46c56be4d",
+          "source": "新华社",
+          "title": "短池游泳世锦赛｜张展硕破世界纪录 唐钱婷卫冕",
+          "url": "https://www.news.cn/sports/20261204/2f86aaa932ae435881570c9529928b97/c.html",
+          "date": "2026-12-04",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "a3f9ef4ee3d54d",
+          "source": "新华社",
+          "title": "调查：付不起医疗费迫使三分之一美国人放弃必要治疗",
+          "url": "https://www.news.cn/20261204/644359d741fe40929551b5b409eed945/c.html",
+          "date": "2026-12-04",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "7e6bc3e790121b",
+          "source": "新华社",
+          "title": "黄仁勋出席美国参议院听证会",
+          "url": "https://www.news.cn/20261204/15cf37b590ab4f62bcd4cbb29a0565e5/c.html",
+          "date": "2026-12-04",
+          "keyword": "综合时政"
+        }
+      ],
+      "sourceStatus": [
+        {
+          "source": "新闻联播",
+          "status": "error",
+          "count": 0,
+          "duration": 11.3,
+          "message": "404 Client Error: Not Found for url: https://tv.cctv.com/lm/xwlb/day/20261204.shtml"
+        },
+        {
+          "source": "人民日报",
+          "status": "error",
+          "count": 0,
+          "duration": 5.3,
+          "message": "404 Client Error: Not Found for url: https://paper.people.com.cn/rmrb/pc/layout/202612/04/node_01.html"
+        },
+        {
+          "source": "新华社",
+          "status": "ok",
+          "count": 5,
+          "duration": 3.0
+        },
+        {
+          "source": "半月谈",
+          "status": "ok",
+          "count": 0,
+          "duration": 9.1
+        },
+        {
+          "source": "求是",
+          "status": "ok",
+          "count": 0,
+          "duration": 6.0
+        },
+        {
+          "source": "光明日报",
+          "status": "ok",
+          "count": 18,
+          "duration": 1.3
+        },
+        {
+          "source": "南方周末",
+          "status": "ok",
+          "count": 0,
+          "duration": 13.1
+        },
+        {
+          "source": "学习强国",
+          "status": "ok",
+          "count": 0,
+          "duration": 2.8
+        },
+        {
+          "source": "中国政府网",
+          "status": "ok",
+          "count": 0,
+          "duration": 8.4
+        },
+        {
+          "source": "广东发布",
+          "status": "ok",
+          "count": 0,
+          "duration": 57.6
+        }
+      ]
     }
   ],
-  "generatedAt": "2026-12-03T23:31:48+08:00"
+  "generatedAt": "2026-12-04T05:24:59+08:00"
 }
