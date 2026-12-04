@@ -245826,11 +245826,11 @@ window.CURRENT_AFFAIRS_DATA = {
       "keywords": [
         {
           "name": "教育",
-          "count": 8
+          "count": 9
         },
         {
           "name": "经济",
-          "count": 5
+          "count": 6
         },
         {
           "name": "高质量发展",
@@ -245838,7 +245838,7 @@ window.CURRENT_AFFAIRS_DATA = {
         },
         {
           "name": "科技",
-          "count": 4
+          "count": 3
         },
         {
           "name": "朝鲜",
@@ -245911,6 +245911,14 @@ window.CURRENT_AFFAIRS_DATA = {
           "keyword": "教育"
         },
         {
+          "id": "5ff2542697abd2",
+          "source": "新闻联播",
+          "title": "各地各部门举办国家宪法日系列宣传教育活动",
+          "url": "https://tv.cctv.com/2026/12/04/VIDEwsXFMc6juG4lHxZehrCf261204.shtml",
+          "date": "2026-12-04",
+          "keyword": "教育"
+        },
+        {
           "id": "67116aa957573f",
           "source": "半月谈",
           "title": "2026企业家博鳌论坛聚焦“智能经济”",
@@ -245951,12 +245959,12 @@ window.CURRENT_AFFAIRS_DATA = {
           "keyword": "经济"
         },
         {
-          "id": "71e58af35bd435",
-          "source": "光明日报",
-          "title": "让科技力量深深扎根每一亩田地",
-          "url": "https://epaper.gmw.cn/gmrb/html/content/202612/04/content_31998.html",
+          "id": "51250fd3a08621",
+          "source": "新闻联播",
+          "title": "【勇毅前行开新局——2026年中国经济回望】田野蓄新能 阔步现代化",
+          "url": "https://tv.cctv.com/2026/12/04/VIDEtRJJ3eje8lt7gRlWeuNJ261204.shtml",
           "date": "2026-12-04",
-          "keyword": "科技"
+          "keyword": "经济"
         },
         {
           "id": "3e2fed91f6a7ca",
@@ -245967,18 +245975,18 @@ window.CURRENT_AFFAIRS_DATA = {
           "keyword": "高质量发展"
         },
         {
-          "id": "537716a98290c1",
-          "source": "学习强国",
-          "title": "西藏八宿：校地携手建小院 科技赋能兴农牧",
-          "url": "https://www.xuexi.cn/lgpage/detail/index.html?id=18158293035378417204&item_id=18158293035378417204",
+          "id": "71e58af35bd435",
+          "source": "光明日报",
+          "title": "让科技力量深深扎根每一亩田地",
+          "url": "https://epaper.gmw.cn/gmrb/html/content/202612/04/content_31998.html",
           "date": "2026-12-04",
           "keyword": "科技"
         },
         {
-          "id": "167bd1c752ed3a",
-          "source": "新华社",
-          "title": "从2026年度何梁何利基金奖看我国科技创新新气象",
-          "url": "https://www.news.cn/politics/20261204/5aba3a40282e4614a94ac58689ae32bb/c.html",
+          "id": "537716a98290c1",
+          "source": "学习强国",
+          "title": "西藏八宿：校地携手建小院 科技赋能兴农牧",
+          "url": "https://www.xuexi.cn/lgpage/detail/index.html?id=18158293035378417204&item_id=18158293035378417204",
           "date": "2026-12-04",
           "keyword": "科技"
         },
@@ -246327,18 +246335,18 @@ window.CURRENT_AFFAIRS_DATA = {
           "keyword": "综合时政"
         },
         {
-          "id": "666c60424da0bf",
-          "source": "半月谈",
-          "title": "+8！通辽职业学院在自治区第二届劳动技能微视频大赛中再添8项荣誉",
-          "url": "http://www.banyuetan.org/dfgc/detail/20261204/1000200033136151796371172996711469_1.html",
-          "date": "2026-12-04",
-          "keyword": "综合时政"
-        },
-        {
           "id": "45b325a2fac9f5",
           "source": "半月谈",
           "title": "4日起中东部大范围雨雪天气上线 南方极致暖热后气温将断崖式下滑",
           "url": "http://www.banyuetan.org/yw/detail/20261204/1000200033137441796346261857686730_1.html",
+          "date": "2026-12-04",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "a4aec0d2c144f2",
+          "source": "半月谈",
+          "title": "AI赋能文旅发展暨美丽城市和景区推介活动在博鳌举行",
+          "url": "http://www.banyuetan.org/dfgc/detail/20261204/1000200033136151796383138100789016_1.html",
           "date": "2026-12-04",
           "keyword": "综合时政"
         },
@@ -246371,6 +246379,14 @@ window.CURRENT_AFFAIRS_DATA = {
           "source": "半月谈",
           "title": "中国正致力于将废旧光伏板“变废为宝”",
           "url": "http://www.banyuetan.org/xszg/detail/20261204/1000200033137251796367806577708307_1.html",
+          "date": "2026-12-04",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "af14aa3a6a46a4",
+          "source": "半月谈",
+          "title": "举起手机改变家乡",
+          "url": "http://www.banyuetan.org/byt/fanxianggushi/index.html",
           "date": "2026-12-04",
           "keyword": "综合时政"
         },
@@ -246671,6 +246687,14 @@ window.CURRENT_AFFAIRS_DATA = {
           "keyword": "综合时政"
         },
         {
+          "id": "b547f03fdf8ca3",
+          "source": "学习强国",
+          "title": "李鸿忠出席第十三个国家宪法日报告会并讲话",
+          "url": "https://www.xuexi.cn/lgpage/detail/index.html?id=5717882528074368236&item_id=5717882528074368236",
+          "date": "2026-12-04",
+          "keyword": "综合时政"
+        },
+        {
           "id": "ad07896db75bde",
           "source": "学习强国",
           "title": "气象部门发布冬季健康风险提示",
@@ -246711,14 +246735,6 @@ window.CURRENT_AFFAIRS_DATA = {
           "keyword": "综合时政"
         },
         {
-          "id": "f8114defd0f858",
-          "source": "学习强国",
-          "title": "河南驻马店：绿“动”车间 向“新”而行",
-          "url": "https://www.xuexi.cn/lgpage/detail/index.html?id=6365331400460446041&item_id=6365331400460446041",
-          "date": "2026-12-04",
-          "keyword": "综合时政"
-        },
-        {
           "id": "ce0c984ff3571e",
           "source": "学习强国",
           "title": "海南出台促进新时代基层老年协会健康发展实施意见",
@@ -246735,6 +246751,14 @@ window.CURRENT_AFFAIRS_DATA = {
           "keyword": "综合时政"
         },
         {
+          "id": "f2414efa7ded36",
+          "source": "学习强国",
+          "title": "王沪宁出席纪念杨汝岱同志诞辰100周年座谈会",
+          "url": "https://www.xuexi.cn/lgpage/detail/index.html?id=11557651421258707600&item_id=11557651421258707600",
+          "date": "2026-12-04",
+          "keyword": "综合时政"
+        },
+        {
           "id": "7762165c3f6ad6",
           "source": "学习强国",
           "title": "甘肃白银：会宁街巷",
@@ -246747,14 +246771,6 @@ window.CURRENT_AFFAIRS_DATA = {
           "source": "学习强国",
           "title": "着力提高选人用人科学性和公信力",
           "url": "https://www.xuexi.cn/lgpage/detail/index.html?id=16203423100141381044&item_id=16203423100141381044",
-          "date": "2026-12-04",
-          "keyword": "综合时政"
-        },
-        {
-          "id": "da6d0571f895d3",
-          "source": "学习强国",
-          "title": "福建平和：一缕茶香出深山",
-          "url": "https://www.xuexi.cn/lgpage/detail/index.html?id=16686565057896446407&item_id=16686565057896446407",
           "date": "2026-12-04",
           "keyword": "综合时政"
         },
@@ -246975,14 +246991,6 @@ window.CURRENT_AFFAIRS_DATA = {
           "keyword": "综合时政"
         },
         {
-          "id": "ab40e358c6febe",
-          "source": "新华社",
-          "title": "2026深圳全球招商大会洽谈金额超7000亿元",
-          "url": "https://www.news.cn/fortune/20261204/c240258153b841248c3223d97174dd4e/c.html",
-          "date": "2026-12-04",
-          "keyword": "综合时政"
-        },
-        {
           "id": "a98ceb7887c48b",
           "source": "新华社",
           "title": "“中国味道”旅游推广活动在美国旧金山举行",
@@ -246995,14 +247003,6 @@ window.CURRENT_AFFAIRS_DATA = {
           "source": "新华社",
           "title": "“十五五”时期，我国消防工作这么干",
           "url": "https://www.news.cn/politics/20261204/8f725acf53064d03a5b4ac567a3f99fe/c.html",
-          "date": "2026-12-04",
-          "keyword": "综合时政"
-        },
-        {
-          "id": "7186838aedf517",
-          "source": "新华社",
-          "title": "“史上最强”厄尔尼诺来袭 全球如何应对",
-          "url": "https://www.news.cn/world/20261204/1ba823fbd2454b97a6efde97617aae11/c.html",
           "date": "2026-12-04",
           "keyword": "综合时政"
         },
@@ -247047,14 +247047,6 @@ window.CURRENT_AFFAIRS_DATA = {
           "keyword": "综合时政"
         },
         {
-          "id": "f6c7c38b6edf5c",
-          "source": "新华社",
-          "title": "两部门出台新规 向涉企乱收费说“不”",
-          "url": "https://www.news.cn/fortune/20261204/c01250e9232c404e9fa31afe2ba4a635/c.html",
-          "date": "2026-12-04",
-          "keyword": "综合时政"
-        },
-        {
           "id": "aca7764d8cb974",
           "source": "新华社",
           "title": "两部门就《涉企收费违法行为处理办法》答记者问",
@@ -247095,6 +247087,14 @@ window.CURRENT_AFFAIRS_DATA = {
           "keyword": "综合时政"
         },
         {
+          "id": "eacf1d9f2123a3",
+          "source": "新华社",
+          "title": "今年中国电子竞技产业实际销售收入超300亿元",
+          "url": "https://www.news.cn/fortune/20261204/ea8f06c3672447b78fdcf93e77b8c994/c.html",
+          "date": "2026-12-04",
+          "keyword": "综合时政"
+        },
+        {
           "id": "8ead8b65dd69aa",
           "source": "新华社",
           "title": "今年新入藏文物史料290件(套) 日军侵华再添新证",
@@ -247107,6 +247107,14 @@ window.CURRENT_AFFAIRS_DATA = {
           "source": "新华社",
           "title": "从雨到雪再到冻雨：一场降水如何“变脸”",
           "url": "https://www.news.cn/politics/20261204/8c7d9992968740299ea3a7c53e37f4d7/c.html",
+          "date": "2026-12-04",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "e5dc18180b9104",
+          "source": "新华社",
+          "title": "伊朗称三艘油轮在霍尔木兹海峡触雷爆炸",
+          "url": "https://www.news.cn/world/20261204/72e061e05c074d9d8b1195dca3bc604c/c.html",
           "date": "2026-12-04",
           "keyword": "综合时政"
         },
@@ -247131,6 +247139,14 @@ window.CURRENT_AFFAIRS_DATA = {
           "source": "新华社",
           "title": "内幕交易，证监会公开征求意见",
           "url": "https://www.news.cn/fortune/20261204/be3c2cd32545437eae9d269c0de6135c/c.html",
+          "date": "2026-12-04",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "287871a987b176",
+          "source": "新华社",
+          "title": "北京将迎雨雪天气 供暖提前升温",
+          "url": "https://www.news.cn/local/20261204/88969ab72122482a9e6e99a76de78630/c.html",
           "date": "2026-12-04",
           "keyword": "综合时政"
         },
@@ -247187,14 +247203,6 @@ window.CURRENT_AFFAIRS_DATA = {
           "source": "新华社",
           "title": "国家文物局成功追索中国被盗文物",
           "url": "https://www.news.cn/world/20261204/e08a5a2162ff40f19f87da930e29d684/c.html",
-          "date": "2026-12-04",
-          "keyword": "综合时政"
-        },
-        {
-          "id": "f80b835ae0edce",
-          "source": "新华社",
-          "title": "国际乒联混团世界杯：中国队九连胜晋级半决赛",
-          "url": "https://www.news.cn/sports/20261204/3815d3b40c7c4a678918a02dcd5ea2ca/c.html",
           "date": "2026-12-04",
           "keyword": "综合时政"
         },
@@ -247263,6 +247271,14 @@ window.CURRENT_AFFAIRS_DATA = {
           "keyword": "综合时政"
         },
         {
+          "id": "5e6a47b447fda1",
+          "source": "新华社",
+          "title": "我国电网公平开放监管步入“硬约束”时代",
+          "url": "https://www.news.cn/politics/20261204/045c4aa9dd364cca9671397c1e36c4a1/c.html",
+          "date": "2026-12-04",
+          "keyword": "综合时政"
+        },
+        {
           "id": "fed1f9e8a2464d",
           "source": "新华社",
           "title": "打击官匪勾结 墨西哥逮捕4名市长",
@@ -247299,6 +247315,14 @@ window.CURRENT_AFFAIRS_DATA = {
           "source": "新华社",
           "title": "智库报告发布",
           "url": "https://www.news.cn/politics/20261204/635091fdfb854121b937624a96bba89a/c.html",
+          "date": "2026-12-04",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "55d31d2aa2863b",
+          "source": "新华社",
+          "title": "李鸿忠出席第十三个国家宪法日报告会并讲话",
+          "url": "https://www.news.cn/politics/leaders/20261204/fc4f22dc6a6c48129470976fdad9f969/c.html",
           "date": "2026-12-04",
           "keyword": "综合时政"
         },
@@ -247375,6 +247399,14 @@ window.CURRENT_AFFAIRS_DATA = {
           "keyword": "综合时政"
         },
         {
+          "id": "0962f1caa69904",
+          "source": "新华社",
+          "title": "算清“明白账” 首部涉企收费规章落地",
+          "url": "https://www.news.cn/fortune/20261204/900e9423bfe74e6182b91edb869417f9/c.html",
+          "date": "2026-12-04",
+          "keyword": "综合时政"
+        },
+        {
           "id": "4b41c1cd9dc331",
           "source": "新华社",
           "title": "纪念杨汝岱同志诞辰100周年座谈会举行 王沪宁出席",
@@ -247407,18 +247439,98 @@ window.CURRENT_AFFAIRS_DATA = {
           "keyword": "综合时政"
         },
         {
-          "id": "f287dcffc4bb85",
-          "source": "新华社",
-          "title": "让残障人士心中的“远方”能顺畅抵达",
-          "url": "https://www.news.cn/politics/20261204/37f3b109aeb3456f86bd63aa4de25293/c.html",
-          "date": "2026-12-04",
-          "keyword": "综合时政"
-        },
-        {
           "id": "7cea3c525bb00c",
           "source": "新华社",
           "title": "追光丨从泳池到冰雪，北京赛事热潮暖冬日",
           "url": "https://www.news.cn/sports/20261204/2a80121dc026415a89169a799642d17d/c.html",
+          "date": "2026-12-04",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "7a855cf2d7012a",
+          "source": "新闻联播",
+          "title": "11月份中国物流业景气指数继续保持扩张",
+          "url": "https://tv.cctv.com/2026/12/04/VIDEd4ycCa0U9oM6rssUGAf4261204.shtml",
+          "date": "2026-12-04",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "001db282b6bd20",
+          "source": "新闻联播",
+          "title": "《新闻联播》 20261204 19:00",
+          "url": "https://tv.cctv.com/2026/12/04/VIDEO1kXkvJ1zZFwEdRPnkO5261204.shtml",
+          "date": "2026-12-04",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "973538f5472b40",
+          "source": "新闻联播",
+          "title": "【文化中国行】至味是中餐",
+          "url": "https://tv.cctv.com/2026/12/04/VIDEUqrOZNgCgmmBnfRC4NqL261204.shtml",
+          "date": "2026-12-04",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "b3e510de75afa0",
+          "source": "新闻联播",
+          "title": "【赓续长征精神 奋进复兴征程】陕西：深耕红色沃土 走好新的长征路",
+          "url": "https://tv.cctv.com/2026/12/04/VIDEe16KxVdlvkVKTAnp33jO261204.shtml",
+          "date": "2026-12-04",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "bc2c2936d9395d",
+          "source": "新闻联播",
+          "title": "俄称打击乌数据中心等目标 乌称在多方向击退俄军进攻",
+          "url": "https://tv.cctv.com/2026/12/04/VIDEKfubiGSptC62ezDBhx9t261204.shtml",
+          "date": "2026-12-04",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "17065122751e92",
+          "source": "新闻联播",
+          "title": "前10个月我国服务贸易保持较快增长",
+          "url": "https://tv.cctv.com/2026/12/04/VIDE9ZLw1ShgUShJvTspKbjH261204.shtml",
+          "date": "2026-12-04",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "8c38f9b056853a",
+          "source": "新闻联播",
+          "title": "国内联播快讯",
+          "url": "https://tv.cctv.com/2026/12/04/VIDEZg7uafZBGxbIjnPQfruM261204.shtml",
+          "date": "2026-12-04",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "1988b2dc3ad0e5",
+          "source": "新闻联播",
+          "title": "国际联播快讯",
+          "url": "https://tv.cctv.com/2026/12/04/VIDE1FGAcRDhwmZ50hRxVV3K261204.shtml",
+          "date": "2026-12-04",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "da9844c04162c8",
+          "source": "新闻联播",
+          "title": "纪念杨汝岱同志诞辰100周年座谈会在京举行 王沪宁出席",
+          "url": "https://tv.cctv.com/2026/12/04/VIDEbO2PUbaay2N8HFWyDFcp261204.shtml",
+          "date": "2026-12-04",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "cb8d5131a34a75",
+          "source": "新闻联播",
+          "title": "织密全域物流网 让生活更便捷",
+          "url": "https://tv.cctv.com/2026/12/04/VIDEMLthMd1g7GVtbNWxoH6H261204.shtml",
+          "date": "2026-12-04",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "f851743cf69ac7",
+          "source": "新闻联播",
+          "title": "降雪天气影响北方多地",
+          "url": "https://tv.cctv.com/2026/12/04/VIDEL6HPYLsiysUARSFJpPJ1261204.shtml",
           "date": "2026-12-04",
           "keyword": "综合时政"
         },
@@ -247514,67 +247626,66 @@ window.CURRENT_AFFAIRS_DATA = {
       "sourceStatus": [
         {
           "source": "新闻联播",
-          "status": "error",
-          "count": 0,
-          "duration": 12.5,
-          "message": "404 Client Error: Not Found for url: https://tv.cctv.com/lm/xwlb/day/20261204.shtml"
+          "status": "ok",
+          "count": 13,
+          "duration": 0.5
         },
         {
           "source": "人民日报",
           "status": "ok",
           "count": 23,
-          "duration": 2.0
+          "duration": 2.5
         },
         {
           "source": "新华社",
           "status": "ok",
           "count": 60,
-          "duration": 2.5
+          "duration": 2.4
         },
         {
           "source": "半月谈",
           "status": "ok",
-          "count": 23,
-          "duration": 33.9
+          "count": 24,
+          "duration": 28.6
         },
         {
           "source": "求是",
           "status": "ok",
           "count": 11,
-          "duration": 5.7
+          "duration": 6.0
         },
         {
           "source": "光明日报",
           "status": "ok",
           "count": 18,
-          "duration": 5.0
+          "duration": 2.1
         },
         {
           "source": "南方周末",
           "status": "ok",
           "count": 0,
-          "duration": 17.5
+          "duration": 17.9
         },
         {
           "source": "学习强国",
           "status": "ok",
           "count": 60,
-          "duration": 2.5
+          "duration": 2.7
         },
         {
           "source": "中国政府网",
           "status": "ok",
           "count": 2,
-          "duration": 9.0
+          "duration": 12.2
         },
         {
           "source": "广东发布",
           "status": "ok",
           "count": 11,
-          "duration": 71.3
+          "duration": 64.3
         }
       ]
     }
   ],
-  "generatedAt": "2026-12-04T19:00:12+08:00"
+  "generatedAt": "2026-12-04T20:27:44+08:00"
 };
