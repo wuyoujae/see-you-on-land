@@ -248179,7 +248179,7 @@
         {
           "id": "a03d12092b4a44",
           "source": "新华社",
-          "title": "“坏回暖”“坏”在哪",
+          "title": "“坏回暖”到底“坏”在哪",
           "url": "https://www.news.cn/politics/20261205/ede06cec63164ddf9bb542a8141eaa10/c.html",
           "date": "2026-12-05",
           "keyword": "综合时政"
@@ -248209,14 +248209,6 @@
           "keyword": "综合时政"
         },
         {
-          "id": "e1f75fce5d9beb",
-          "source": "新华社",
-          "title": "中国常驻世贸组织代表团举办“北京时刻”招待会",
-          "url": "https://www.news.cn/20261205/86f1c44b03be4310a865e8c799d98fa4/c.html",
-          "date": "2026-12-05",
-          "keyword": "综合时政"
-        },
-        {
           "id": "cde485cd9ff773",
           "source": "新华社",
           "title": "中国智慧交通向“更安全、更绿色、更聪明”演进",
@@ -248225,10 +248217,18 @@
           "keyword": "综合时政"
         },
         {
-          "id": "af3ba871c099e7",
+          "id": "02cfddcc6dd5d5",
+          "source": "新华社",
+          "title": "中国气象局启动重大气象灾害(暴雪、寒潮、强对流)四级应急响应",
+          "url": "https://www.news.cn/politics/20261205/8580f1087b3042ba9781218bc7e27451/c.html",
+          "date": "2026-12-05",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "3face8016d4fc0",
           "source": "新华社",
           "title": "中方敦促少数西方国家彻底取消单边强制措施",
-          "url": "https://www.news.cn/world/20261205/8a2daa15b5c94226a529a728e9aba477/c.html",
+          "url": "https://www.news.cn/20261205/e822265d10994762bb70a4b7b7870870/c.html",
           "date": "2026-12-05",
           "keyword": "综合时政"
         },
@@ -248281,26 +248281,10 @@
           "keyword": "综合时政"
         },
         {
-          "id": "f40ef45e963c0a",
-          "source": "新华社",
-          "title": "华北等将雨雪转换 南方暖热持续",
-          "url": "https://www.news.cn/politics/20261205/11d99190036441e7aa62a094967360b9/c.html",
-          "date": "2026-12-05",
-          "keyword": "综合时政"
-        },
-        {
           "id": "549e9553687653",
           "source": "新华社",
           "title": "南共市首脑会议在乌拉圭举行",
           "url": "https://www.news.cn/world/20261205/d2c0382afeb540a29db5d537d890b043/c.html",
-          "date": "2026-12-05",
-          "keyword": "综合时政"
-        },
-        {
-          "id": "8a6f007d368710",
-          "source": "新华社",
-          "title": "南共市首脑会议聚焦自贸协定和机制改革议题",
-          "url": "https://www.news.cn/20261205/feb2f524ab474fe7a74ba3144c35b20b/c.html",
           "date": "2026-12-05",
           "keyword": "综合时政"
         },
@@ -248321,6 +248305,30 @@
           "keyword": "综合时政"
         },
         {
+          "id": "5a50e91c3c610a",
+          "source": "新华社",
+          "title": "古巴谴责飞机侵犯领空 美国称未参与",
+          "url": "https://www.news.cn/world/20261205/649621142adf4b939685e0ed5f003fca/c.html",
+          "date": "2026-12-05",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "f40ef45e963c0a",
+          "source": "新华社",
+          "title": "周末南方气温将大面积创新高",
+          "url": "https://www.news.cn/politics/20261205/11d99190036441e7aa62a094967360b9/c.html",
+          "date": "2026-12-05",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "e0e6437de6a321",
+          "source": "新华社",
+          "title": "塞内加尔中非研究中心揭牌成立",
+          "url": "https://www.news.cn/20261205/472683ba94ff4d57bf168c870ae45ac9/c.html",
+          "date": "2026-12-05",
+          "keyword": "综合时政"
+        },
+        {
           "id": "fbffa113a0d678",
           "source": "新华社",
           "title": "委内瑞拉军队查获近百公斤毒品",
@@ -248329,10 +248337,18 @@
           "keyword": "综合时政"
         },
         {
-          "id": "4924e61e7be434",
+          "id": "45f28043c0a438",
           "source": "新华社",
-          "title": "宁德福鼎隧道车辆着火事故致26人死亡",
-          "url": "https://www.news.cn/local/20261205/54d37e9d70c34b06a885a93a72ee8924/c.html",
+          "title": "宁德福鼎隧道着火事故26死",
+          "url": "https://www.news.cn/local/20261205/33851944a3ac4bfc8fb3025be8c3859f/c.html",
+          "date": "2026-12-05",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "d840377e0dd15d",
+          "source": "新华社",
+          "title": "安哥拉总统：中企承建供水工程将惠及500万人",
+          "url": "https://www.news.cn/20261205/95a1048f529b4cbd8a8860e394d58a13/c.html",
           "date": "2026-12-05",
           "keyword": "综合时政"
         },
@@ -248349,14 +248365,6 @@
           "source": "新华社",
           "title": "巴基斯坦一采矿项目营地遭袭 多人被劫持",
           "url": "https://www.news.cn/20261205/8504c7628dbd4c70a61c36e17f2cc911/c.html",
-          "date": "2026-12-05",
-          "keyword": "综合时政"
-        },
-        {
-          "id": "1bdfd3a3e36f3a",
-          "source": "新华社",
-          "title": "巴基斯坦总理：愿邀请美伊再赴伊斯兰堡谈判",
-          "url": "https://www.news.cn/20261205/91a575d69d80478faa3119256d0bb91a/c.html",
           "date": "2026-12-05",
           "keyword": "综合时政"
         },
@@ -248401,6 +248409,14 @@
           "keyword": "综合时政"
         },
         {
+          "id": "f6035d920265f4",
+          "source": "新华社",
+          "title": "日本前外相：日本是导致日中关系恶化的责任方",
+          "url": "https://www.news.cn/world/20261205/a0be76320eea44d3b8837460cd0190bb/c.html",
+          "date": "2026-12-05",
+          "keyword": "综合时政"
+        },
+        {
           "id": "52458bd1e7efb2",
           "source": "新华社",
           "title": "日本外宣机构“酷日本”亏损严重 将被撤销",
@@ -248441,10 +248457,10 @@
           "keyword": "综合时政"
         },
         {
-          "id": "62dbad272d2e83",
+          "id": "da64cc1712dada",
           "source": "新华社",
           "title": "海军参加第十六届中国航展舰艇编队抵达珠海",
-          "url": "https://www.news.cn/politics/20261205/61b77d2443af4b15baa12e2d05cf6669/c.html",
+          "url": "https://www.news.cn/photo/20261205/43b80c4f45014127bfdc62182bd20fa7/c.html",
           "date": "2026-12-05",
           "keyword": "综合时政"
         },
@@ -248453,6 +248469,14 @@
           "source": "新华社",
           "title": "特朗普称博尔顿“罪有应得”",
           "url": "https://www.news.cn/world/20261205/0b3c623c84644f358f00eeaff9cc34ab/c.html",
+          "date": "2026-12-05",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "3481d673a9d3bf",
+          "source": "新华社",
+          "title": "特朗普称美军F-16战机坠毁原因不明",
+          "url": "https://www.news.cn/20261205/a7218042795f422eb449505858f8d94a/c.html",
           "date": "2026-12-05",
           "keyword": "综合时政"
         },
@@ -248473,26 +248497,10 @@
           "keyword": "综合时政"
         },
         {
-          "id": "b981a3c30875ed",
+          "id": "069d8a79609188",
           "source": "新华社",
-          "title": "第18届中西亚经合组织峰会在德黑兰举行",
-          "url": "https://www.news.cn/20261205/c456a24cda234ce785c58878418b5262/c.html",
-          "date": "2026-12-05",
-          "keyword": "综合时政"
-        },
-        {
-          "id": "d31a2637845eba",
-          "source": "新华社",
-          "title": "美军F-16战机在霍尔木兹海峡附近坠毁",
-          "url": "https://www.news.cn/world/20261205/fbc8210d8b054de5b9c140388dc377a1/c.html",
-          "date": "2026-12-05",
-          "keyword": "综合时政"
-        },
-        {
-          "id": "7d0fade1762270",
-          "source": "新华社",
-          "title": "美军称又摧毁伊朗一艘布雷无人艇",
-          "url": "https://www.news.cn/20261205/f404e984054c40ffa6588e8eb463c701/c.html",
+          "title": "美军证实坠毁F-16战机飞行员获救",
+          "url": "https://www.news.cn/20261205/c3276cbfebe3450f9d43e5f4e4f1c450/c.html",
           "date": "2026-12-05",
           "keyword": "综合时政"
         },
@@ -248501,6 +248509,22 @@
           "source": "新华社",
           "title": "美国前总统国家安全事务助理博尔顿获刑6个月",
           "url": "https://www.news.cn/20261205/be2ec4ba622442baa1f297ad5a204ef8/c.html",
+          "date": "2026-12-05",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "d31a2637845eba",
+          "source": "新华社",
+          "title": "美媒：美军一架F-16战机在霍尔木兹海峡附近坠毁",
+          "url": "https://www.news.cn/world/20261205/fbc8210d8b054de5b9c140388dc377a1/c.html",
+          "date": "2026-12-05",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "fe716521377cf6",
+          "source": "新华社",
+          "title": "美常驻联合国代表迈克尔·华尔兹出任白宫新闻秘书",
+          "url": "https://www.news.cn/world/20261205/7f15ec5478824cd29f6332b99b541249/c.html",
           "date": "2026-12-05",
           "keyword": "综合时政"
         },
@@ -248529,10 +248553,26 @@
           "keyword": "综合时政"
         },
         {
+          "id": "854f13217c2254",
+          "source": "新华社",
+          "title": "西藏自治区级文物保护单位增至783处",
+          "url": "https://www.news.cn/politics/20261205/77dde73464024299886ad040125386b0/c.html",
+          "date": "2026-12-05",
+          "keyword": "综合时政"
+        },
+        {
           "id": "cc46d878b9e5f8",
           "source": "新华社",
           "title": "走进话剧《永远的“四大队”》 红色电波何以跨越时空",
           "url": "https://www.news.cn/video/20261205/b843fac6ef1a4b5697f05321fe0bcc66/c.html",
+          "date": "2026-12-05",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "b09ddc0bcc3c95",
+          "source": "新华社",
+          "title": "起火货车司机被控制",
+          "url": "https://www.news.cn/politics/20261205/2c0e15a40ff841c395228216add1a15e/c.html",
           "date": "2026-12-05",
           "keyword": "综合时政"
         },
@@ -248561,10 +248601,26 @@
           "keyword": "综合时政"
         },
         {
+          "id": "b97c9501e92049",
+          "source": "求是",
+          "title": "人类发展指数跃上新台阶，中国何以做到？",
+          "url": "https://www.qstheory.cn/20261205/f44b8206cab2462dadb0f6d80ceb9116/c.html",
+          "date": "2026-12-05",
+          "keyword": "综合时政"
+        },
+        {
           "id": "702dc81efb3c10",
           "source": "求是",
-          "title": "健全网络生态治理长效机制",
+          "title": "求是网评论员：健全网络生态治理长效机制",
           "url": "https://www.qstheory.cn/20261205/a196af755a0e4ef8be984d6e5129f64d/c.html",
+          "date": "2026-12-05",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "666aec0d54ebba",
+          "source": "求是",
+          "title": "维护宪法权威弘扬宪法精神",
+          "url": "https://www.qstheory.cn/20261205/5164071447bd4b8cb23e991be2a43e19/c.html",
           "date": "2026-12-05",
           "keyword": "综合时政"
         }
@@ -248574,65 +248630,65 @@
           "source": "新闻联播",
           "status": "error",
           "count": 0,
-          "duration": 10.4,
+          "duration": 8.8,
           "message": "404 Client Error: Not Found for url: https://tv.cctv.com/lm/xwlb/day/20261205.shtml"
         },
         {
           "source": "人民日报",
           "status": "ok",
           "count": 25,
-          "duration": 2.4
+          "duration": 2.5
         },
         {
           "source": "新华社",
           "status": "ok",
-          "count": 51,
-          "duration": 3.5
+          "count": 56,
+          "duration": 2.7
         },
         {
           "source": "半月谈",
           "status": "ok",
           "count": 0,
-          "duration": 21.4
+          "duration": 20.0
         },
         {
           "source": "求是",
           "status": "ok",
-          "count": 1,
+          "count": 3,
           "duration": 5.8
         },
         {
           "source": "光明日报",
           "status": "ok",
           "count": 29,
-          "duration": 2.1
+          "duration": 4.1
         },
         {
           "source": "南方周末",
           "status": "ok",
           "count": 0,
-          "duration": 15.3
+          "duration": 18.4
         },
         {
           "source": "学习强国",
           "status": "ok",
           "count": 0,
-          "duration": 2.4
+          "duration": 2.8
         },
         {
           "source": "中国政府网",
           "status": "ok",
           "count": 0,
-          "duration": 8.6
+          "duration": 11.2
         },
         {
           "source": "广东发布",
           "status": "ok",
           "count": 1,
-          "duration": 61.4
+          "duration": 76.7
         }
       ]
     }
   ],
-  "generatedAt": "2026-12-05T11:29:07+08:00"
+  "generatedAt": "2026-12-05T13:39:13+08:00"
 }
