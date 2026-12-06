@@ -248971,6 +248971,10 @@
         {
           "name": "国际合作",
           "count": 2
+        },
+        {
+          "name": "习近平",
+          "count": 2
         }
       ],
       "articles": [
@@ -248989,6 +248993,22 @@
           "url": "https://epaper.gmw.cn/gmrb/html/content/202612/06/content_32182.html",
           "date": "2026-12-06",
           "keyword": "国际合作"
+        },
+        {
+          "id": "605990becbf5a9",
+          "source": "广东发布",
+          "title": "习近平总书记同文艺工作者的故事",
+          "url": "https://www.gd.gov.cn/gdywdt/ttxw/content/post_4990115.html",
+          "date": "2026-12-06",
+          "keyword": "习近平"
+        },
+        {
+          "id": "efe91dc4dfcd0b",
+          "source": "求是",
+          "title": "习近平总书记同文艺工作者的故事",
+          "url": "https://www.qstheory.cn/20261206/31b8ad8191e54ab2a138a24026e8ffd5/c.html",
+          "date": "2026-12-06",
+          "keyword": "习近平"
         },
         {
           "id": "887f08f14b9003",
@@ -249335,6 +249355,62 @@
           "keyword": "综合时政"
         },
         {
+          "id": "691e6182da6776",
+          "source": "广东发布",
+          "title": "“人民城市人民建、人民城市为人民”——APEC会议背后的深圳城市文明建设故事",
+          "url": "https://www.gd.gov.cn/gdywdt/dsdt/content/post_4990114.html",
+          "date": "2026-12-06",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "41e7f904a2d4e4",
+          "source": "新华社",
+          "title": "50岁公安局长因公殉职 生命落幕之际完成器官捐献",
+          "url": "https://www.news.cn/politics/20261206/3d807568fdda4dee8d16cc939e1623dd/c.html",
+          "date": "2026-12-06",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "3569b40a50a5d5",
+          "source": "新华社",
+          "title": "6名以色列团结党议员将加入正直党",
+          "url": "https://www.news.cn/world/20261206/9951edae36b6431a91f83a36b5def8e2/c.html",
+          "date": "2026-12-06",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "d063f49c18049d",
+          "source": "新华社",
+          "title": "中东部大范围雨雪持续 寒潮携剧烈降温来袭",
+          "url": "https://www.news.cn/politics/20261206/f8910ea6099346e9ae8ccbc5f914e2ce/c.html",
+          "date": "2026-12-06",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "17a1a57ba06da6",
+          "source": "新华社",
+          "title": "中国驻沙特大使馆发布重要安全提醒",
+          "url": "https://www.news.cn/world/20261206/671b1eba62494da0aaa9ac3b4ee0f425/c.html",
+          "date": "2026-12-06",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "32dfeb61523f3f",
+          "source": "新华社",
+          "title": "也门政府批准成立也门与沙特合资电信公司",
+          "url": "https://www.news.cn/world/20261206/ec3c9313d65d4296a099edfbb223a6a4/c.html",
+          "date": "2026-12-06",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "010268d76ce7a5",
+          "source": "新华社",
+          "title": "伊外长：伊美之间的局势仍然危险",
+          "url": "https://www.news.cn/world/20261206/a3d95d5fb8a14d8e8fe9f0f940fb4616/c.html",
+          "date": "2026-12-06",
+          "keyword": "综合时政"
+        },
+        {
           "id": "b177e215586e5f",
           "source": "新华社",
           "title": "伊朗外长说伊美之间的局势仍然危险",
@@ -249359,6 +249435,38 @@
           "keyword": "综合时政"
         },
         {
+          "id": "8aa17e119fb2e1",
+          "source": "新华社",
+          "title": "共同营造清朗涉军网络生态",
+          "url": "https://www.news.cn/politics/20261206/52f2d345955e4080a9c079515377d25c/c.html",
+          "date": "2026-12-06",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "7712061f06d1f2",
+          "source": "新华社",
+          "title": "北京以渐进式精细化改造“焕新”胡同",
+          "url": "https://www.news.cn/local/20261206/eb544e7fd0394926b99a931a47f9270f/c.html",
+          "date": "2026-12-06",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "a71f9ba8164985",
+          "source": "新华社",
+          "title": "呼和浩特深耕绿色算力新赛道",
+          "url": "https://www.news.cn/local/20261206/baf8bd2b99ad49b4a5481bc13d650958/c.html",
+          "date": "2026-12-06",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "75cada0e7255e7",
+          "source": "新华社",
+          "title": "大巴乘客讲述遇险经历",
+          "url": "https://www.news.cn/local/20261206/92641154485e4a75a48b0ca7f7ed459d/c.html",
+          "date": "2026-12-06",
+          "keyword": "综合时政"
+        },
+        {
           "id": "56d666394fa0f3",
           "source": "新华社",
           "title": "巴基斯坦矿区恐袭中被劫持的三名外国人质已遇害",
@@ -249375,10 +249483,106 @@
           "keyword": "综合时政"
         },
         {
+          "id": "f37ffd3734a81a",
+          "source": "新华社",
+          "title": "我国专精特新“小巨人”企业超1.9万家",
+          "url": "https://www.news.cn/fortune/20261206/98c6afbde55a40ddb8fad3be7d1cf386/c.html",
+          "date": "2026-12-06",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "afea26fd2a6f06",
+          "source": "新华社",
+          "title": "本周，这些权威数据值得关注",
+          "url": "https://www.news.cn/fortune/20261206/633f4c21f97544899887b3b4f6993f61/c.html",
+          "date": "2026-12-06",
+          "keyword": "综合时政"
+        },
+        {
           "id": "ed1c619314e732",
           "source": "新华社",
           "title": "美国胡德堡军事基地枪击案凶手被执行死刑",
           "url": "https://www.news.cn/20261206/a8ad17a7d6a440548df74e489daeca80/c.html",
+          "date": "2026-12-06",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "5cdf4da4775bdc",
+          "source": "新华社",
+          "title": "部分机构擅自开展研学游活动导致问题频出",
+          "url": "https://education.news.cn/20261206/a2fc0bb470ba48c58a68dd05cdf744fc/c.html",
+          "date": "2026-12-06",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "2ffec829e79b2c",
+          "source": "新华社",
+          "title": "香港故事丨八小时跨海长泳，只为赴一场善意之约",
+          "url": "https://www.news.cn/gangao/20261206/810e274a121c40bcb51716bf729e5aaf/c.html",
+          "date": "2026-12-06",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "2b525637e2e888",
+          "source": "新华社",
+          "title": "黑龙江因地制宜发展新质生产力三年观察",
+          "url": "https://www.news.cn/local/20261206/b4cad7bd431d4655853706180bfd6adb/c.html",
+          "date": "2026-12-06",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "ccfd330ad99142",
+          "source": "求是",
+          "title": "“中餐”等60项非遗列入联合国教科文组织非遗名录",
+          "url": "https://www.qstheory.cn/20261206/b8fc479441234b46aa04ec89746c9b4a/c.html",
+          "date": "2026-12-06",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "5085f3e04a15c7",
+          "source": "求是",
+          "title": "中共中央组织部、中央军委政治工作部等7部门联合印发新修订的《专职人民武装干部工作规定》",
+          "url": "https://www.qstheory.cn/20261206/25de7d8c109b4e029c1a18b8aa07ede6/c.html",
+          "date": "2026-12-06",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "e5b79a3d5e56c6",
+          "source": "求是",
+          "title": "中国新型CR450动车组完成设计定型",
+          "url": "https://www.qstheory.cn/20261206/6fbeb4fc638643aeb3e6aabd30608079/c.html",
+          "date": "2026-12-06",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "684f1b9bd36fe4",
+          "source": "求是",
+          "title": "强化市场驱动 落实全面节约",
+          "url": "https://www.qstheory.cn/20261206/5b4ebddc24e84ef8a313bd2840e28839/c.html",
+          "date": "2026-12-06",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "3323f344cc6137",
+          "source": "求是",
+          "title": "我国专精特新“小巨人”企业超1.9万家",
+          "url": "https://www.qstheory.cn/20261206/94b0e06ee68c4b51b0b48985100fa879/c.html",
+          "date": "2026-12-06",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "b1fc733a0f506d",
+          "source": "求是",
+          "title": "我国首次完成海拔3000米以上交流特高压带电作业",
+          "url": "https://www.qstheory.cn/20261206/d40520abe9b240dba8f5472bc07a6f96/c.html",
+          "date": "2026-12-06",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "67234939d0ef04",
+          "source": "求是",
+          "title": "维护宪法权威弘扬宪法精神",
+          "url": "https://www.qstheory.cn/20261206/3fdd49f9e7a646e6ab680525108dc028/c.html",
           "date": "2026-12-06",
           "keyword": "综合时政"
         }
@@ -249388,7 +249592,7 @@
           "source": "新闻联播",
           "status": "error",
           "count": 0,
-          "duration": 14.6,
+          "duration": 11.8,
           "message": "404 Client Error: Not Found for url: https://tv.cctv.com/lm/xwlb/day/20261206.shtml"
         },
         {
@@ -249400,53 +249604,53 @@
         {
           "source": "新华社",
           "status": "ok",
-          "count": 6,
-          "duration": 3.2
+          "count": 21,
+          "duration": 1.0
         },
         {
           "source": "半月谈",
           "status": "ok",
           "count": 0,
-          "duration": 12.9
+          "duration": 18.4
         },
         {
           "source": "求是",
           "status": "ok",
-          "count": 0,
-          "duration": 6.2
+          "count": 8,
+          "duration": 5.8
         },
         {
           "source": "光明日报",
           "status": "ok",
           "count": 24,
-          "duration": 1.2
+          "duration": 1.5
         },
         {
           "source": "南方周末",
           "status": "ok",
           "count": 0,
-          "duration": 13.4
+          "duration": 16.2
         },
         {
           "source": "学习强国",
           "status": "ok",
           "count": 0,
-          "duration": 2.2
+          "duration": 2.7
         },
         {
           "source": "中国政府网",
           "status": "ok",
           "count": 0,
-          "duration": 10.3
+          "duration": 9.0
         },
         {
           "source": "广东发布",
           "status": "ok",
-          "count": 0,
-          "duration": 58.0
+          "count": 2,
+          "duration": 72.9
         }
       ]
     }
   ],
-  "generatedAt": "2026-12-06T06:16:12+08:00"
+  "generatedAt": "2026-12-06T11:05:29+08:00"
 }
