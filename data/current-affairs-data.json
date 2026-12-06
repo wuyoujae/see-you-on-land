@@ -248970,11 +248970,11 @@
       "keywords": [
         {
           "name": "国际合作",
-          "count": 2
+          "count": 3
         },
         {
           "name": "习近平",
-          "count": 2
+          "count": 3
         }
       ],
       "articles": [
@@ -249001,6 +249001,22 @@
           "url": "https://www.gd.gov.cn/gdywdt/ttxw/content/post_4990115.html",
           "date": "2026-12-06",
           "keyword": "习近平"
+        },
+        {
+          "id": "bed1346916f96e",
+          "source": "新华社",
+          "title": "为时代和人民放歌——习近平文化思想引领我国文艺事业展现新气象",
+          "url": "https://www.news.cn/politics/leaders/20261206/4dfbfeea96aa4311abd7bd4a407979de/c.html",
+          "date": "2026-12-06",
+          "keyword": "习近平"
+        },
+        {
+          "id": "a85753d60cda1a",
+          "source": "新华社",
+          "title": "多哈论坛与会代表探讨AI治理国际合作",
+          "url": "https://www.news.cn/world/20261206/6dade90fe8b242a79baf5c9425d72612/c.html",
+          "date": "2026-12-06",
+          "keyword": "国际合作"
         },
         {
           "id": "efe91dc4dfcd0b",
@@ -249379,6 +249395,14 @@
           "keyword": "综合时政"
         },
         {
+          "id": "0e34d5985a155a",
+          "source": "新华社",
+          "title": "AI有望辅助肾癌早期筛查",
+          "url": "https://www.news.cn/tech/20261206/e38ee8af21934f83b1fd5592123fac00/c.html",
+          "date": "2026-12-06",
+          "keyword": "综合时政"
+        },
+        {
           "id": "d063f49c18049d",
           "source": "新华社",
           "title": "中东部大范围雨雪持续 寒潮携剧烈降温来袭",
@@ -249391,6 +249415,22 @@
           "source": "新华社",
           "title": "中国驻沙特大使馆发布重要安全提醒",
           "url": "https://www.news.cn/world/20261206/671b1eba62494da0aaa9ac3b4ee0f425/c.html",
+          "date": "2026-12-06",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "d053f962757a92",
+          "source": "新华社",
+          "title": "中方就美国等国发表涉华人权错误言论发表谈话",
+          "url": "https://www.news.cn/world/20261206/b4253ab3a19e4899b8965ba0d67a3f35/c.html",
+          "date": "2026-12-06",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "75cada0e7255e7",
+          "source": "新华社",
+          "title": "乘客讲述经历",
+          "url": "https://www.news.cn/local/20261206/92641154485e4a75a48b0ca7f7ed459d/c.html",
           "date": "2026-12-06",
           "keyword": "综合时政"
         },
@@ -249427,6 +249467,14 @@
           "keyword": "综合时政"
         },
         {
+          "id": "54bafdbaa75bc3",
+          "source": "新华社",
+          "title": "伏牛山采药季：一座天然药库的守与变",
+          "url": "https://www.news.cn/fortune/20261206/e42d1e0cd8cd4adca7d5f1e5b9766c07/c.html",
+          "date": "2026-12-06",
+          "keyword": "综合时政"
+        },
+        {
           "id": "b8f245ed294113",
           "source": "新华社",
           "title": "俄罗斯“列宁格勒”号核动力破冰船下水",
@@ -249451,6 +249499,14 @@
           "keyword": "综合时政"
         },
         {
+          "id": "acbf5134363420",
+          "source": "新华社",
+          "title": "印尼东爪哇省一市场建筑坍塌致3死",
+          "url": "https://www.news.cn/20261206/9491a0b0d07e409a969d01ecc409449a/c.html",
+          "date": "2026-12-06",
+          "keyword": "综合时政"
+        },
+        {
           "id": "a71f9ba8164985",
           "source": "新华社",
           "title": "呼和浩特深耕绿色算力新赛道",
@@ -249459,10 +249515,18 @@
           "keyword": "综合时政"
         },
         {
-          "id": "75cada0e7255e7",
+          "id": "93c6688def526f",
           "source": "新华社",
-          "title": "大巴乘客讲述遇险经历",
-          "url": "https://www.news.cn/local/20261206/92641154485e4a75a48b0ca7f7ed459d/c.html",
+          "title": "国务院安委办对泉州市、太原市开展安全生产约谈",
+          "url": "https://www.news.cn/politics/20261206/05b20ab69b8c465eb872898859757f4d/c.html",
+          "date": "2026-12-06",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "7677473595806d",
+          "source": "新华社",
+          "title": "安东尼奥·普切出任中国U-21国家男子足球队主教练",
+          "url": "https://www.news.cn/sports/20261206/7b1833df4bb64ab89ddbd3d91eb807cf/c.html",
           "date": "2026-12-06",
           "keyword": "综合时政"
         },
@@ -249491,6 +249555,14 @@
           "keyword": "综合时政"
         },
         {
+          "id": "16d18d2450d818",
+          "source": "新华社",
+          "title": "新华视点｜冬日风光正好 各地文旅活动精彩纷呈",
+          "url": "https://www.news.cn/local/20261206/41fd89c33ced4c44943fbcaaa540507a/c.html",
+          "date": "2026-12-06",
+          "keyword": "综合时政"
+        },
+        {
           "id": "afea26fd2a6f06",
           "source": "新华社",
           "title": "本周，这些权威数据值得关注",
@@ -249499,10 +249571,42 @@
           "keyword": "综合时政"
         },
         {
+          "id": "78729cdbf29caa",
+          "source": "新华社",
+          "title": "燃烧的征程丨第五集 薪火之燃",
+          "url": "https://www.news.cn/politics/20261206/a11dad164e624f4a9335a2b6459e04fd/c.html",
+          "date": "2026-12-06",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "92a3b7bda3e47d",
+          "source": "新华社",
+          "title": "美丽中国丨北国冬韵 雾凇美妆",
+          "url": "https://www.news.cn/photo/20261206/eccd43dacd13477a885b5ff0ffd725f3/c.html",
+          "date": "2026-12-06",
+          "keyword": "综合时政"
+        },
+        {
           "id": "ed1c619314e732",
           "source": "新华社",
           "title": "美国胡德堡军事基地枪击案凶手被执行死刑",
           "url": "https://www.news.cn/20261206/a8ad17a7d6a440548df74e489daeca80/c.html",
+          "date": "2026-12-06",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "b36e1170ae91e0",
+          "source": "新华社",
+          "title": "美媒：初步迹象显示美军误击己方F-16战机",
+          "url": "https://www.news.cn/world/20261206/4933a715595e4281843582663d937597/c.html",
+          "date": "2026-12-06",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "8d4444be2d0cd1",
+          "source": "新华社",
+          "title": "记者手记丨红土地上的电动“巨兽”",
+          "url": "https://www.news.cn/world/20261206/60693c65d5c849eabc3c7054f3607506/c.html",
           "date": "2026-12-06",
           "keyword": "综合时政"
         },
@@ -249519,6 +249623,14 @@
           "source": "新华社",
           "title": "香港故事丨八小时跨海长泳，只为赴一场善意之约",
           "url": "https://www.news.cn/gangao/20261206/810e274a121c40bcb51716bf729e5aaf/c.html",
+          "date": "2026-12-06",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "88395eeb8d9eb7",
+          "source": "新华社",
+          "title": "驻冲绳美军士兵涉嫌酒驾被捕",
+          "url": "https://www.news.cn/world/20261206/4753f2fa9b384425b6097c51fa7c7b34/c.html",
           "date": "2026-12-06",
           "keyword": "综合时政"
         },
@@ -249551,6 +249663,14 @@
           "source": "求是",
           "title": "中国新型CR450动车组完成设计定型",
           "url": "https://www.qstheory.cn/20261206/6fbeb4fc638643aeb3e6aabd30608079/c.html",
+          "date": "2026-12-06",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "a3f03cf48e6547",
+          "source": "求是",
+          "title": "压实网络生态治理责任",
+          "url": "https://www.qstheory.cn/20261206/8e1f2cfd91194bfcabef3f78cb222fa7/c.html",
           "date": "2026-12-06",
           "keyword": "综合时政"
         },
@@ -249592,65 +249712,65 @@
           "source": "新闻联播",
           "status": "error",
           "count": 0,
-          "duration": 11.8,
+          "duration": 40.6,
           "message": "404 Client Error: Not Found for url: https://tv.cctv.com/lm/xwlb/day/20261206.shtml"
         },
         {
           "source": "人民日报",
           "status": "ok",
           "count": 21,
-          "duration": 1.5
+          "duration": 1.6
         },
         {
           "source": "新华社",
           "status": "ok",
-          "count": 21,
-          "duration": 1.0
+          "count": 35,
+          "duration": 6.5
         },
         {
           "source": "半月谈",
           "status": "ok",
           "count": 0,
-          "duration": 18.4
+          "duration": 27.6
         },
         {
           "source": "求是",
           "status": "ok",
-          "count": 8,
-          "duration": 5.8
+          "count": 9,
+          "duration": 6.2
         },
         {
           "source": "光明日报",
           "status": "ok",
           "count": 24,
-          "duration": 1.5
+          "duration": 1.6
         },
         {
           "source": "南方周末",
           "status": "ok",
           "count": 0,
-          "duration": 16.2
+          "duration": 16.4
         },
         {
           "source": "学习强国",
           "status": "ok",
           "count": 0,
-          "duration": 2.7
+          "duration": 2.5
         },
         {
           "source": "中国政府网",
           "status": "ok",
           "count": 0,
-          "duration": 9.0
+          "duration": 10.5
         },
         {
           "source": "广东发布",
           "status": "ok",
           "count": 2,
-          "duration": 72.9
+          "duration": 70.9
         }
       ]
     }
   ],
-  "generatedAt": "2026-12-06T11:05:29+08:00"
+  "generatedAt": "2026-12-06T13:19:24+08:00"
 }
