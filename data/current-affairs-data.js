@@ -251340,7 +251340,235 @@ window.CURRENT_AFFAIRS_DATA = {
           "duration": 63.7
         }
       ]
+    },
+    {
+      "date": "2026-12-08",
+      "keyword": "经济",
+      "keywords": [
+        {
+          "name": "经济",
+          "count": 3
+        }
+      ],
+      "articles": [
+        {
+          "id": "c1702879e7581d",
+          "source": "光明日报",
+          "title": "【光明时评】在开放融通中彰显经济活力",
+          "url": "https://epaper.gmw.cn/gmrb/html/content/202612/08/content_32339.html",
+          "date": "2026-12-08",
+          "keyword": "经济"
+        },
+        {
+          "id": "8008ac1d0272b1",
+          "source": "光明日报",
+          "title": "分析研究2027年经济工作 研究部署党风廉政建设和反腐败工作",
+          "url": "https://epaper.gmw.cn/gmrb/html/content/202612/08/content_32351.html",
+          "date": "2026-12-08",
+          "keyword": "经济"
+        },
+        {
+          "id": "56ec331492b326",
+          "source": "新华社",
+          "title": "推动经济持续向新向优向好发展",
+          "url": "https://www.news.cn/fortune/20261208/2f2e5782bf5247c4b16ec4321f48a1dd/c.html",
+          "date": "2026-12-08",
+          "keyword": "经济"
+        },
+        {
+          "id": "3532b0a7716e8d",
+          "source": "光明日报",
+          "title": "“书写生生不息的人民史诗”",
+          "url": "https://epaper.gmw.cn/gmrb/html/content/202612/08/content_32353.html",
+          "date": "2026-12-08",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "bcb1a879965436",
+          "source": "光明日报",
+          "title": "“人行道宽了，我们当然放心喽”",
+          "url": "https://epaper.gmw.cn/gmrb/html/content/202612/08/content_32347.html",
+          "date": "2026-12-08",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "cd6a15a9c26e0b",
+          "source": "光明日报",
+          "title": "【光明时评】把好基础教育课程改革的平衡点",
+          "url": "https://epaper.gmw.cn/gmrb/html/content/202612/08/content_32340.html",
+          "date": "2026-12-08",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "04fe18fbe1d17c",
+          "source": "光明日报",
+          "title": "【光明时评】让中国味道在世界飘香",
+          "url": "https://epaper.gmw.cn/gmrb/html/content/202612/08/content_32338.html",
+          "date": "2026-12-08",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "0dea4e3887ad39",
+          "source": "光明日报",
+          "title": "【光明论坛】从消费基础设施建设 看扩内需的战略纵深",
+          "url": "https://epaper.gmw.cn/gmrb/html/content/202612/08/content_32337.html",
+          "date": "2026-12-08",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "f41f6f79f07f24",
+          "source": "光明日报",
+          "title": "上海市委主要负责同志职务调整",
+          "url": "https://epaper.gmw.cn/gmrb/html/content/202612/08/content_32359.html",
+          "date": "2026-12-08",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "72b120f3b0482a",
+          "source": "光明日报",
+          "title": "中共中央召开党外人士座谈会",
+          "url": "https://epaper.gmw.cn/gmrb/html/content/202612/08/content_32352.html",
+          "date": "2026-12-08",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "7cada97fdb299e",
+          "source": "光明日报",
+          "title": "中国航展飞行表演精彩纷呈",
+          "url": "https://epaper.gmw.cn/gmrb/html/content/202612/08/content_32345.html",
+          "date": "2026-12-08",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "4b5089e05d4144",
+          "source": "光明日报",
+          "title": "中央军委装备发展部信息发布区亮相中国航展",
+          "url": "https://epaper.gmw.cn/gmrb/html/content/202612/08/content_32344.html",
+          "date": "2026-12-08",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "7a1f3ac60e3f39",
+          "source": "光明日报",
+          "title": "从“项目”突破到“能力”升级 构建复合型涉东盟法治人才培养新模式",
+          "url": "https://epaper.gmw.cn/gmrb/html/content/202612/08/content_32341.html",
+          "date": "2026-12-08",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "8d142f6ebb762f",
+          "source": "光明日报",
+          "title": "侨聚四海 智启新章",
+          "url": "https://epaper.gmw.cn/gmrb/html/content/202612/08/content_32348.html",
+          "date": "2026-12-08",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "0b0e217e6df935",
+          "source": "光明日报",
+          "title": "四川：“一户一策”精准帮扶 富民产业多点开花",
+          "url": "https://epaper.gmw.cn/gmrb/html/content/202612/08/content_32342.html",
+          "date": "2026-12-08",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "43d0b90f68bcf3",
+          "source": "光明日报",
+          "title": "武两高速凤来大溪河特大桥工程进展顺利",
+          "url": "https://epaper.gmw.cn/gmrb/html/content/202612/08/content_32360.html",
+          "date": "2026-12-08",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "42ba7160806e08",
+          "source": "光明日报",
+          "title": "第十六届中国国际航空航天博览会在珠海开幕",
+          "url": "https://epaper.gmw.cn/gmrb/html/content/202612/08/content_32343.html",
+          "date": "2026-12-08",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "210d553cb58636",
+          "source": "光明日报",
+          "title": "锐意进取 稳健前行",
+          "url": "https://epaper.gmw.cn/gmrb/html/content/202612/08/content_32354.html",
+          "date": "2026-12-08",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "af463624b85652",
+          "source": "光明日报",
+          "title": "高标准高质量做好党的二十一大代表选举工作",
+          "url": "https://epaper.gmw.cn/gmrb/html/content/202612/08/content_32355.html",
+          "date": "2026-12-08",
+          "keyword": "综合时政"
+        }
+      ],
+      "sourceStatus": [
+        {
+          "source": "新闻联播",
+          "status": "error",
+          "count": 0,
+          "duration": 6.4,
+          "message": "404 Client Error: Not Found for url: https://tv.cctv.com/lm/xwlb/day/20261208.shtml"
+        },
+        {
+          "source": "人民日报",
+          "status": "error",
+          "count": 0,
+          "duration": 5.2,
+          "message": "404 Client Error: Not Found for url: https://paper.people.com.cn/rmrb/pc/layout/202612/08/node_01.html"
+        },
+        {
+          "source": "新华社",
+          "status": "ok",
+          "count": 1,
+          "duration": 2.6
+        },
+        {
+          "source": "半月谈",
+          "status": "ok",
+          "count": 0,
+          "duration": 19.7
+        },
+        {
+          "source": "求是",
+          "status": "ok",
+          "count": 0,
+          "duration": 6.0
+        },
+        {
+          "source": "光明日报",
+          "status": "ok",
+          "count": 18,
+          "duration": 1.1
+        },
+        {
+          "source": "南方周末",
+          "status": "ok",
+          "count": 0,
+          "duration": 13.7
+        },
+        {
+          "source": "学习强国",
+          "status": "ok",
+          "count": 0,
+          "duration": 2.3
+        },
+        {
+          "source": "中国政府网",
+          "status": "ok",
+          "count": 0,
+          "duration": 9.1
+        },
+        {
+          "source": "广东发布",
+          "status": "ok",
+          "count": 0,
+          "duration": 44.9
+        }
+      ]
     }
   ],
-  "generatedAt": "2026-12-07T13:43:15+08:00"
+  "generatedAt": "2026-12-08T02:07:40+08:00"
 };
