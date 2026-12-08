@@ -253027,7 +253027,251 @@
           "duration": 64.9
         }
       ]
+    },
+    {
+      "date": "2026-12-09",
+      "keyword": "习近平",
+      "keywords": [
+        {
+          "name": "习近平",
+          "count": 4
+        }
+      ],
+      "articles": [
+        {
+          "id": "094d0b5695a843",
+          "source": "光明日报",
+          "title": "习近平会见波兰总理图斯克",
+          "url": "https://epaper.gmw.cn/gmrb/html/content/202612/09/content_32448.html",
+          "date": "2026-12-09",
+          "keyword": "习近平"
+        },
+        {
+          "id": "0661620d99c952",
+          "source": "光明日报",
+          "title": "习近平同冰岛总统托马斯多蒂尔就中冰建交55周年互致贺电",
+          "url": "https://epaper.gmw.cn/gmrb/html/content/202612/09/content_32447.html",
+          "date": "2026-12-09",
+          "keyword": "习近平"
+        },
+        {
+          "id": "222fc3a092c86f",
+          "source": "光明日报",
+          "title": "习近平文化思想研究中心2027年学术年会征文启事",
+          "url": "https://epaper.gmw.cn/gmrb/html/content/202612/09/content_32454.html",
+          "date": "2026-12-09",
+          "keyword": "习近平"
+        },
+        {
+          "id": "8142e32d6db83f",
+          "source": "新华社",
+          "title": "以习近平同志为核心的党中央引领“十五五”开局之年中国经济向新向优向好",
+          "url": "https://www.news.cn/politics/leaders/20261209/e2d9486dec66481fb65dcea02bc0a02b/c.html",
+          "date": "2026-12-09",
+          "keyword": "习近平"
+        },
+        {
+          "id": "9935b0a2c38098",
+          "source": "光明日报",
+          "title": "2026两岸企业家峰会年会召开",
+          "url": "https://epaper.gmw.cn/gmrb/html/content/202612/09/content_32459.html",
+          "date": "2026-12-09",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "d4fa61e99929a7",
+          "source": "光明日报",
+          "title": "“坚定信心、攻坚克难，推动高质量发展行稳致远”",
+          "url": "https://epaper.gmw.cn/gmrb/html/content/202612/09/content_32449.html",
+          "date": "2026-12-09",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "5c10cb0cbe7adf",
+          "source": "光明日报",
+          "title": "乘“新”而上 向“优”而行",
+          "url": "https://epaper.gmw.cn/gmrb/html/content/202612/09/content_32452.html",
+          "date": "2026-12-09",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "01bf8f484af022",
+          "source": "光明日报",
+          "title": "在中国文联十二大、中国作协十一大开幕式上的讲话",
+          "url": "https://epaper.gmw.cn/gmrb/html/content/202612/09/content_32442.html",
+          "date": "2026-12-09",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "157a20a283c7b9",
+          "source": "光明日报",
+          "title": "在日常点滴中弘扬向上向善社会风尚",
+          "url": "https://epaper.gmw.cn/gmrb/html/content/202612/09/content_32453.html",
+          "date": "2026-12-09",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "ef9266e815e055",
+          "source": "光明日报",
+          "title": "坚定文化自信 矢志创新创造 努力实干担当 不断开创文艺事业繁荣发展新局面",
+          "url": "https://epaper.gmw.cn/gmrb/html/content/202612/09/content_32446.html",
+          "date": "2026-12-09",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "b0aa5e672605cb",
+          "source": "光明日报",
+          "title": "我国将开展为期五年的综合医院中西医协同能力提升行动",
+          "url": "https://epaper.gmw.cn/gmrb/html/content/202612/09/content_32461.html",
+          "date": "2026-12-09",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "2f9eecb615486b",
+          "source": "光明日报",
+          "title": "文旅为媒 思政铸魂",
+          "url": "https://epaper.gmw.cn/gmrb/html/content/202612/09/content_32455.html",
+          "date": "2026-12-09",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "97367e50ca5b97",
+          "source": "光明日报",
+          "title": "李强同波兰总理图斯克会谈",
+          "url": "https://epaper.gmw.cn/gmrb/html/content/202612/09/content_32456.html",
+          "date": "2026-12-09",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "2f0cdb05de7107",
+          "source": "光明日报",
+          "title": "聚焦教育强国建设使命任务 奋力开创学校党建工作新局面",
+          "url": "https://epaper.gmw.cn/gmrb/html/content/202612/09/content_32460.html",
+          "date": "2026-12-09",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "51e75b970b2c57",
+          "source": "光明日报",
+          "title": "赵乐际会见波兰总理图斯克",
+          "url": "https://epaper.gmw.cn/gmrb/html/content/202612/09/content_32458.html",
+          "date": "2026-12-09",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "aa2aaf8b629ecf",
+          "source": "光明日报",
+          "title": "赵乐际同智利参议长努涅斯会谈",
+          "url": "https://epaper.gmw.cn/gmrb/html/content/202612/09/content_32457.html",
+          "date": "2026-12-09",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "bfb059dc47d781",
+          "source": "新华社",
+          "title": "中俄蒙举行安全事务高级代表会晤",
+          "url": "https://www.news.cn/politics/leaders/20261209/665bf1d50dc64afcaec8f2741b9fbb32/c.html",
+          "date": "2026-12-09",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "9c74cb13b59f41",
+          "source": "新华社",
+          "title": "也门胡塞武装威胁袭击沙特利雅得王国中心大厦",
+          "url": "https://www.news.cn/world/20261209/cecbefa0aa3244c6970d71ada4bc394d/c.html",
+          "date": "2026-12-09",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "6093c26917c003",
+          "source": "新华社",
+          "title": "新华视点｜脑机接口助残走到了哪一步",
+          "url": "https://www.news.cn/tech/20261209/6c4d67d2544a48dabec73303fe97094b/c.html",
+          "date": "2026-12-09",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "ac2658403db000",
+          "source": "新华社",
+          "title": "第一观察｜构筑起新时代的文艺高峰",
+          "url": "https://www.news.cn/politics/leaders/20261209/63db813853d6403bb4989293d94ea483/c.html",
+          "date": "2026-12-09",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "ee48341928c82c",
+          "source": "新华社",
+          "title": "美国针对伊朗实施新制裁",
+          "url": "https://www.news.cn/world/20261209/a26fb409ecd645c5b603e407de9baf3e/c.html",
+          "date": "2026-12-09",
+          "keyword": "综合时政"
+        }
+      ],
+      "sourceStatus": [
+        {
+          "source": "新闻联播",
+          "status": "error",
+          "count": 0,
+          "duration": 9.8,
+          "message": "404 Client Error: Not Found for url: https://tv.cctv.com/lm/xwlb/day/20261209.shtml"
+        },
+        {
+          "source": "人民日报",
+          "status": "error",
+          "count": 0,
+          "duration": 4.6,
+          "message": "404 Client Error: Not Found for url: https://paper.people.com.cn/rmrb/pc/layout/202612/09/node_01.html"
+        },
+        {
+          "source": "新华社",
+          "status": "ok",
+          "count": 6,
+          "duration": 2.0
+        },
+        {
+          "source": "半月谈",
+          "status": "ok",
+          "count": 0,
+          "duration": 7.7
+        },
+        {
+          "source": "求是",
+          "status": "ok",
+          "count": 0,
+          "duration": 5.8
+        },
+        {
+          "source": "光明日报",
+          "status": "ok",
+          "count": 15,
+          "duration": 1.4
+        },
+        {
+          "source": "南方周末",
+          "status": "ok",
+          "count": 0,
+          "duration": 15.4
+        },
+        {
+          "source": "学习强国",
+          "status": "ok",
+          "count": 0,
+          "duration": 2.5
+        },
+        {
+          "source": "中国政府网",
+          "status": "ok",
+          "count": 0,
+          "duration": 7.4
+        },
+        {
+          "source": "广东发布",
+          "status": "ok",
+          "count": 0,
+          "duration": 22.2
+        }
+      ]
     }
   ],
-  "generatedAt": "2026-12-08T17:23:56+08:00"
+  "generatedAt": "2026-12-09T05:41:27+08:00"
 }
