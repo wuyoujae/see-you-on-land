@@ -254762,7 +254762,626 @@ window.CURRENT_AFFAIRS_DATA = {
           "duration": 66.3
         }
       ]
+    },
+    {
+      "date": "2026-12-10",
+      "keyword": "习近平",
+      "keywords": [
+        {
+          "name": "习近平",
+          "count": 3
+        }
+      ],
+      "articles": [
+        {
+          "id": "65c9fa3f7db73b",
+          "source": "人民日报",
+          "title": "习近平致电祝贺内韦斯当选连任佛得角总统",
+          "url": "https://paper.people.com.cn/rmrb/pc/content/202612/10/content_30195687.html",
+          "date": "2026-12-10",
+          "keyword": "习近平"
+        },
+        {
+          "id": "fe675c2b7e49e3",
+          "source": "光明日报",
+          "title": "中央军委主席习近平签署命令 发布《军队战略规划工作条例》",
+          "url": "https://epaper.gmw.cn/gmrb/html/content/202612/10/content_32551.html",
+          "date": "2026-12-10",
+          "keyword": "习近平"
+        },
+        {
+          "id": "fa666ddb2e7ff6",
+          "source": "光明日报",
+          "title": "习近平致电祝贺内韦斯当选连任佛得角总统",
+          "url": "https://epaper.gmw.cn/gmrb/html/content/202612/10/content_32552.html",
+          "date": "2026-12-10",
+          "keyword": "习近平"
+        },
+        {
+          "id": "4bfc72f571d20b",
+          "source": "人民日报",
+          "title": "вАЬжЈ±еЕ•зФЯжіїгАБз≤ЊиАХзїЖдљЬвАЭпЉИдЇЇж∞СиЃЇеЭЫпЉЙ",
+          "url": "https://paper.people.com.cn/rmrb/pc/content/202612/10/content_30195709.html",
+          "date": "2026-12-10",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "94167db9a29da3",
+          "source": "人民日报",
+          "title": "дЄЇжО®ињЫдЄ≠еЫљеЉПзО∞дї£еМЦеЗЭиБЪжЩЇжЕІеТМеКЫйЗПпЉИжЭГе®БеПСеЄГпЉЙ",
+          "url": "https://paper.people.com.cn/rmrb/pc/content/202612/10/content_30195708.html",
+          "date": "2026-12-10",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "d62ab822e14a6e",
+          "source": "人民日报",
+          "title": "дЄАзЙИиі£зЉЦпЉЪжЭ® жЧ≠ иµµ жФњ ж†ЊењГжА° дЇМзЙИиі£зЉЦпЉЪеРХ иОЙ йГ≠йЫ™е≤© йЩИ йЬЗ дЄЙзЙИиі£зЉЦпЉЪйЯ©жЩУжШО еІЬ ж≥Ґ жЧґеЕГзЪУ еЫЫзЙИиі£зЉЦпЉЪиҐБжМѓеЦЬ еіФ жЦМ еЉ†йЫ™е¶Н",
+          "url": "https://paper.people.com.cn/rmrb/pc/content/202612/10/content_30195711.html",
+          "date": "2026-12-10",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "e447f187aab95f",
+          "source": "人民日报",
+          "title": "дї•йЂШиі®йЗПеЕЪеїЇеЉХйҐЖжХЩиВ≤дЇЛдЄЪйЂШиі®йЗПеПСе±ХпЉИжЭГе®БиЃњи∞И¬Је≠¶дє†иіѓељїеЕЪзЪДдЇМеНБе±КдЇФдЄ≠еЕ®дЉЪз≤Њз•ЮпЉЙ",
+          "url": "https://paper.people.com.cn/rmrb/pc/content/202612/10/content_30195707.html",
+          "date": "2026-12-10",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "cb5f791bd0b70e",
+          "source": "人民日报",
+          "title": "еЖЬдЄЪеЖЬжЭСзО∞дї£еМЦиєДзЦЊж≠•з®≥пЉИеЉАе±АдєЛеєізЬЛиІДеИТиРљеЃЮињЫеЇ¶жЭ°пЉЙ",
+          "url": "https://paper.people.com.cn/rmrb/pc/content/202612/10/content_30195706.html",
+          "date": "2026-12-10",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "d723d4f9564ab3",
+          "source": "人民日报",
+          "title": "жЧ†жДІдЇОжЧґдї£еПђеФ§пЉМжЧ†жДІдЇОеЕЪеТМдЇЇж∞СжЬЯеЊЕ",
+          "url": "https://paper.people.com.cn/rmrb/pc/content/202612/10/content_30195710.html",
+          "date": "2026-12-10",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "0649bfe530d2f0",
+          "source": "人民日报",
+          "title": "“不断增强我国发展的确定性和可持续性”",
+          "url": "https://paper.people.com.cn/rmrb/pc/content/202612/10/content_30195688.html",
+          "date": "2026-12-10",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "780b141c80da38",
+          "source": "人民日报",
+          "title": "“中国新疆历史文化与社会发展”研讨会在巴库举行",
+          "url": "https://paper.people.com.cn/rmrb/pc/content/202612/10/content_30195705.html",
+          "date": "2026-12-10",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "c0831c3da95116",
+          "source": "人民日报",
+          "title": "“中美民众对话2026”聚焦夯实中美关系民众基础",
+          "url": "https://paper.people.com.cn/rmrb/pc/content/202612/10/content_30195704.html",
+          "date": "2026-12-10",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "3bb2a1835b5ae2",
+          "source": "人民日报",
+          "title": "为“大金砖合作”高质量发展汇聚更多合力（和音）",
+          "url": "https://paper.people.com.cn/rmrb/pc/content/202612/10/content_30195698.html",
+          "date": "2026-12-10",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "ba248c93b669ef",
+          "source": "人民日报",
+          "title": "从两张报表到两张名片",
+          "url": "https://paper.people.com.cn/rmrb/pc/content/202612/10/content_30195692.html",
+          "date": "2026-12-10",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "d29dc7ea4b5e59",
+          "source": "人民日报",
+          "title": "何维主持中智议会政治对话委员会第十七次会议",
+          "url": "https://paper.people.com.cn/rmrb/pc/content/202612/10/content_30195702.html",
+          "date": "2026-12-10",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "afd2947d7fce6b",
+          "source": "人民日报",
+          "title": "何维率团出席国际人道法倡议高级别会议",
+          "url": "https://paper.people.com.cn/rmrb/pc/content/202612/10/content_30195701.html",
+          "date": "2026-12-10",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "b69b08d050984b",
+          "source": "人民日报",
+          "title": "凝聚团结合作力量，开启金砖第三个“金色十年”",
+          "url": "https://paper.people.com.cn/rmrb/pc/content/202612/10/content_30195697.html",
+          "date": "2026-12-10",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "ec236867b3b650",
+          "source": "人民日报",
+          "title": "发布《军队战略规划工作条例》",
+          "url": "https://paper.people.com.cn/rmrb/pc/content/202612/10/content_30195686.html",
+          "date": "2026-12-10",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "8422c70476847d",
+          "source": "人民日报",
+          "title": "把艺术创造写在党和人民奋斗的壮阔征程上",
+          "url": "https://paper.people.com.cn/rmrb/pc/content/202612/10/content_30195693.html",
+          "date": "2026-12-10",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "53f41bb5ba2425",
+          "source": "人民日报",
+          "title": "无愧于时代召唤，无愧于党和人民期待",
+          "url": "https://paper.people.com.cn/rmrb/pc/content/202612/10/content_30195689.html",
+          "date": "2026-12-10",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "8a398c050978dd",
+          "source": "人民日报",
+          "title": "欧美同学会第四届国际智库论坛在深圳开幕",
+          "url": "https://paper.people.com.cn/rmrb/pc/content/202612/10/content_30195703.html",
+          "date": "2026-12-10",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "ea7e3e0965bc38",
+          "source": "人民日报",
+          "title": "赵乐际在“中立之友小组”成员国议会领导人第三次会议上发表视频致辞",
+          "url": "https://paper.people.com.cn/rmrb/pc/content/202612/10/content_30195690.html",
+          "date": "2026-12-10",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "f2ffd4f34f0433",
+          "source": "人民日报",
+          "title": "赵乐际将访问阿尔及利亚、印度尼西亚",
+          "url": "https://paper.people.com.cn/rmrb/pc/content/202612/10/content_30195696.html",
+          "date": "2026-12-10",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "8e8ba5a29f80d3",
+          "source": "人民日报",
+          "title": "韩正会见英国伦敦金融城市长马博睿",
+          "url": "https://paper.people.com.cn/rmrb/pc/content/202612/10/content_30195691.html",
+          "date": "2026-12-10",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "f5dc95d2fe5c12",
+          "source": "人民日报",
+          "title": "风浪再大，以“和”为舟就能靠岸",
+          "url": "https://paper.people.com.cn/rmrb/pc/content/202612/10/content_30195694.html",
+          "date": "2026-12-10",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "ea4d5df8207819",
+          "source": "光明日报",
+          "title": "“航天超市”焕新升级",
+          "url": "https://epaper.gmw.cn/gmrb/html/content/202612/10/content_32582.html",
+          "date": "2026-12-10",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "8e48b5fc0f2c8f",
+          "source": "光明日报",
+          "title": "【光明时评】专业调整应兼顾向“新”向“深”",
+          "url": "https://epaper.gmw.cn/gmrb/html/content/202612/10/content_32578.html",
+          "date": "2026-12-10",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "ba822bd10a54a8",
+          "source": "光明日报",
+          "title": "【光明时评】推动数字红利人人共享",
+          "url": "https://epaper.gmw.cn/gmrb/html/content/202612/10/content_32577.html",
+          "date": "2026-12-10",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "aae8b902108ada",
+          "source": "光明日报",
+          "title": "【光明论坛】切实提升党内法规执行力",
+          "url": "https://epaper.gmw.cn/gmrb/html/content/202612/10/content_32575.html",
+          "date": "2026-12-10",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "e7d821bcf474d7",
+          "source": "光明日报",
+          "title": "【光明论坛】加快人工智能全球治理法治化",
+          "url": "https://epaper.gmw.cn/gmrb/html/content/202612/10/content_32576.html",
+          "date": "2026-12-10",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "bbb9d2a1b0ba64",
+          "source": "光明日报",
+          "title": "【大美中国】梯田风光",
+          "url": "https://epaper.gmw.cn/gmrb/html/content/202612/10/content_32553.html",
+          "date": "2026-12-10",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "c598055b4a24ed",
+          "source": "光明日报",
+          "title": "中蒙第二条跨境铁路铺轨完成",
+          "url": "https://epaper.gmw.cn/gmrb/html/content/202612/10/content_32573.html",
+          "date": "2026-12-10",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "4e0245b68c5019",
+          "source": "光明日报",
+          "title": "互利共赢 包容发展",
+          "url": "https://epaper.gmw.cn/gmrb/html/content/202612/10/content_32556.html",
+          "date": "2026-12-10",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "b9b6381aa443f1",
+          "source": "光明日报",
+          "title": "以“攀登者”立梁 以“淬炼者”成器",
+          "url": "https://epaper.gmw.cn/gmrb/html/content/202612/10/content_32579.html",
+          "date": "2026-12-10",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "56d4536a3c4bd0",
+          "source": "光明日报",
+          "title": "冬日乡村美如画",
+          "url": "https://epaper.gmw.cn/gmrb/html/content/202612/10/content_32571.html",
+          "date": "2026-12-10",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "2d988646d6d41e",
+          "source": "光明日报",
+          "title": "创作更多有生命、有灵魂、有温度的作品",
+          "url": "https://epaper.gmw.cn/gmrb/html/content/202612/10/content_32555.html",
+          "date": "2026-12-10",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "fc2742ff606c7d",
+          "source": "光明日报",
+          "title": "周世宁院士逝世",
+          "url": "https://epaper.gmw.cn/gmrb/html/content/202612/10/content_32585.html",
+          "date": "2026-12-10",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "32b640dbfcdeba",
+          "source": "光明日报",
+          "title": "宁夏：算电协同 强劲动能",
+          "url": "https://epaper.gmw.cn/gmrb/html/content/202612/10/content_32559.html",
+          "date": "2026-12-10",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "e2b90692b32147",
+          "source": "光明日报",
+          "title": "山河作课堂 大地写教材",
+          "url": "https://epaper.gmw.cn/gmrb/html/content/202612/10/content_32586.html",
+          "date": "2026-12-10",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "ba3a01374e0e47",
+          "source": "光明日报",
+          "title": "广东：打通中试 成果落地",
+          "url": "https://epaper.gmw.cn/gmrb/html/content/202612/10/content_32557.html",
+          "date": "2026-12-10",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "dd99d05d0f01c2",
+          "source": "光明日报",
+          "title": "无愧于时代召唤，无愧于党和人民期待",
+          "url": "https://epaper.gmw.cn/gmrb/html/content/202612/10/content_32554.html",
+          "date": "2026-12-10",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "41ba9579855786",
+          "source": "光明日报",
+          "title": "河南三门峡：力解急难愁盼 擦亮为民底色",
+          "url": "https://epaper.gmw.cn/gmrb/html/content/202612/10/content_32572.html",
+          "date": "2026-12-10",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "c7affef98252b6",
+          "source": "光明日报",
+          "title": "湖南师范大学：引入前沿技术 培育复合人才",
+          "url": "https://epaper.gmw.cn/gmrb/html/content/202612/10/content_32584.html",
+          "date": "2026-12-10",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "c262531be6138f",
+          "source": "光明日报",
+          "title": "聚共识 汇众智 促发展",
+          "url": "https://epaper.gmw.cn/gmrb/html/content/202612/10/content_32580.html",
+          "date": "2026-12-10",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "5cff86fe764326",
+          "source": "光明日报",
+          "title": "让宪法精神走进生活、融入日常",
+          "url": "https://epaper.gmw.cn/gmrb/html/content/202612/10/content_32581.html",
+          "date": "2026-12-10",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "89e1c41daca62b",
+          "source": "光明日报",
+          "title": "赵乐际在“中立之友小组”成员国议会领导人第三次会议上发表视频致辞",
+          "url": "https://epaper.gmw.cn/gmrb/html/content/202612/10/content_32568.html",
+          "date": "2026-12-10",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "361eae0d134d6d",
+          "source": "光明日报",
+          "title": "赵乐际将访问阿尔及利亚、印度尼西亚",
+          "url": "https://epaper.gmw.cn/gmrb/html/content/202612/10/content_32569.html",
+          "date": "2026-12-10",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "36315734279c38",
+          "source": "光明日报",
+          "title": "重庆：制造提质 向新求强",
+          "url": "https://epaper.gmw.cn/gmrb/html/content/202612/10/content_32558.html",
+          "date": "2026-12-10",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "e9a568c3ad2c4e",
+          "source": "光明日报",
+          "title": "韩正会见英国伦敦金融城市长马博睿",
+          "url": "https://epaper.gmw.cn/gmrb/html/content/202612/10/content_32570.html",
+          "date": "2026-12-10",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "044e283f162684",
+          "source": "光明日报",
+          "title": "黑龙江：数智赋能 焕新产业",
+          "url": "https://epaper.gmw.cn/gmrb/html/content/202612/10/content_32560.html",
+          "date": "2026-12-10",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "48f8ce64d74d4f",
+          "source": "新华社",
+          "title": "中方强调刚果（金）东部必须立即实现停火",
+          "url": "https://www.news.cn/20261210/3429ab933e7e461ebd9a91e767aff58c/c.html",
+          "date": "2026-12-10",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "51ebf29a61f2b5",
+          "source": "新华社",
+          "title": "乌欧美代表在布鲁塞尔举行会谈",
+          "url": "https://www.news.cn/20261210/de04df98f14f4fd9898bbbfc7e21a86c/c.html",
+          "date": "2026-12-10",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "51a51f6682552c",
+          "source": "新华社",
+          "title": "伊朗称两艘油轮在霍尔木兹海峡爆炸起火",
+          "url": "https://www.news.cn/20261210/08ced7495a0b4619a928f5362a68525a/c.html",
+          "date": "2026-12-10",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "9012d1c39b54ad",
+          "source": "新华社",
+          "title": "众议院通过政府临时拨款法案",
+          "url": "https://www.news.cn/world/20261210/fbf1c6fd775e4a32be0b771c2c39d6b6/c.html",
+          "date": "2026-12-10",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "3b2b56da61af26",
+          "source": "新华社",
+          "title": "俄方称俄西南部塔甘罗格市遭袭致8人死亡",
+          "url": "https://www.news.cn/20261210/762c2a5917b84b69be954984e209f943/c.html",
+          "date": "2026-12-10",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "c4c0710b8987f9",
+          "source": "新华社",
+          "title": "俄法院延长涉间谍案日本记者羁押期至明年3月",
+          "url": "https://www.news.cn/20261210/3f3e1f5302284caa89a68486d1ce6060/c.html",
+          "date": "2026-12-10",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "dcb934d5cc3afc",
+          "source": "新华社",
+          "title": "哥伦比亚军方击毙约20名非法武装组织成员",
+          "url": "https://www.news.cn/20261210/b7e973b166a84433bc2f16e30c94b9d4/c.html",
+          "date": "2026-12-10",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "b75ea57d58a84d",
+          "source": "新华社",
+          "title": "哥伦比亚发生疑似针对总统的恐袭 致一死一伤",
+          "url": "https://www.news.cn/20261210/2bd034d5bca4410197410a23e9c132e6/c.html",
+          "date": "2026-12-10",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "1a95069b345d3d",
+          "source": "新华社",
+          "title": "巴拉圭遭遇强风暴袭击 已致11人死亡",
+          "url": "https://www.news.cn/20261210/ed3a9e07cd7a4031bd39e587ef5bfcaf/c.html",
+          "date": "2026-12-10",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "ba7ee02bdeddc4",
+          "source": "新华社",
+          "title": "巴西一电力塔倒塌造成至少6人死亡",
+          "url": "https://www.news.cn/20261210/67c09d7ab45e4a81a187430e1655da02/c.html",
+          "date": "2026-12-10",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "3bd0fe0e1921b3",
+          "source": "新华社",
+          "title": "德媒：照片比对进一步确认“北溪”案涉案人员身份",
+          "url": "https://www.news.cn/20261210/b69b44408e76402b8f6dcab774090301/c.html",
+          "date": "2026-12-10",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "82174416a45fb0",
+          "source": "新华社",
+          "title": "新华社快讯：美联储宣布加息25个基点",
+          "url": "https://www.news.cn/20261210/4c07ff8c6fb9497da9f98db023e4e304/c.html",
+          "date": "2026-12-10",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "d6aca1afeea261",
+          "source": "新华社",
+          "title": "法国启动常规纵深打击弹道导弹项目筹备工作",
+          "url": "https://www.news.cn/20261210/cdd47c6a1aa94b5a82bae733c6c73ad9/c.html",
+          "date": "2026-12-10",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "a2bbcca87f618c",
+          "source": "新华社",
+          "title": "美国众议院通过政府临时拨款法案",
+          "url": "https://www.news.cn/20261210/e258cb1088664fae83904532341dceb1/c.html",
+          "date": "2026-12-10",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "5ffb0b266d0224",
+          "source": "新华社",
+          "title": "美媒：美联邦调查局局长秘访俄罗斯",
+          "url": "https://www.news.cn/world/20261210/a82e912758dd49f480084ab79d224f32/c.html",
+          "date": "2026-12-10",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "a315c7cf922136",
+          "source": "新华社",
+          "title": "美联储加息25个基点",
+          "url": "https://www.news.cn/fortune/20261210/9d00eab7718643e1bc8d9fdde961dd7c/c.html",
+          "date": "2026-12-10",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "18f2b05369f8c4",
+          "source": "新华社",
+          "title": "鲁比奥：俄乌冲突难以速决 泽连斯基对美“忘恩负义”",
+          "url": "https://www.news.cn/world/20261210/17769faa841d4df98cc7f8e383e2bc04/c.html",
+          "date": "2026-12-10",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "2b3af6eb32307d",
+          "source": "新华社",
+          "title": "默茨否认基民盟议员在州长选举中支持选择党",
+          "url": "https://www.news.cn/20261210/b68da332369e455397eede6c8f4d46a8/c.html",
+          "date": "2026-12-10",
+          "keyword": "综合时政"
+        }
+      ],
+      "sourceStatus": [
+        {
+          "source": "新闻联播",
+          "status": "error",
+          "count": 0,
+          "duration": 11.9,
+          "message": "404 Client Error: Not Found for url: https://tv.cctv.com/lm/xwlb/day/20261210.shtml"
+        },
+        {
+          "source": "人民日报",
+          "status": "ok",
+          "count": 23,
+          "duration": 2.4
+        },
+        {
+          "source": "新华社",
+          "status": "ok",
+          "count": 18,
+          "duration": 2.0
+        },
+        {
+          "source": "半月谈",
+          "status": "ok",
+          "count": 0,
+          "duration": 10.5
+        },
+        {
+          "source": "求是",
+          "status": "ok",
+          "count": 0,
+          "duration": 9.9
+        },
+        {
+          "source": "光明日报",
+          "status": "ok",
+          "count": 27,
+          "duration": 1.8
+        },
+        {
+          "source": "南方周末",
+          "status": "ok",
+          "count": 0,
+          "duration": 14.2
+        },
+        {
+          "source": "学习强国",
+          "status": "ok",
+          "count": 0,
+          "duration": 2.7
+        },
+        {
+          "source": "中国政府网",
+          "status": "ok",
+          "count": 0,
+          "duration": 9.6
+        },
+        {
+          "source": "广东发布",
+          "status": "ok",
+          "count": 0,
+          "duration": 69.6
+        }
+      ]
     }
   ],
-  "generatedAt": "2026-12-09T17:01:17+08:00"
+  "generatedAt": "2026-12-10T07:58:52+08:00"
 };
