@@ -254765,26 +254765,30 @@
     },
     {
       "date": "2026-12-10",
-      "keyword": "习近平",
+      "keyword": "经济",
       "keywords": [
         {
-          "name": "习近平",
-          "count": 10
+          "name": "经济",
+          "count": 16
         },
         {
-          "name": "经济",
-          "count": 8
+          "name": "习近平",
+          "count": 15
         },
         {
           "name": "中国经济",
           "count": 6
         },
         {
-          "name": "科技",
-          "count": 4
+          "name": "人工智能",
+          "count": 3
         },
         {
-          "name": "人工智能",
+          "name": "消费",
+          "count": 3
+        },
+        {
+          "name": "科技",
           "count": 3
         },
         {
@@ -254794,13 +254798,137 @@
         {
           "name": "就业",
           "count": 2
-        },
-        {
-          "name": "教育",
-          "count": 2
         }
       ],
       "articles": [
+        {
+          "id": "094c441ba50b1b",
+          "source": "中国政府网",
+          "title": "中央经济工作会议在北京举行 习近平发表重要讲话",
+          "url": "https://www.gov.cn/yaowen/liebiao/202612/content_7088335.htm",
+          "date": "2026-12-10",
+          "keyword": "经济"
+        },
+        {
+          "id": "8762e15fcd8cbe",
+          "source": "中国政府网",
+          "title": "中央经济工作会议：做好2027年经济工作，要把握好这些重大问题",
+          "url": "https://www.gov.cn/zhengce/jiedu/tujie/202612/content_7088348.htm",
+          "date": "2026-12-10",
+          "keyword": "经济"
+        },
+        {
+          "id": "e5882e39b540f4",
+          "source": "中国政府网",
+          "title": "习近平出席中央经济工作会议并发表重要讲话",
+          "url": "https://www.gov.cn/home/toutu/202612/content_7088344.htm",
+          "date": "2026-12-10",
+          "keyword": "经济"
+        },
+        {
+          "id": "d2717a9caef3a1",
+          "source": "学习强国",
+          "title": "中国经济既要抓住全球机遇又要释放国内动能",
+          "url": "https://www.xuexi.cn/lgpage/detail/index.html?id=3065320415148621901&item_id=3065320415148621901",
+          "date": "2026-12-10",
+          "keyword": "经济"
+        },
+        {
+          "id": "4c8c2a2349e169",
+          "source": "学习强国",
+          "title": "加入世贸组织25年来 中国经济总量增长超11倍",
+          "url": "https://www.xuexi.cn/lgpage/detail/index.html?id=2282291605896389851&item_id=2282291605896389851",
+          "date": "2026-12-10",
+          "keyword": "经济"
+        },
+        {
+          "id": "5082679a575371",
+          "source": "广东发布",
+          "title": "以习近平同志为核心的党中央引领“十五五”开局之年中国经济向新向优向好",
+          "url": "https://www.gd.gov.cn/gdywdt/ttxw/content/post_4991945.html",
+          "date": "2026-12-10",
+          "keyword": "经济"
+        },
+        {
+          "id": "48975224e63683",
+          "source": "广东发布",
+          "title": "珠海举办低空经济产业招商推介会 16个低空经济合作项目签约",
+          "url": "https://www.gd.gov.cn/gdywdt/dsdt/content/post_4991988.html",
+          "date": "2026-12-10",
+          "keyword": "经济"
+        },
+        {
+          "id": "a587d0c992e75d",
+          "source": "新华社",
+          "title": "中国经济面面观丨解码“中餐”申遗背后的文化内核",
+          "url": "https://www.news.cn/fortune/20261210/56d3e02fcaef4b6caa543bfe8812fa6a/c.html",
+          "date": "2026-12-10",
+          "keyword": "经济"
+        },
+        {
+          "id": "1acea738848e88",
+          "source": "新华社",
+          "title": "中央经济工作会议在北京举行 习近平 发表重要讲话",
+          "url": "https://www.news.cn/politics/leaders/20261210/42d1d25494a24ccd9e37e8e6ffc1f057/c.html",
+          "date": "2026-12-10",
+          "keyword": "经济"
+        },
+        {
+          "id": "f7161db4e67aeb",
+          "source": "新华社",
+          "title": "习近平出席中央经济工作会议并发表重要讲话",
+          "url": "https://www.news.cn/politics/leaders/20261210/c53b9d864aa84bfe874b3b6be61a42e7/c.html",
+          "date": "2026-12-10",
+          "keyword": "经济"
+        },
+        {
+          "id": "291b905f262288",
+          "source": "新华社",
+          "title": "加入世贸组织以来中国经济总量增长11倍多",
+          "url": "https://www.news.cn/20261210/baa4012f31fb4b38aa3eb27118919321/c.html",
+          "date": "2026-12-10",
+          "keyword": "经济"
+        },
+        {
+          "id": "8d0bb0852dea41",
+          "source": "新闻联播",
+          "title": "中国“入世”25年 经济总量增长超11倍",
+          "url": "https://tv.cctv.com/2026/12/10/VIDEuaghbof8auHNZ5EthJjH261210.shtml",
+          "date": "2026-12-10",
+          "keyword": "经济"
+        },
+        {
+          "id": "02f572632f446c",
+          "source": "新闻联播",
+          "title": "中央经济工作会议在北京举行",
+          "url": "https://tv.cctv.com/2026/12/10/VIDEkGA20IPCRLZ3UyLncvIB261210.shtml",
+          "date": "2026-12-10",
+          "keyword": "经济"
+        },
+        {
+          "id": "4c8abda1f9b068",
+          "source": "新闻联播",
+          "title": "坚定信心、攻坚克难 推动经济持续向新向优向好发展",
+          "url": "https://tv.cctv.com/2026/12/10/VIDE3BSqxXb7TRdQWk6DPRpZ261210.shtml",
+          "date": "2026-12-10",
+          "keyword": "经济"
+        },
+        {
+          "id": "341b5f7e3b0591",
+          "source": "求是",
+          "title": "中国经济在攻坚克难中稳健前行",
+          "url": "https://www.qstheory.cn/20261210/76d02cd510ae44faacc17cdf7a710521/c.html",
+          "date": "2026-12-10",
+          "keyword": "经济"
+        },
+        {
+          "id": "60e06fd07e1f0e",
+          "source": "求是",
+          "title": "中央经济工作会议在北京举行 习近平发表重要讲话",
+          "url": "https://www.qstheory.cn/20261210/4928b7ad231e48bc8447618589c975fd/c.html",
+          "date": "2026-12-10",
+          "keyword": "经济"
+        },
         {
           "id": "65c9fa3f7db73b",
           "source": "人民日报",
@@ -254858,18 +254986,10 @@
           "keyword": "习近平"
         },
         {
-          "id": "5082679a575371",
-          "source": "广东发布",
-          "title": "以习近平同志为核心的党中央引领“十五五”开局之年中国经济向新向优向好",
-          "url": "https://www.gd.gov.cn/gdywdt/ttxw/content/post_4991945.html",
-          "date": "2026-12-10",
-          "keyword": "习近平"
-        },
-        {
-          "id": "1acea738848e88",
-          "source": "新华社",
-          "title": "中央经济工作会议在北京举行 习近平 发表重要讲话",
-          "url": "https://www.news.cn/politics/leaders/20261210/42d1d25494a24ccd9e37e8e6ffc1f057/c.html",
+          "id": "88ff2e4a198dec",
+          "source": "新闻联播",
+          "title": "人民日报评论员文章：适应新形势，更好担负职责和使命——论学习贯彻习近平总书记在中国文联十二大、中国作协十一大开幕式上重要讲话",
+          "url": "https://tv.cctv.com/2026/12/10/VIDEA5iBGm0waoYh4kp3Pzlv261210.shtml",
           "date": "2026-12-10",
           "keyword": "习近平"
         },
@@ -254882,60 +255002,12 @@
           "keyword": "习近平"
         },
         {
-          "id": "d2717a9caef3a1",
-          "source": "学习强国",
-          "title": "中国经济既要抓住全球机遇又要释放国内动能",
-          "url": "https://www.xuexi.cn/lgpage/detail/index.html?id=3065320415148621901&item_id=3065320415148621901",
+          "id": "e7d821bcf474d7",
+          "source": "光明日报",
+          "title": "【光明论坛】加快人工智能全球治理法治化",
+          "url": "https://epaper.gmw.cn/gmrb/html/content/202612/10/content_32576.html",
           "date": "2026-12-10",
-          "keyword": "经济"
-        },
-        {
-          "id": "4c8c2a2349e169",
-          "source": "学习强国",
-          "title": "加入世贸组织25年来 中国经济总量增长超11倍",
-          "url": "https://www.xuexi.cn/lgpage/detail/index.html?id=2282291605896389851&item_id=2282291605896389851",
-          "date": "2026-12-10",
-          "keyword": "经济"
-        },
-        {
-          "id": "48975224e63683",
-          "source": "广东发布",
-          "title": "珠海举办低空经济产业招商推介会 16个低空经济合作项目签约",
-          "url": "https://www.gd.gov.cn/gdywdt/dsdt/content/post_4991988.html",
-          "date": "2026-12-10",
-          "keyword": "经济"
-        },
-        {
-          "id": "a587d0c992e75d",
-          "source": "新华社",
-          "title": "中国经济面面观丨解码“中餐”申遗背后的文化内核",
-          "url": "https://www.news.cn/fortune/20261210/56d3e02fcaef4b6caa543bfe8812fa6a/c.html",
-          "date": "2026-12-10",
-          "keyword": "经济"
-        },
-        {
-          "id": "291b905f262288",
-          "source": "新华社",
-          "title": "加入世贸组织以来中国经济总量增长11倍多",
-          "url": "https://www.news.cn/20261210/baa4012f31fb4b38aa3eb27118919321/c.html",
-          "date": "2026-12-10",
-          "keyword": "经济"
-        },
-        {
-          "id": "341b5f7e3b0591",
-          "source": "求是",
-          "title": "中国经济在攻坚克难中稳健前行",
-          "url": "https://www.qstheory.cn/20261210/76d02cd510ae44faacc17cdf7a710521/c.html",
-          "date": "2026-12-10",
-          "keyword": "经济"
-        },
-        {
-          "id": "4f04e18edaa5c7",
-          "source": "学习强国",
-          "title": "从制造到智造：科技向新 动能更新",
-          "url": "https://www.xuexi.cn/lgpage/detail/index.html?id=13405611249648052805&item_id=13405611249648052805",
-          "date": "2026-12-10",
-          "keyword": "科技"
+          "keyword": "人工智能"
         },
         {
           "id": "c8e56c89d08fd6",
@@ -254946,28 +255018,20 @@
           "keyword": "科技"
         },
         {
+          "id": "4de3e92e545704",
+          "source": "学习强国",
+          "title": "胖东来现象调查：从一家地方商超看如何培育良好消费生态",
+          "url": "https://www.xuexi.cn/lgpage/detail/index.html?id=12932249951693298996&item_id=12932249951693298996",
+          "date": "2026-12-10",
+          "keyword": "消费"
+        },
+        {
           "id": "a495bdcd0def29",
           "source": "学习强国",
           "title": "长春电子科技学院学生雪地起舞 助力大冬会！",
           "url": "https://www.xuexi.cn/lgpage/detail/index.html?id=3880324263968285314&item_id=3880324263968285314",
           "date": "2026-12-10",
           "keyword": "科技"
-        },
-        {
-          "id": "0a79d449a8bbd7",
-          "source": "新华社",
-          "title": "科技赋能“美丽产业” 云南现代化花卉产业观察",
-          "url": "https://www.news.cn/local/20261210/cc45e19a7d0d4d59992804e11c7f29ba/c.html",
-          "date": "2026-12-10",
-          "keyword": "科技"
-        },
-        {
-          "id": "e7d821bcf474d7",
-          "source": "光明日报",
-          "title": "【光明论坛】加快人工智能全球治理法治化",
-          "url": "https://epaper.gmw.cn/gmrb/html/content/202612/10/content_32576.html",
-          "date": "2026-12-10",
-          "keyword": "人工智能"
         },
         {
           "id": "b6a47a92010dc1",
@@ -254986,20 +255050,36 @@
           "keyword": "人工智能"
         },
         {
+          "id": "9c0dcdf120a4fd",
+          "source": "新华社",
+          "title": "消费新图景丨县域消费焕新，家门口遇见品质生活",
+          "url": "https://www.news.cn/fortune/20261210/d6e645d46db245fcae9897690626f96f/c.html",
+          "date": "2026-12-10",
+          "keyword": "消费"
+        },
+        {
+          "id": "0a79d449a8bbd7",
+          "source": "新华社",
+          "title": "科技赋能“美丽产业” 云南现代化花卉产业观察",
+          "url": "https://www.news.cn/local/20261210/cc45e19a7d0d4d59992804e11c7f29ba/c.html",
+          "date": "2026-12-10",
+          "keyword": "科技"
+        },
+        {
+          "id": "e9e12ab10fa58c",
+          "source": "新闻联播",
+          "title": "打造消费新场景 激发冬季消费活力",
+          "url": "https://tv.cctv.com/2026/12/10/VIDEt1Lsco6xYSexrAOd7aXv261210.shtml",
+          "date": "2026-12-10",
+          "keyword": "消费"
+        },
+        {
           "id": "3bb2a1835b5ae2",
           "source": "人民日报",
           "title": "为“大金砖合作”高质量发展汇聚更多合力（和音）",
           "url": "https://paper.people.com.cn/rmrb/pc/content/202612/10/content_30195698.html",
           "date": "2026-12-10",
           "keyword": "高质量发展"
-        },
-        {
-          "id": "df66102a0dc58f",
-          "source": "学习强国",
-          "title": "AI赋能教育，法治如何不缺位？",
-          "url": "https://www.xuexi.cn/lgpage/detail/index.html?id=5322915929270335508&item_id=5322915929270335508",
-          "date": "2026-12-10",
-          "keyword": "教育"
         },
         {
           "id": "d9fa90c1e665c5",
@@ -255024,14 +255104,6 @@
           "url": "https://www.xuexi.cn/lgpage/detail/index.html?id=13921234278705601407&item_id=13921234278705601407",
           "date": "2026-12-10",
           "keyword": "就业"
-        },
-        {
-          "id": "038b63fe58f72d",
-          "source": "学习强国",
-          "title": "山东潍坊：聚力中考改革重塑教育生态",
-          "url": "https://www.xuexi.cn/lgpage/detail/index.html?id=3756237193424862477&item_id=3756237193424862477",
-          "date": "2026-12-10",
-          "keyword": "教育"
         },
         {
           "id": "4bfc72f571d20b",
@@ -255506,6 +255578,14 @@
           "keyword": "综合时政"
         },
         {
+          "id": "df66102a0dc58f",
+          "source": "学习强国",
+          "title": "AI赋能教育，法治如何不缺位？",
+          "url": "https://www.xuexi.cn/lgpage/detail/index.html?id=5322915929270335508&item_id=5322915929270335508",
+          "date": "2026-12-10",
+          "keyword": "综合时政"
+        },
+        {
           "id": "75305f702170c7",
           "source": "学习强国",
           "title": "“山城红”浸润学子心",
@@ -255730,6 +255810,14 @@
           "keyword": "综合时政"
         },
         {
+          "id": "038b63fe58f72d",
+          "source": "学习强国",
+          "title": "山东潍坊：聚力中考改革重塑教育生态",
+          "url": "https://www.xuexi.cn/lgpage/detail/index.html?id=3756237193424862477&item_id=3756237193424862477",
+          "date": "2026-12-10",
+          "keyword": "综合时政"
+        },
+        {
           "id": "fb098d5a10969b",
           "source": "学习强国",
           "title": "山西为2.8万名困难毕业生建帮扶台账",
@@ -255794,6 +255882,14 @@
           "keyword": "综合时政"
         },
         {
+          "id": "9fa54d3c20e4ae",
+          "source": "学习强国",
+          "title": "李鸿忠会见“2026中国中东欧政党对话”外方代表",
+          "url": "https://www.xuexi.cn/lgpage/detail/index.html?id=5469517680233878271&item_id=5469517680233878271",
+          "date": "2026-12-10",
+          "keyword": "综合时政"
+        },
+        {
           "id": "53871dfb6e40c3",
           "source": "学习强国",
           "title": "河北省选取13所高校开展学科交叉试点",
@@ -255854,14 +255950,6 @@
           "source": "学习强国",
           "title": "群众的期盼，在每间教室里得到回应",
           "url": "https://www.xuexi.cn/lgpage/detail/index.html?id=9545529150917550598&item_id=9545529150917550598",
-          "date": "2026-12-10",
-          "keyword": "综合时政"
-        },
-        {
-          "id": "4de3e92e545704",
-          "source": "学习强国",
-          "title": "胖东来现象调查：从一家地方商超看如何培育良好消费生态",
-          "url": "https://www.xuexi.cn/lgpage/detail/index.html?id=12932249951693298996&item_id=12932249951693298996",
           "date": "2026-12-10",
           "keyword": "综合时政"
         },
@@ -255962,10 +256050,18 @@
           "keyword": "综合时政"
         },
         {
-          "id": "06015e72a4c3fb",
+          "id": "08b4932df2287c",
           "source": "新华社",
-          "title": "“地狱船”悲剧警示后人",
-          "url": "https://www.news.cn/world/20261210/c3acfe46be9a4917bd9571f208545ac5/c.html",
+          "title": "731部队从日企大量采购细菌战设备档案首次公开",
+          "url": "https://www.news.cn/world/20261210/4c0abbcab6a040d88456a188e18d9d49/c.html",
+          "date": "2026-12-10",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "11177897779b1c",
+          "source": "新华社",
+          "title": "“为人民做点事”，他跨越山海托举起中国航天事业",
+          "url": "https://www.news.cn/politics/20261210/2be7742ec4ab4ba7ba48c78ea2ffc216/c.html",
           "date": "2026-12-10",
           "keyword": "综合时政"
         },
@@ -255974,6 +256070,22 @@
           "source": "新华社",
           "title": "“真相”让人们看清日本侵略中国东北的真相",
           "url": "https://www.news.cn/politics/20261210/32e17cd1a13c42c99d1d4d91b6ecbc2a/c.html",
+          "date": "2026-12-10",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "20573a97ed84e8",
+          "source": "新华社",
+          "title": "《面向未来的offer——新职业图鉴》出版发行",
+          "url": "https://www.news.cn/20261210/e5be754d42124babab6a5abd08e64084/c.html",
+          "date": "2026-12-10",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "1396fda1a3e685",
+          "source": "新华社",
+          "title": "一颗鸡蛋涨价背后的台湾民生账",
+          "url": "https://www.news.cn/tw/20261210/1cb2fbf4f6a24302818eccf4e2398836/c.html",
           "date": "2026-12-10",
           "keyword": "综合时政"
         },
@@ -255990,14 +256102,6 @@
           "source": "新华社",
           "title": "世界最大直径高铁盾构机“领航号”贯通穿越长江隧道",
           "url": "https://www.news.cn/tech/20261210/d7a42e7f1195448ebf374f7ce37baa28/c.html",
-          "date": "2026-12-10",
-          "keyword": "综合时政"
-        },
-        {
-          "id": "7e0f6ca4cb715a",
-          "source": "新华社",
-          "title": "业界人士看好中国与海湾国家投资合作前景",
-          "url": "https://www.news.cn/20261210/9d836eec068040f4becac0f737aac535/c.html",
           "date": "2026-12-10",
           "keyword": "综合时政"
         },
@@ -256026,10 +256130,26 @@
           "keyword": "综合时政"
         },
         {
-          "id": "d0dc84b34a6fd1",
+          "id": "5a2e7a48d73f53",
           "source": "新华社",
-          "title": "中方：国际刑事法庭余留机制已具备关停条件",
-          "url": "https://www.news.cn/world/20261210/0b40d0bece10443aa977da0da1f29ae7/c.html",
+          "title": "中方愿同各方共建公正合理包容的全球人权治理体系",
+          "url": "https://www.news.cn/world/20261210/07a645754cb243cf81f55071dcba75cd/c.html",
+          "date": "2026-12-10",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "1b00d8bf5eaa4b",
+          "source": "新华社",
+          "title": "中老缅泰湄公河联合巡逻执法15年巡航超11万公里",
+          "url": "https://www.news.cn/politics/20261210/b6fa51a5f07a42d782aae8565c2aaf3e/c.html",
+          "date": "2026-12-10",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "4ba98ac817d8c9",
+          "source": "新华社",
+          "title": "亚太青年科学家共话可持续发展与全球治理",
+          "url": "https://www.news.cn/20261210/9395f5e71c784bf0802a7e4e8ad466b0/c.html",
           "date": "2026-12-10",
           "keyword": "综合时政"
         },
@@ -256050,30 +256170,6 @@
           "keyword": "综合时政"
         },
         {
-          "id": "816d34ccae9895",
-          "source": "新华社",
-          "title": "关注历史经典产业丨宁夏隆德：青砖上的守艺与兴业",
-          "url": "https://www.news.cn/politics/20261210/819c84dbfccc472e9c770db0ebb227fb/c.html",
-          "date": "2026-12-10",
-          "keyword": "综合时政"
-        },
-        {
-          "id": "a1b19aac4fc24f",
-          "source": "新华社",
-          "title": "冰雪那达慕：冻天冻地，但架不住它好玩啊",
-          "url": "https://www.news.cn/sports/20261210/49efa44c7e0a4bacbac125c3209026cc/c.html",
-          "date": "2026-12-10",
-          "keyword": "综合时政"
-        },
-        {
-          "id": "eaf1b0862ceed8",
-          "source": "新华社",
-          "title": "出现哪些信号要警惕慢阻肺",
-          "url": "https://www.news.cn/politics/20261210/3c31f93b36c34be7b922c7a25d31e9a0/c.html",
-          "date": "2026-12-10",
-          "keyword": "综合时政"
-        },
-        {
           "id": "0a4a6599f1f0cb",
           "source": "新华社",
           "title": "前11个月全国跨省异地就医直接结算惠及3.4亿人次",
@@ -256090,14 +256186,6 @@
           "keyword": "综合时政"
         },
         {
-          "id": "e22047123e9916",
-          "source": "新华社",
-          "title": "加拿大政府网络遭黑客攻击引发担忧",
-          "url": "https://www.news.cn/20261210/3e30651d1df440c4b9c942d4a3e2dbc7/c.html",
-          "date": "2026-12-10",
-          "keyword": "综合时政"
-        },
-        {
           "id": "9cd59b063e7c41",
           "source": "新华社",
           "title": "原大连市城乡建设委员会副巡视员迟培成接受审查调查",
@@ -256106,34 +256194,10 @@
           "keyword": "综合时政"
         },
         {
-          "id": "1f0ffa399cfa3f",
-          "source": "新华社",
-          "title": "哥伦比亚总统险遭无人机暗杀",
-          "url": "https://www.news.cn/world/20261210/6b5eb4e4a52b420590c9b30e44ab43e1/c.html",
-          "date": "2026-12-10",
-          "keyword": "综合时政"
-        },
-        {
-          "id": "245043f5aa3aaa",
-          "source": "新华社",
-          "title": "哪类人群需检测肺功能",
-          "url": "https://www.news.cn/politics/20261210/baa107e2048c498790b2917eedde0168/c.html",
-          "date": "2026-12-10",
-          "keyword": "综合时政"
-        },
-        {
           "id": "11e4695d9bcbb2",
           "source": "新华社",
           "title": "国内成品油价格不作调整",
           "url": "https://www.news.cn/fortune/20261210/96bd3576229e4627a5cd5f4e9204a7ea/c.html",
-          "date": "2026-12-10",
-          "keyword": "综合时政"
-        },
-        {
-          "id": "eaa530b3b2d1bc",
-          "source": "新华社",
-          "title": "国际航协称伊朗战事致各航司累计多飞7330万公里",
-          "url": "https://www.news.cn/20261210/74c3361515834e408837f9612bc1c673/c.html",
           "date": "2026-12-10",
           "keyword": "综合时政"
         },
@@ -256154,18 +256218,18 @@
           "keyword": "综合时政"
         },
         {
-          "id": "b587a6697859cd",
+          "id": "744375d76bfdcf",
           "source": "新华社",
-          "title": "外交部：对日方有关动向必须高度警惕、坚决遏制",
-          "url": "https://www.news.cn/world/20261210/62f4a04c40ae47a59ae860a9898a7891/c.html",
+          "title": "外交部：对日方有关动向必须高度警惕、坚决遏止",
+          "url": "https://www.news.cn/world/20261210/d8f095bf02b84431a48d5f5c85b0e291/c.html",
           "date": "2026-12-10",
           "keyword": "综合时政"
         },
         {
-          "id": "f9ba9b0bd0d196",
+          "id": "04cbe115dbe8b1",
           "source": "新华社",
-          "title": "天津市宝坻区政协原党组成员、副主席刘守仲被开除党籍和公职",
-          "url": "https://www.news.cn/20261210/bc09c0dbbd5948f5b370539413b5bd0f/c.html",
+          "title": "天津市宝坻区政协原党组成员、副主席刘守仲被“双开”",
+          "url": "https://www.news.cn/20261210/b21b7f0985e7429e8890a442b1eb1a5a/c.html",
           "date": "2026-12-10",
           "keyword": "综合时政"
         },
@@ -256178,18 +256242,18 @@
           "keyword": "综合时政"
         },
         {
-          "id": "f3e2bf5f8fa86b",
+          "id": "a40b612b04deb7",
           "source": "新华社",
-          "title": "寒潮来袭 这群人在大山里架设电力“天路”",
-          "url": "https://www.news.cn/photo/20261210/90bdb9b491954c33ae04f1b998981866/c.html",
+          "title": "富力煤矿“4·15”一般瓦斯爆炸事故调查报告发布",
+          "url": "https://www.news.cn/politics/20261210/5dd84aeec77e4fdf95dff7414006c149/c.html",
           "date": "2026-12-10",
           "keyword": "综合时政"
         },
         {
-          "id": "a4f4d664c7974c",
+          "id": "f3e2bf5f8fa86b",
           "source": "新华社",
-          "title": "尼日利亚学校遭袭 至少25名学生遭绑架",
-          "url": "https://www.news.cn/20261210/3a96c3d95b4545548556d2db27d14663/c.html",
+          "title": "寒潮来袭 这群人在大山里架设电力“天路”",
+          "url": "https://www.news.cn/photo/20261210/90bdb9b491954c33ae04f1b998981866/c.html",
           "date": "2026-12-10",
           "keyword": "综合时政"
         },
@@ -256218,18 +256282,10 @@
           "keyword": "综合时政"
         },
         {
-          "id": "ba15b159d1c6f1",
+          "id": "4ae25e0411c21a",
           "source": "新华社",
-          "title": "我国科研团队成功破解“拉德克利夫波”起源之谜",
-          "url": "https://www.news.cn/tech/20261210/8ce846ab73c74a9c8c72a1bb30983b7a/c.html",
-          "date": "2026-12-10",
-          "keyword": "综合时政"
-        },
-        {
-          "id": "d05fb59ef66fa8",
-          "source": "新华社",
-          "title": "文心向时代 中国作协十一大代表在京齐聚共话新程",
-          "url": "https://www.news.cn/20261210/acef1edb4db445388d8d78b73b83359b/c.html",
+          "title": "数览中国脉动丨老树发新芽 产业升级里藏着惊喜",
+          "url": "https://www.news.cn/fortune/20261210/1e44b68252694bd29a7256fcc751302c/c.html",
           "date": "2026-12-10",
           "keyword": "综合时政"
         },
@@ -256250,18 +256306,50 @@
           "keyword": "综合时政"
         },
         {
-          "id": "7edd4568aeef84",
+          "id": "2a7c1852482d2e",
           "source": "新华社",
-          "title": "普京“年度盘点”活动已收到俄民众200万个问题",
-          "url": "https://www.news.cn/20261210/d169a67e9508474e869b7f99e30de1b5/c.html",
+          "title": "昭昭前事，惕惕后人——探访日本侵略者在辽沈大地暴行遗迹",
+          "url": "https://www.news.cn/local/20261210/bb27a35652374b179b9063da8ed14175/c.html",
           "date": "2026-12-10",
           "keyword": "综合时政"
         },
         {
-          "id": "88e580c47dd8ad",
+          "id": "4f1b5f35e32868",
           "source": "新华社",
-          "title": "江西省安委会对沪昆高速一起较大交通事故挂牌督办",
-          "url": "https://www.news.cn/politics/20261210/8cfdd743e7f44758aaa053623cb70c1a/c.html",
+          "title": "普京：俄罗斯将加强在加里宁格勒的军事部署",
+          "url": "https://www.news.cn/20261210/eb299dced137491cb46ab646e692551d/c.html",
+          "date": "2026-12-10",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "25fa9948af1dd6",
+          "source": "新华社",
+          "title": "普京：发展对华关系是俄罗斯外交优先方向",
+          "url": "https://www.news.cn/world/20261210/b495d48657fd45ffab9f85f021a80f4f/c.html",
+          "date": "2026-12-10",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "d726c98f2cb92b",
+          "source": "新华社",
+          "title": "本田汽车将换帅以加快转型",
+          "url": "https://www.news.cn/20261210/3e65b669f20a47789b68cfa8c9d47e08/c.html",
+          "date": "2026-12-10",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "8580683e495bf5",
+          "source": "新华社",
+          "title": "李鸿忠会见“2026中国中东欧政党对话”外方代表",
+          "url": "https://www.news.cn/politics/leaders/20261210/741e60fe3c4a43e59abd2aff76e40499/c.html",
+          "date": "2026-12-10",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "3ffa1026646cea",
+          "source": "新华社",
+          "title": "河北师大捐赠海外所藏李大钊与中共早期档案文献",
+          "url": "https://www.news.cn/politics/20261210/7a2724b0a5ee4b8891a2682eea33fe38/c.html",
           "date": "2026-12-10",
           "keyword": "综合时政"
         },
@@ -256306,18 +256394,10 @@
           "keyword": "综合时政"
         },
         {
-          "id": "fbe373459957f6",
+          "id": "dab67b48a440b2",
           "source": "新华社",
-          "title": "纪录片《同心而行丨生意与情义》",
-          "url": "https://www.news.cn/world/20261210/5c454c8f1bc5436f8be3e7667ed0d947/c.html",
-          "date": "2026-12-10",
-          "keyword": "综合时政"
-        },
-        {
-          "id": "d11b4cc054b846",
-          "source": "新华社",
-          "title": "美参众两院公布2027财年国防授权法案妥协版本",
-          "url": "https://www.news.cn/20261210/94cbbd8160f8429fb65249d34c2d12f8/c.html",
+          "title": "纳米比亚官员期待中企承建的公路铺就“机遇之路”",
+          "url": "https://www.news.cn/20261210/70a6841ff363409f8a03a22af0697ffd/c.html",
           "date": "2026-12-10",
           "keyword": "综合时政"
         },
@@ -256338,6 +256418,14 @@
           "keyword": "综合时政"
         },
         {
+          "id": "80c31fe859cdde",
+          "source": "新华社",
+          "title": "联合国机构与政企学界齐聚香港共话AI治理",
+          "url": "https://www.news.cn/20261210/eb096da5d7e04dfd80be9784c5305960/c.html",
+          "date": "2026-12-10",
+          "keyword": "综合时政"
+        },
+        {
           "id": "18df368411ca7e",
           "source": "新华社",
           "title": "聚焦智能化升级 工业互联网平台培育培优工作启动",
@@ -256354,18 +256442,10 @@
           "keyword": "综合时政"
         },
         {
-          "id": "7d8f42bce87411",
+          "id": "61eac79a25afbe",
           "source": "新华社",
-          "title": "订单故事汇丨“小麦”，接单了",
-          "url": "https://www.news.cn/20261210/ce6736be258c4b37ab59dab5eef79993/c.html",
-          "date": "2026-12-10",
-          "keyword": "综合时政"
-        },
-        {
-          "id": "205a58cd2fedc7",
-          "source": "新华社",
-          "title": "这个小镇，何以“遥控”全球？",
-          "url": "https://www.news.cn/fortune/20261210/1b5aa06438814dd3bb5b3fe3cbf2ea45/c.html",
+          "title": "铁轨通海港 解锁马来西亚产业新走廊",
+          "url": "https://www.news.cn/world/20261210/bcf216638cea44aead1e8211b7650456/c.html",
           "date": "2026-12-10",
           "keyword": "综合时政"
         },
@@ -256378,18 +256458,58 @@
           "keyword": "综合时政"
         },
         {
-          "id": "301b1d830d19a9",
+          "id": "a940b7e4367551",
           "source": "新华社",
-          "title": "香港金管局上调基本利率至4.5%",
-          "url": "https://www.news.cn/fortune/20261210/db47d25c9a844304bc9cac2e227b79d0/c.html",
+          "title": "高山植物“科学下山”：产业反哺保护的中国方案",
+          "url": "https://www.news.cn/local/20261210/1cb54937174042aea238e765830062ac/c.html",
           "date": "2026-12-10",
           "keyword": "综合时政"
         },
         {
-          "id": "3e36014f4533ff",
-          "source": "新华社",
-          "title": "马驰同志逝世",
-          "url": "https://www.news.cn/20261210/6c35b749933144c1b5a1030c60595962/c.html",
+          "id": "dbd8626808d127",
+          "source": "新闻联播",
+          "title": "《新闻联播》 20261210 19:00",
+          "url": "https://tv.cctv.com/2026/12/10/VIDEwWFP9ASVZFg18kprkQia261210.shtml",
+          "date": "2026-12-10",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "61e1f5f4551f55",
+          "source": "新闻联播",
+          "title": "中国电商物流指数连续四个月环比上升",
+          "url": "https://tv.cctv.com/2026/12/10/VIDEzs6rfO3pV4yYl3vTweLD261210.shtml",
+          "date": "2026-12-10",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "330c8feb970b3a",
+          "source": "新闻联播",
+          "title": "人民日报社论：坚定信心、奋发进取，不断续写“两大奇迹”新篇章",
+          "url": "https://tv.cctv.com/2026/12/10/VIDEvwaWNuWmEFG7PDZ6f73M261210.shtml",
+          "date": "2026-12-10",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "335c8da378b264",
+          "source": "新闻联播",
+          "title": "国务院新闻办举行“新征程上的奋斗者”中外记者见面会",
+          "url": "https://tv.cctv.com/2026/12/10/VIDE8rB4Nw0hHSSzMxGYxi4w261210.shtml",
+          "date": "2026-12-10",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "cb01f1d7446ed6",
+          "source": "新闻联播",
+          "title": "崇太长江隧道今天贯通",
+          "url": "https://tv.cctv.com/2026/12/10/VIDE9fx07cRRmIsUN2HOvejm261210.shtml",
+          "date": "2026-12-10",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "c87a2889dccb28",
+          "source": "新闻联播",
+          "title": "我国汽车1—11月出口量首次突破千万辆",
+          "url": "https://tv.cctv.com/2026/12/10/VIDEUlxhEzmCUbOr7EGGRKJf261210.shtml",
           "date": "2026-12-10",
           "keyword": "综合时政"
         },
@@ -256493,67 +256613,66 @@
       "sourceStatus": [
         {
           "source": "新闻联播",
-          "status": "error",
-          "count": 0,
-          "duration": 12.5,
-          "message": "404 Client Error: Not Found for url: https://tv.cctv.com/lm/xwlb/day/20261210.shtml"
+          "status": "ok",
+          "count": 11,
+          "duration": 0.5
         },
         {
           "source": "人民日报",
           "status": "ok",
           "count": 23,
-          "duration": 2.1
+          "duration": 1.3
         },
         {
           "source": "新华社",
           "status": "ok",
           "count": 60,
-          "duration": 1.9
+          "duration": 1.6
         },
         {
           "source": "半月谈",
           "status": "ok",
           "count": 16,
-          "duration": 14.5
+          "duration": 12.6
         },
         {
           "source": "求是",
           "status": "ok",
-          "count": 14,
-          "duration": 6.0
+          "count": 15,
+          "duration": 5.7
         },
         {
           "source": "光明日报",
           "status": "ok",
           "count": 27,
-          "duration": 1.9
+          "duration": 3.8
         },
         {
           "source": "南方周末",
           "status": "ok",
           "count": 0,
-          "duration": 13.4
+          "duration": 19.6
         },
         {
           "source": "学习强国",
           "status": "ok",
           "count": 60,
-          "duration": 2.3
+          "duration": 3.2
         },
         {
           "source": "中国政府网",
           "status": "ok",
-          "count": 0,
-          "duration": 10.1
+          "count": 3,
+          "duration": 8.0
         },
         {
           "source": "广东发布",
           "status": "ok",
           "count": 11,
-          "duration": 67.4
+          "duration": 26.7
         }
       ]
     }
   ],
-  "generatedAt": "2026-12-10T18:15:49+08:00"
+  "generatedAt": "2026-12-10T20:55:34+08:00"
 }
