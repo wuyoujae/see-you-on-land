@@ -259759,6 +259759,10 @@ window.CURRENT_AFFAIRS_DATA = {
           "count": 3
         },
         {
+          "name": "中国式现代化",
+          "count": 2
+        },
+        {
           "name": "十五五",
           "count": 2
         }
@@ -259885,18 +259889,26 @@ window.CURRENT_AFFAIRS_DATA = {
           "keyword": "教育"
         },
         {
-          "id": "74667c2fef09f3",
-          "source": "中国政府网",
-          "title": "中共中央、国务院在南京举行2026年南京大屠杀死难者国家公祭仪式 刘国中出席并讲话",
-          "url": "https://www.gov.cn/yaowen/liebiao/202612/content_7088626.htm",
-          "date": "2026-12-13",
-          "keyword": "综合时政"
-        },
-        {
           "id": "afbd3c7d45276e",
           "source": "人民日报",
           "title": "​以中国式现代化新成就为世界发展提供新机遇",
           "url": "https://paper.people.com.cn/rmrb/pc/content/202612/13/content_30196083.html",
+          "date": "2026-12-13",
+          "keyword": "中国式现代化"
+        },
+        {
+          "id": "a98005b7568a86",
+          "source": "新华社",
+          "title": "以实干实效扎实推进中国式现代化",
+          "url": "https://www.news.cn/politics/20261213/38e96ed8a89b4b2c9a6eca667387aec4/c.html",
+          "date": "2026-12-13",
+          "keyword": "中国式现代化"
+        },
+        {
+          "id": "74667c2fef09f3",
+          "source": "中国政府网",
+          "title": "中共中央、国务院在南京举行2026年南京大屠杀死难者国家公祭仪式 刘国中出席并讲话",
+          "url": "https://www.gov.cn/yaowen/liebiao/202612/content_7088626.htm",
           "date": "2026-12-13",
           "keyword": "综合时政"
         },
@@ -260245,10 +260257,10 @@ window.CURRENT_AFFAIRS_DATA = {
           "keyword": "综合时政"
         },
         {
-          "id": "68355fef535202",
+          "id": "aed3e2e5742a59",
           "source": "新华社",
-          "title": "专访丨“忘记加害历史，可能再次成为加害者”——访日本明治大学教授山田朗",
-          "url": "https://www.news.cn/20261213/d570f029c41b476fa2c2c59f9f619f99/c.html",
+          "title": "世界羽联巡回赛总决赛丨刘圣书/谭宁夺得女双冠军",
+          "url": "https://www.news.cn/sports/20261213/16f28bf5538a43508249ee105fdeb087/c.html",
           "date": "2026-12-13",
           "keyword": "综合时政"
         },
@@ -260301,18 +260313,18 @@ window.CURRENT_AFFAIRS_DATA = {
           "keyword": "综合时政"
         },
         {
-          "id": "5776d1b076803e",
-          "source": "新华社",
-          "title": "云南咖啡，不只有小粒种",
-          "url": "https://www.news.cn/politics/20261213/14c2cd5683de4d37a65449c04de899ed/c.html",
-          "date": "2026-12-13",
-          "keyword": "综合时政"
-        },
-        {
           "id": "01ffdb603e371d",
           "source": "新华社",
           "title": "从APEC到G20，中国方案汇聚发展合力",
           "url": "https://www.news.cn/world/20261213/b645339a62234c3fad61ae9dcf215c1e/c.html",
+          "date": "2026-12-13",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "ce5de80037eb94",
+          "source": "新华社",
+          "title": "伊朗称三艘油轮在霍尔木兹海峡触雷起火",
+          "url": "https://www.news.cn/20261213/bda2afbd8a3647a294b021db7dbb90ff/c.html",
           "date": "2026-12-13",
           "keyword": "综合时政"
         },
@@ -260349,10 +260361,10 @@ window.CURRENT_AFFAIRS_DATA = {
           "keyword": "综合时政"
         },
         {
-          "id": "77e0102faa0aab",
+          "id": "332b289a9480bd",
           "source": "新华社",
           "title": "加拿大与印度宣布完成贸易协定谈判",
-          "url": "https://www.news.cn/20261213/cae6ec895786407885aeb6af171d695f/c.html",
+          "url": "https://www.news.cn/world/20261213/3529db1ee0184869a23b0fca220489b9/c.html",
           "date": "2026-12-13",
           "keyword": "综合时政"
         },
@@ -260405,6 +260417,14 @@ window.CURRENT_AFFAIRS_DATA = {
           "keyword": "综合时政"
         },
         {
+          "id": "8369d14bb586bc",
+          "source": "新华社",
+          "title": "塞尔维亚军工厂爆炸事故死亡人数升至13人",
+          "url": "https://www.news.cn/20261213/6a3918ec3c0e4689bc81c065c62aca88/c.html",
+          "date": "2026-12-13",
+          "keyword": "综合时政"
+        },
+        {
           "id": "39a85c91492dc1",
           "source": "新华社",
           "title": "多项神经重症脑机接口诊疗首台（套）设备在津发布",
@@ -260429,18 +260449,18 @@ window.CURRENT_AFFAIRS_DATA = {
           "keyword": "综合时政"
         },
         {
-          "id": "4600d425690eb3",
-          "source": "新华社",
-          "title": "日本“新型军国主义”抬头 更显国家公祭日重大意义",
-          "url": "https://www.news.cn/world/20261213/f7e6dfd80a54487c8e1f4dbd68ae6776/c.html",
-          "date": "2026-12-13",
-          "keyword": "综合时政"
-        },
-        {
           "id": "c3e1c1a73b8537",
           "source": "新华社",
           "title": "权威数读丨本周，这些数据值得关注",
           "url": "https://www.news.cn/fortune/20261213/4e906c6dcb4047988644ca9f10468157/c.html",
+          "date": "2026-12-13",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "ccce9e64274587",
+          "source": "新华社",
+          "title": "澳研究发现多种疾病或存在共同分子病因",
+          "url": "https://www.news.cn/20261213/59f95347569c4091a3a80291e209af94/c.html",
           "date": "2026-12-13",
           "keyword": "综合时政"
         },
@@ -260463,16 +260483,8 @@ window.CURRENT_AFFAIRS_DATA = {
         {
           "id": "48979b1f7e1bbc",
           "source": "新华社",
-          "title": "王祉怡夺得世界羽联巡回赛总决赛女单冠军",
+          "title": "王祉怡 夺得女单冠军",
           "url": "https://www.news.cn/sports/20261213/a921f20c47f94ff6a0cd5bdc59e4d9a2/c.html",
-          "date": "2026-12-13",
-          "keyword": "综合时政"
-        },
-        {
-          "id": "72ee6e0709b43b",
-          "source": "新华社",
-          "title": "研究显示人机协作有助提高脑肿瘤影像判读准确性",
-          "url": "https://www.news.cn/20261213/1b5ca7696d1c4231b47d7b4ab352e00e/c.html",
           "date": "2026-12-13",
           "keyword": "综合时政"
         },
@@ -260505,22 +260517,6 @@ window.CURRENT_AFFAIRS_DATA = {
           "source": "新华社",
           "title": "肯尼亚举行国家独立日庆典活动",
           "url": "https://www.news.cn/photo/20261213/aa74ce47bde14797a66206b3eb04baac/c.html",
-          "date": "2026-12-13",
-          "keyword": "综合时政"
-        },
-        {
-          "id": "2bfaea80f37d86",
-          "source": "新华社",
-          "title": "菲律宾发生运钞车劫案",
-          "url": "https://www.news.cn/20261213/bc865094afc145debaf14df309276947/c.html",
-          "date": "2026-12-13",
-          "keyword": "综合时政"
-        },
-        {
-          "id": "634923a84be355",
-          "source": "新华社",
-          "title": "菲律宾发生运钞车劫案 约2亿菲律宾比索现金被抢",
-          "url": "https://www.news.cn/world/20261213/461e63e872b141998378351713a8bbcb/c.html",
           "date": "2026-12-13",
           "keyword": "综合时政"
         },
@@ -260613,6 +260609,14 @@ window.CURRENT_AFFAIRS_DATA = {
           "keyword": "综合时政"
         },
         {
+          "id": "f755e77d68a93c",
+          "source": "新华社",
+          "title": "黄河进入本年度封河关键期",
+          "url": "https://www.news.cn/20261213/593eac9137fa4b489caad5f3aa1a656f/c.html",
+          "date": "2026-12-13",
+          "keyword": "综合时政"
+        },
+        {
           "id": "a55272c3e510b8",
           "source": "求是",
           "title": "2026中国国际旅游交易会在海南举办",
@@ -260666,50 +260670,50 @@ window.CURRENT_AFFAIRS_DATA = {
           "source": "新闻联播",
           "status": "error",
           "count": 0,
-          "duration": 11.4,
+          "duration": 16.3,
           "message": "404 Client Error: Not Found for url: https://tv.cctv.com/lm/xwlb/day/20261213.shtml"
         },
         {
           "source": "人民日报",
           "status": "ok",
           "count": 16,
-          "duration": 2.1
+          "duration": 1.1
         },
         {
           "source": "新华社",
           "status": "ok",
           "count": 60,
-          "duration": 4.7
+          "duration": 2.0
         },
         {
           "source": "半月谈",
           "status": "ok",
           "count": 0,
-          "duration": 27.1
+          "duration": 12.8
         },
         {
           "source": "求是",
           "status": "ok",
           "count": 11,
-          "duration": 6.4
+          "duration": 5.5
         },
         {
           "source": "光明日报",
           "status": "ok",
           "count": 21,
-          "duration": 2.1
+          "duration": 1.9
         },
         {
           "source": "南方周末",
           "status": "ok",
           "count": 0,
-          "duration": 17.4
+          "duration": 14.8
         },
         {
           "source": "学习强国",
           "status": "ok",
           "count": 1,
-          "duration": 3.2
+          "duration": 6.8
         },
         {
           "source": "中国政府网",
@@ -260721,10 +260725,10 @@ window.CURRENT_AFFAIRS_DATA = {
           "source": "广东发布",
           "status": "ok",
           "count": 1,
-          "duration": 65.8
+          "duration": 28.4
         }
       ]
     }
   ],
-  "generatedAt": "2026-12-13T17:31:31+08:00"
+  "generatedAt": "2026-12-13T19:10:48+08:00"
 };
