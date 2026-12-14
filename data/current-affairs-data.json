@@ -262623,7 +262623,264 @@
           "duration": 63.1
         }
       ]
+    },
+    {
+      "date": "2026-12-15",
+      "keyword": "习近平",
+      "keywords": [
+        {
+          "name": "习近平",
+          "count": 8
+        },
+        {
+          "name": "经济",
+          "count": 2
+        }
+      ],
+      "articles": [
+        {
+          "id": "0910ac4b8b6d79",
+          "source": "中国政府网",
+          "title": "习近平主席出席二十国集团领导人第二十一次峰会",
+          "url": "https://www.gov.cn/yaowen/liebiao/202612/content_7088857.htm",
+          "date": "2026-12-15",
+          "keyword": "习近平"
+        },
+        {
+          "id": "5222fdd2ff2afb",
+          "source": "中国政府网",
+          "title": "习近平出席二十国集团领导人第二十一次峰会并发表重要讲话",
+          "url": "https://www.gov.cn/yaowen/liebiao/202612/content_7088858.htm",
+          "date": "2026-12-15",
+          "keyword": "习近平"
+        },
+        {
+          "id": "8ab2243fe23b04",
+          "source": "中国政府网",
+          "title": "习近平在二十国集团领导人迈阿密峰会第一阶段会议关于“增长和去监管”议题的讲话（全文）",
+          "url": "https://www.gov.cn/yaowen/liebiao/202612/content_7088859.htm",
+          "date": "2026-12-15",
+          "keyword": "习近平"
+        },
+        {
+          "id": "c62f2e2254724d",
+          "source": "新华社",
+          "title": "习近平主席出席二十国集团领导人第二十一次峰会",
+          "url": "https://www.news.cn/politics/leaders/20261215/fffea88240a343f191dcceaca4503ff4/c.html",
+          "date": "2026-12-15",
+          "keyword": "习近平"
+        },
+        {
+          "id": "7ffdc459d9e618",
+          "source": "新华社",
+          "title": "习近平出席二十国集团领导人第二十一次峰会并发表重要讲话",
+          "url": "https://www.news.cn/politics/leaders/20261215/8eafb5f7856349d089dce6e9f36090f4/c.html",
+          "date": "2026-12-15",
+          "keyword": "习近平"
+        },
+        {
+          "id": "ef0bdba8fbbee9",
+          "source": "新华社",
+          "title": "习近平在二十国集团领导人迈阿密峰会第一阶段会议关于“增长和去监管”议题的讲话（全文）",
+          "url": "https://www.news.cn/politics/leaders/20261215/33121865d294465693bcaaf21213b2cf/c.html",
+          "date": "2026-12-15",
+          "keyword": "习近平"
+        },
+        {
+          "id": "05d48a7a968a58",
+          "source": "新华社",
+          "title": "近镜头丨习近平主席抵达会场",
+          "url": "https://www.news.cn/politics/leaders/20261215/70ed9444eda141a9b4bfdda6ebb39858/c.html",
+          "date": "2026-12-15",
+          "keyword": "习近平"
+        },
+        {
+          "id": "4a49b52754f86d",
+          "source": "新华社",
+          "title": "金句海报｜ 习近平 主席阐述促进世界经济增长之道",
+          "url": "https://www.news.cn/politics/leaders/20261215/71f4f20075b14eef8f5be94fae1d3a10/c.html",
+          "date": "2026-12-15",
+          "keyword": "习近平"
+        },
+        {
+          "id": "dfc2aa3347d44a",
+          "source": "新华社",
+          "title": "学习快评丨中国方案为世界经济增长指明方向",
+          "url": "https://www.news.cn/politics/leaders/20261215/0b71ee8a29a54826a2729434b2219327/c.html",
+          "date": "2026-12-15",
+          "keyword": "经济"
+        },
+        {
+          "id": "a5808cfffcc10b",
+          "source": "新华社",
+          "title": "2025年末中投公司总资产达1.81万亿美元",
+          "url": "https://www.news.cn/20261215/1056cd07af2b42a79aab5c02c2706806/c.html",
+          "date": "2026-12-15",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "72afb3c165d202",
+          "source": "新华社",
+          "title": "G20峰会开幕，特朗普邀请习主席发表讲话",
+          "url": "https://www.news.cn/politics/leaders/20261215/1d4a0fadd00448019bc4bafe7971484d/c.html",
+          "date": "2026-12-15",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "ca385ffbdc8c03",
+          "source": "新华社",
+          "title": "中国与贸发会议联合发布报告回顾展望G20贸易投资",
+          "url": "https://www.news.cn/20261215/25ab7401f5534a28a0068adcf2b9de41/c.html",
+          "date": "2026-12-15",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "58d1ce00f13d7b",
+          "source": "新华社",
+          "title": "全力投入救援救治 切实保障群众生活",
+          "url": "https://www.news.cn/politics/leaders/20261215/ec8e7640590043e3af9668386119f071/c.html",
+          "date": "2026-12-15",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "7e707cbf3b0dd2",
+          "source": "新华社",
+          "title": "各民主党派、无党派人士谱写新时代多党合作事业新篇章",
+          "url": "https://www.news.cn/politics/20261215/0f8f97440735474ba43bf57c9f422005/c.html",
+          "date": "2026-12-15",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "575839b00d96de",
+          "source": "新华社",
+          "title": "商务部回应美对量子、半导体领域相关物项实施出口管制",
+          "url": "https://www.news.cn/fortune/20261215/ff7b032e19454f94af1057b39603a330/c.html",
+          "date": "2026-12-15",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "14c9bc15db0272",
+          "source": "新华社",
+          "title": "大范围雨雪天气进入最强时段 专家提示注意防寒保暖",
+          "url": "https://www.news.cn/20261215/7e2a91dd7fd941a6a229fc8eb711678d/c.html",
+          "date": "2026-12-15",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "2bee45d9156188",
+          "source": "新华社",
+          "title": "大范围雨雪天气进入最强时段 提示：注意防寒保暖",
+          "url": "https://www.news.cn/politics/20261215/eef00b425508443780b076953a8e3a71/c.html",
+          "date": "2026-12-15",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "57987f387f3bda",
+          "source": "新华社",
+          "title": "新华社评论员：更好统筹发展和安全，有效防范化解风险",
+          "url": "https://www.news.cn/fortune/20261215/207d0831173644189d2ccc63b1e138e0/c.html",
+          "date": "2026-12-15",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "b96d1c5c9a9ba0",
+          "source": "新华社",
+          "title": "沙特主导联军称挫败胡塞武装针对利雅得的袭击企图",
+          "url": "https://www.news.cn/20261215/1a64ee45e47b45bc82733f8b4db6ec6b/c.html",
+          "date": "2026-12-15",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "a9216ac2208036",
+          "source": "新华社",
+          "title": "读懂造福世界的中国机遇",
+          "url": "https://www.news.cn/politics/leaders/20261215/2f53621010054f2a91c68746328b2fda/c.html",
+          "date": "2026-12-15",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "e5214b89cf562d",
+          "source": "新华社",
+          "title": "霍尔木兹海峡一船只遇袭致2人失踪3人受伤",
+          "url": "https://www.news.cn/20261215/f959f80615e44bc793fde8774af6688a/c.html",
+          "date": "2026-12-15",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "d106d3a4534cef",
+          "source": "新华社",
+          "title": "风雪中的守护——会宁地震灾区临时安置点影像直击",
+          "url": "https://www.news.cn/photo/20261215/5f94b728dd0646cfb525909b59d08f53/c.html",
+          "date": "2026-12-15",
+          "keyword": "综合时政"
+        }
+      ],
+      "sourceStatus": [
+        {
+          "source": "新闻联播",
+          "status": "error",
+          "count": 0,
+          "duration": 6.3,
+          "message": "404 Client Error: Not Found for url: https://tv.cctv.com/lm/xwlb/day/20261215.shtml"
+        },
+        {
+          "source": "人民日报",
+          "status": "error",
+          "count": 0,
+          "duration": 4.8,
+          "message": "404 Client Error: Not Found for url: https://paper.people.com.cn/rmrb/pc/layout/202612/15/node_01.html"
+        },
+        {
+          "source": "新华社",
+          "status": "ok",
+          "count": 19,
+          "duration": 3.3
+        },
+        {
+          "source": "半月谈",
+          "status": "ok",
+          "count": 0,
+          "duration": 10.0
+        },
+        {
+          "source": "求是",
+          "status": "ok",
+          "count": 0,
+          "duration": 6.9
+        },
+        {
+          "source": "光明日报",
+          "status": "error",
+          "count": 0,
+          "duration": 5.2,
+          "message": "404 Client Error: Not Found for url: https://epaper.gmw.cn/gmrb/html/layout/202612/15/node_01.html"
+        },
+        {
+          "source": "南方周末",
+          "status": "ok",
+          "count": 0,
+          "duration": 13.2
+        },
+        {
+          "source": "学习强国",
+          "status": "ok",
+          "count": 0,
+          "duration": 1.9
+        },
+        {
+          "source": "中国政府网",
+          "status": "ok",
+          "count": 3,
+          "duration": 9.2
+        },
+        {
+          "source": "广东发布",
+          "status": "ok",
+          "count": 0,
+          "duration": 71.8
+        }
+      ]
     }
   ],
-  "generatedAt": "2026-12-14T17:55:36+08:00"
+  "generatedAt": "2026-12-15T04:19:52+08:00"
 }
