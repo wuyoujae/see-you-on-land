@@ -264637,7 +264637,124 @@ window.CURRENT_AFFAIRS_DATA = {
           "duration": 50.6
         }
       ]
+    },
+    {
+      "date": "2026-12-16",
+      "keyword": "今日时政",
+      "keywords": [
+        {
+          "name": "今日时政",
+          "count": 5
+        }
+      ],
+      "articles": [
+        {
+          "id": "cc28bdc9421114",
+          "source": "新华社",
+          "title": "俄乌在白俄罗斯启动迄今规模最大的换俘行动",
+          "url": "https://www.news.cn/20261216/413955bce7ed41ffbfcd10cd60e8ecd9/c.html",
+          "date": "2026-12-16",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "25f31d78cdf189",
+          "source": "新华社",
+          "title": "新华时评：宏观政策有为，治理效能向优",
+          "url": "https://www.news.cn/politics/20261216/8b842c6505a041038392ab2eec5d44fd/c.html",
+          "date": "2026-12-16",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "c7fccc02cc446c",
+          "source": "新华社",
+          "title": "旅韩大熊猫“睿宝”“辉宝”平安回国",
+          "url": "https://www.news.cn/20261216/6244ffd37e2c4d4eb27fdb2ea4e79ab3/c.html",
+          "date": "2026-12-16",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "4217259d04d240",
+          "source": "新华社",
+          "title": "走进731部队旧址，日本老人泪洒展厅",
+          "url": "https://www.news.cn/politics/20261216/3967fa72f97247809f75c5959196e55a/c.html",
+          "date": "2026-12-16",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "1cf2f025ed28cd",
+          "source": "新华社",
+          "title": "高举开放合作旗帜，扩大高水平自主开放",
+          "url": "https://www.news.cn/politics/20261216/95f9d64254f34d7ca479a6f88ac6fdd2/c.html",
+          "date": "2026-12-16",
+          "keyword": "综合时政"
+        }
+      ],
+      "sourceStatus": [
+        {
+          "source": "新闻联播",
+          "status": "error",
+          "count": 0,
+          "duration": 9.0,
+          "message": "404 Client Error: Not Found for url: https://tv.cctv.com/lm/xwlb/day/20261216.shtml"
+        },
+        {
+          "source": "人民日报",
+          "status": "error",
+          "count": 0,
+          "duration": 5.7,
+          "message": "404 Client Error: Not Found for url: https://paper.people.com.cn/rmrb/pc/layout/202612/16/node_01.html"
+        },
+        {
+          "source": "新华社",
+          "status": "ok",
+          "count": 5,
+          "duration": 3.0
+        },
+        {
+          "source": "半月谈",
+          "status": "ok",
+          "count": 0,
+          "duration": 23.7
+        },
+        {
+          "source": "求是",
+          "status": "ok",
+          "count": 0,
+          "duration": 5.9
+        },
+        {
+          "source": "光明日报",
+          "status": "error",
+          "count": 0,
+          "duration": 5.5,
+          "message": "404 Client Error: Not Found for url: https://epaper.gmw.cn/gmrb/html/layout/202612/16/node_01.html"
+        },
+        {
+          "source": "南方周末",
+          "status": "ok",
+          "count": 0,
+          "duration": 14.7
+        },
+        {
+          "source": "学习强国",
+          "status": "ok",
+          "count": 0,
+          "duration": 2.4
+        },
+        {
+          "source": "中国政府网",
+          "status": "ok",
+          "count": 0,
+          "duration": 8.1
+        },
+        {
+          "source": "广东发布",
+          "status": "ok",
+          "count": 0,
+          "duration": 58.5
+        }
+      ]
     }
   ],
-  "generatedAt": "2026-12-15T23:58:55+08:00"
+  "generatedAt": "2026-12-16T01:56:33+08:00"
 };
