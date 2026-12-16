@@ -266500,7 +266500,180 @@ window.CURRENT_AFFAIRS_DATA = {
           "duration": 70.7
         }
       ]
+    },
+    {
+      "date": "2026-12-17",
+      "keyword": "今日时政",
+      "keywords": [
+        {
+          "name": "今日时政",
+          "count": 12
+        }
+      ],
+      "articles": [
+        {
+          "id": "a28671d641f7fc",
+          "source": "学习强国",
+          "title": "王毅谈习近平主席赴美国出席二十国集团领导人第二十一次峰会",
+          "url": "https://www.xuexi.cn/lgpage/detail/index.html?id=11108271117490582929&item_id=11108271117490582929",
+          "date": "2026-12-17",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "e764b806937ed7",
+          "source": "新华社",
+          "title": "2030年世界杯亚洲区直通名额仍为8个",
+          "url": "https://www.news.cn/sports/20261217/3088540407fd402da2f918813a09ed14/c.html",
+          "date": "2026-12-17",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "f0ca0af2013452",
+          "source": "新华社",
+          "title": "两艘油轮在伊拉克领海遭无人机袭击",
+          "url": "https://www.news.cn/20261217/8ac70612e9cd493d95950ad65751a55c/c.html",
+          "date": "2026-12-17",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "f5aa54cd1f2735",
+          "source": "新华社",
+          "title": "中国宋庆龄基金会五年工作回眸",
+          "url": "https://www.news.cn/politics/20261217/dfeab4325cb04de78af559dcafbf9df2/c.html",
+          "date": "2026-12-17",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "e8896b448feea1",
+          "source": "新华社",
+          "title": "为中美关系这艘大船领好航、掌好舵",
+          "url": "https://www.news.cn/politics/leaders/20261217/97af6c67a7fe4ce68e21e2fd7fa95380/c.html",
+          "date": "2026-12-17",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "684f79a53a8549",
+          "source": "新华社",
+          "title": "为各国人民谋福祉的历史担当",
+          "url": "https://www.news.cn/politics/leaders/20261217/5794961d775049d089d3534082c8aa44/c.html",
+          "date": "2026-12-17",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "427dc229941831",
+          "source": "新华社",
+          "title": "习主席阐释全球能源共享富足的中国主张",
+          "url": "https://www.news.cn/politics/leaders/20261217/8722bb7ecb7540778f91c88f1fff0e01/c.html",
+          "date": "2026-12-17",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "e3341757bd737a",
+          "source": "新华社",
+          "title": "以军说炮弹误击叙利亚境内联合国设施",
+          "url": "https://www.news.cn/20261217/5d657ab095c241b88aee559becdd4b90/c.html",
+          "date": "2026-12-17",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "3511b3b69ec6a2",
+          "source": "新华社",
+          "title": "国际社会高度评价",
+          "url": "https://www.news.cn/politics/leaders/20261217/ae7fc600a49147aab0f2173e0275182c/c.html",
+          "date": "2026-12-17",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "69b9f6f7c46a8a",
+          "source": "新华社",
+          "title": "我国科研团队发现光合生物“能量调度”机制",
+          "url": "https://www.news.cn/20261217/d90075e0fb574979a7f954d173237e57/c.html",
+          "date": "2026-12-17",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "db13b479007de6",
+          "source": "新华社",
+          "title": "新华时评：努力稳住房地产市场，这个“稳”字怎么看",
+          "url": "https://www.news.cn/fortune/20261217/aac3f71ab19b420292527202822459a7/c.html",
+          "date": "2026-12-17",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "f0b52ea9bcf7fa",
+          "source": "新华社",
+          "title": "激励高校师生和教育工作者奋发有为",
+          "url": "https://www.news.cn/politics/leaders/20261217/98e0174ac9dd42f3ba48d3e324ca2684/c.html",
+          "date": "2026-12-17",
+          "keyword": "综合时政"
+        }
+      ],
+      "sourceStatus": [
+        {
+          "source": "新闻联播",
+          "status": "error",
+          "count": 0,
+          "duration": 10.3,
+          "message": "404 Client Error: Not Found for url: https://tv.cctv.com/lm/xwlb/day/20261217.shtml"
+        },
+        {
+          "source": "人民日报",
+          "status": "error",
+          "count": 0,
+          "duration": 5.3,
+          "message": "404 Client Error: Not Found for url: https://paper.people.com.cn/rmrb/pc/layout/202612/17/node_01.html"
+        },
+        {
+          "source": "新华社",
+          "status": "ok",
+          "count": 11,
+          "duration": 2.9
+        },
+        {
+          "source": "半月谈",
+          "status": "ok",
+          "count": 0,
+          "duration": 9.6
+        },
+        {
+          "source": "求是",
+          "status": "ok",
+          "count": 0,
+          "duration": 6.4
+        },
+        {
+          "source": "光明日报",
+          "status": "error",
+          "count": 0,
+          "duration": 5.3,
+          "message": "404 Client Error: Not Found for url: https://epaper.gmw.cn/gmrb/html/layout/202612/17/node_01.html"
+        },
+        {
+          "source": "南方周末",
+          "status": "ok",
+          "count": 0,
+          "duration": 12.6
+        },
+        {
+          "source": "学习强国",
+          "status": "ok",
+          "count": 1,
+          "duration": 2.2
+        },
+        {
+          "source": "中国政府网",
+          "status": "ok",
+          "count": 0,
+          "duration": 9.6
+        },
+        {
+          "source": "广东发布",
+          "status": "ok",
+          "count": 0,
+          "duration": 62.3
+        }
+      ]
     }
   ],
-  "generatedAt": "2026-12-16T18:48:23+08:00"
+  "generatedAt": "2026-12-17T04:09:19+08:00"
 };
