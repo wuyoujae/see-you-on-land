@@ -269883,7 +269883,144 @@ window.CURRENT_AFFAIRS_DATA = {
           "message": "HTTPSConnectionPool(host='www.gd.gov.cn', port=443): Max retries exceeded with url: /gdywdt/gdyw/ (Caused by NewConnecti"
         }
       ]
+    },
+    {
+      "date": "2026-12-19",
+      "keyword": "克斯坦外长穆",
+      "keywords": [
+        {
+          "name": "克斯坦外长穆",
+          "count": 2
+        },
+        {
+          "name": "吉克斯坦外长",
+          "count": 2
+        },
+        {
+          "name": "同塔吉克斯坦",
+          "count": 2
+        },
+        {
+          "name": "坦外长穆赫里",
+          "count": 2
+        },
+        {
+          "name": "塔吉克斯坦外",
+          "count": 2
+        },
+        {
+          "name": "外长穆赫里丁",
+          "count": 2
+        },
+        {
+          "name": "斯坦外长穆赫",
+          "count": 2
+        },
+        {
+          "name": "毅同塔吉克斯",
+          "count": 2
+        }
+      ],
+      "articles": [
+        {
+          "id": "e2a959e2ce0a81",
+          "source": "学习强国",
+          "title": "王毅同塔吉克斯坦外长穆赫里丁会谈",
+          "url": "https://www.xuexi.cn/lgpage/detail/index.html?id=14277965504533563507&item_id=14277965504533563507",
+          "date": "2026-12-19",
+          "keyword": "克斯坦外长穆"
+        },
+        {
+          "id": "eebea9a0a5c519",
+          "source": "新华社",
+          "title": "王毅同塔吉克斯坦外长穆赫里丁会谈",
+          "url": "https://www.news.cn/politics/leaders/20261219/6f255e320bf7421f9676901ad756cd75/c.html",
+          "date": "2026-12-19",
+          "keyword": "克斯坦外长穆"
+        },
+        {
+          "id": "b1e3bbd42b8647",
+          "source": "新华社",
+          "title": "俄军总参谋长：北约正加强在北极的军事存在",
+          "url": "https://www.news.cn/20261219/dc9aed0241044dd29a38b09f15639ca1/c.html",
+          "date": "2026-12-19",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "d44499e9a2d6e3",
+          "source": "新华社",
+          "title": "国际社会高度评价习近平主席出席二十国集团领导人第二十一次峰会",
+          "url": "https://www.news.cn/politics/leaders/20261219/9a0f9e4de414457191fb0f346cf21bee/c.html",
+          "date": "2026-12-19",
+          "keyword": "综合时政"
+        }
+      ],
+      "sourceStatus": [
+        {
+          "source": "新闻联播",
+          "status": "error",
+          "count": 0,
+          "duration": 25.4,
+          "message": "404 Client Error: Not Found for url: https://tv.cctv.com/lm/xwlb/day/20261219.shtml"
+        },
+        {
+          "source": "人民日报",
+          "status": "error",
+          "count": 0,
+          "duration": 6.5,
+          "message": "404 Client Error: Not Found for url: https://paper.people.com.cn/rmrb/pc/layout/202612/19/node_01.html"
+        },
+        {
+          "source": "新华社",
+          "status": "ok",
+          "count": 3,
+          "duration": 2.5
+        },
+        {
+          "source": "半月谈",
+          "status": "ok",
+          "count": 0,
+          "duration": 16.9
+        },
+        {
+          "source": "求是",
+          "status": "ok",
+          "count": 0,
+          "duration": 5.7
+        },
+        {
+          "source": "光明日报",
+          "status": "error",
+          "count": 0,
+          "duration": 5.7,
+          "message": "404 Client Error: Not Found for url: https://epaper.gmw.cn/gmrb/html/layout/202612/19/node_01.html"
+        },
+        {
+          "source": "南方周末",
+          "status": "ok",
+          "count": 0,
+          "duration": 22.0
+        },
+        {
+          "source": "学习强国",
+          "status": "ok",
+          "count": 1,
+          "duration": 2.9
+        },
+        {
+          "source": "中国政府网",
+          "status": "ok",
+          "count": 0,
+          "duration": 10.3
+        },
+        {
+          "source": "广东发布",
+          "status": "ok",
+          "count": 0,
+          "duration": 69.1
+        }
+      ]
     }
   ],
-  "generatedAt": "2026-12-18T18:16:11+08:00"
+  "generatedAt": "2026-12-19T00:37:09+08:00"
 };
