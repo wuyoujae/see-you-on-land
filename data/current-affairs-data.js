@@ -271085,26 +271085,50 @@ window.CURRENT_AFFAIRS_DATA = {
     },
     {
       "date": "2026-12-20",
-      "keyword": "也门胡塞武装",
+      "keyword": "大国元首外交",
       "keywords": [
         {
-          "name": "也门胡塞武装",
-          "count": 2
+          "name": "大国元首外交",
+          "count": 3
+        },
+        {
+          "name": "山越海再谱新",
+          "count": 3
+        },
+        {
+          "name": "越海再谱新篇",
+          "count": 3
+        },
+        {
+          "name": "跨山越海再谱",
+          "count": 3
         },
         {
           "name": "农业农村",
-          "count": 2
-        },
-        {
-          "name": "出入境",
-          "count": 2
+          "count": 3
         },
         {
           "name": "现代化",
+          "count": 3
+        },
+        {
+          "name": "不断推动农业",
+          "count": 2
+        },
+        {
+          "name": "业农村现代化",
           "count": 2
         }
       ],
       "articles": [
+        {
+          "id": "450b15ea0101c2",
+          "source": "中国政府网",
+          "title": "大国元首外交，跨山越海再谱新篇",
+          "url": "https://www.gov.cn/yaowen/liebiao/202612/content_7089394.htm",
+          "date": "2026-12-20",
+          "keyword": "大国元首外交"
+        },
         {
           "id": "d3e3edfa41cc36",
           "source": "人民日报",
@@ -271130,36 +271154,36 @@ window.CURRENT_AFFAIRS_DATA = {
           "keyword": "农业农村"
         },
         {
-          "id": "89c39daf90c5bc",
+          "id": "b7a107e4653585",
           "source": "光明日报",
-          "title": "天津首张“无目的地海上游”出入境通行证签发",
-          "url": "https://epaper.gmw.cn/gmrb/html/content/202612/20/content_33378.html",
+          "title": "大国元首外交，跨山越海再谱新篇",
+          "url": "https://epaper.gmw.cn/gmrb/html/content/202612/20/content_33407.html",
           "date": "2026-12-20",
-          "keyword": "出入境"
+          "keyword": "大国元首外交"
         },
         {
-          "id": "e7ca89cf3b5c32",
-          "source": "光明日报",
-          "title": "海南自由贸易港出入境新政落地",
-          "url": "https://epaper.gmw.cn/gmrb/html/content/202612/20/content_33396.html",
+          "id": "6909d2b03e5ff3",
+          "source": "求是",
+          "title": "不断推动农业农村现代化迈出坚实步伐",
+          "url": "https://www.qstheory.cn/20261220/84a6947ebbd642118d3884b10b306b72/c.html",
           "date": "2026-12-20",
-          "keyword": "出入境"
+          "keyword": "农业农村"
         },
         {
-          "id": "531a9be68d4911",
-          "source": "新华社",
-          "title": "也门胡塞武装威胁袭击沙特所有红海港口",
-          "url": "https://www.news.cn/world/20261220/4358566117b348cc915559e594e95820/c.html",
+          "id": "e8d325bceeb905",
+          "source": "求是",
+          "title": "大国元首外交，跨山越海再谱新篇",
+          "url": "https://www.qstheory.cn/20261220/de3a5df51d8f4d3194dfe1bf2a281be8/c.html",
           "date": "2026-12-20",
-          "keyword": "也门胡塞武装"
+          "keyword": "大国元首外交"
         },
         {
-          "id": "846ad021a23806",
-          "source": "新华社",
-          "title": "沙特主导联军称打击也门胡塞武装控制的港口",
-          "url": "https://www.news.cn/20261220/972017621b4545a5a08c49b988f835e8/c.html",
+          "id": "1652b47b83af63",
+          "source": "中国政府网",
+          "title": "2027“@国务院 我为政府工作报告提建议”，请您来留言",
+          "url": "https://www.gov.cn/yaowen/liebiao/202612/content_7089392.htm",
           "date": "2026-12-20",
-          "keyword": "也门胡塞武装"
+          "keyword": "综合时政"
         },
         {
           "id": "c3621f6a1355a7",
@@ -271394,10 +271418,10 @@ window.CURRENT_AFFAIRS_DATA = {
           "keyword": "综合时政"
         },
         {
-          "id": "b7a107e4653585",
+          "id": "89c39daf90c5bc",
           "source": "光明日报",
-          "title": "大国元首外交，跨山越海再谱新篇",
-          "url": "https://epaper.gmw.cn/gmrb/html/content/202612/20/content_33407.html",
+          "title": "天津首张“无目的地海上游”出入境通行证签发",
+          "url": "https://epaper.gmw.cn/gmrb/html/content/202612/20/content_33378.html",
           "date": "2026-12-20",
           "keyword": "综合时政"
         },
@@ -271422,6 +271446,14 @@ window.CURRENT_AFFAIRS_DATA = {
           "source": "光明日报",
           "title": "我国能源供给持续向新向绿",
           "url": "https://epaper.gmw.cn/gmrb/html/content/202612/20/content_33395.html",
+          "date": "2026-12-20",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "e7ca89cf3b5c32",
+          "source": "光明日报",
+          "title": "海南自由贸易港出入境新政落地",
+          "url": "https://epaper.gmw.cn/gmrb/html/content/202612/20/content_33396.html",
           "date": "2026-12-20",
           "keyword": "综合时政"
         },
@@ -271482,6 +271514,22 @@ window.CURRENT_AFFAIRS_DATA = {
           "keyword": "综合时政"
         },
         {
+          "id": "3c5146f469b855",
+          "source": "新华社",
+          "title": "2027“@国务院 我为政府工作报告提建议”，请您来留言",
+          "url": "https://www.news.cn/politics/20261220/dfca6caf3c57405db8b9e459ab5d3304/c.html",
+          "date": "2026-12-20",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "a5936ef4cb2cb8",
+          "source": "新华社",
+          "title": "中国援多哥医疗队在当地儿童福利院开展义诊",
+          "url": "https://www.news.cn/20261220/649f117d384b4be0b562e3090ada4e5e/c.html",
+          "date": "2026-12-20",
+          "keyword": "综合时政"
+        },
+        {
           "id": "4386ef7ee815b9",
           "source": "新华社",
           "title": "乌方称袭击俄罗斯南部一处炼油厂",
@@ -271490,10 +271538,34 @@ window.CURRENT_AFFAIRS_DATA = {
           "keyword": "综合时政"
         },
         {
-          "id": "61e88c13218b18",
+          "id": "8b352e818f3b66",
+          "source": "新华社",
+          "title": "也门胡塞武装威胁袭击沙特所有红海港口",
+          "url": "https://www.news.cn/20261220/7c8f6f55ca9c42599913a89056fc10f1/c.html",
+          "date": "2026-12-20",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "1ec569421b26c1",
+          "source": "新华社",
+          "title": "以色列总理与阿联酋总统通话讨论深化双边关系",
+          "url": "https://www.news.cn/20261220/d4b989fd6724494d87242ddc21dc90f5/c.html",
+          "date": "2026-12-20",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "6e35dd9753a919",
+          "source": "新华社",
+          "title": "古巴国家主席：美国没有正当理由能对古发动军事攻击",
+          "url": "https://www.news.cn/20261220/810a165c6b17484fa133b38e77a527e8/c.html",
+          "date": "2026-12-20",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "f15b27d38d177f",
           "source": "新华社",
           "title": "土耳其东部发生5.7级地震 已展开大规模搜救",
-          "url": "https://www.news.cn/world/20261220/cf3a14fce71c4e01804a2da5db2587e7/c.html",
+          "url": "https://www.news.cn/20261220/ec1a4ea7747f4a4b844509839f54a20b/c.html",
           "date": "2026-12-20",
           "keyword": "综合时政"
         },
@@ -271514,10 +271586,74 @@ window.CURRENT_AFFAIRS_DATA = {
           "keyword": "综合时政"
         },
         {
+          "id": "f3aa049a181976",
+          "source": "新华社",
+          "title": "寻找照片中的TA丨40年前，葛洲坝上空定格他的青春",
+          "url": "https://www.news.cn/politics/20261220/0780997e917b406186c3c144a2693935/c.html",
+          "date": "2026-12-20",
+          "keyword": "综合时政"
+        },
+        {
           "id": "b49868b17f33cf",
           "source": "新华社",
           "title": "日本多地民众集会反对政府借新版“安保三文件”扩军",
           "url": "https://www.news.cn/20261220/4d1487a0e241463887ec6af8b94c40da/c.html",
+          "date": "2026-12-20",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "4523bb90eeeb70",
+          "source": "新华社",
+          "title": "本周，这些数据值得关注",
+          "url": "https://www.news.cn/20261220/1cd23d2fe5c64c3887d816679b549227/c.html",
+          "date": "2026-12-20",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "846ad021a23806",
+          "source": "新华社",
+          "title": "沙特主导联军称打击也门胡塞武装控制的港口",
+          "url": "https://www.news.cn/20261220/972017621b4545a5a08c49b988f835e8/c.html",
+          "date": "2026-12-20",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "9df7c6db2a3d2b",
+          "source": "新华社",
+          "title": "海南自贸港：免签“朋友圈”扩容 人员往来更便利",
+          "url": "https://www.news.cn/world/20261220/23fcc10a0af64303bf4d8b29d4cea917/c.html",
+          "date": "2026-12-20",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "b05d84144ac6d4",
+          "source": "新华社",
+          "title": "澳门举行升旗仪式等活动庆祝回归祖国27周年",
+          "url": "https://www.news.cn/photo/20261220/0d37064e51764e61a74766942bf04f3e/c.html",
+          "date": "2026-12-20",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "ba2ae389835ce2",
+          "source": "新华社",
+          "title": "澳门，多元共生的魅力",
+          "url": "https://www.news.cn/gangao/20261220/7781b972a6164836aaaa39e0f1e3cce1/c.html",
+          "date": "2026-12-20",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "6b981cd0f88099",
+          "source": "新华社",
+          "title": "神州答卷丨连续10年超1300亿斤，解码“中原粮仓”丰收密码",
+          "url": "https://www.news.cn/politics/20261220/275910e4c7af498dadfd26574506a700/c.html",
+          "date": "2026-12-20",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "aa045891bfc526",
+          "source": "新华社",
+          "title": "突尼斯卫生部长说中国医疗队造福当地民众",
+          "url": "https://www.news.cn/20261220/6d698353509344aa94a37cf1ade5b29e/c.html",
           "date": "2026-12-20",
           "keyword": "综合时政"
         },
@@ -271530,10 +271666,34 @@ window.CURRENT_AFFAIRS_DATA = {
           "keyword": "综合时政"
         },
         {
-          "id": "78f151cf207f36",
+          "id": "11395a23dfd8b8",
           "source": "新华社",
-          "title": "被指行为不端 剑桥大学校长暂停履行部分职责",
-          "url": "https://www.news.cn/20261220/07faad6ced804e6099c4b768411f6777/c.html",
+          "title": "美军在东太平洋打击所谓“贩毒船” 三名幸存者获救",
+          "url": "https://www.news.cn/20261220/9b56b7ab7f2b4d7d9d45f99cc76310e7/c.html",
+          "date": "2026-12-20",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "790fd521e6ed31",
+          "source": "新华社",
+          "title": "美科罗拉多州发生枪击事件 一名嫌疑人死亡",
+          "url": "https://www.news.cn/20261220/59b02ed9dc4041798c2e97bc250f09c7/c.html",
+          "date": "2026-12-20",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "abe3e978e6290d",
+          "source": "新华社",
+          "title": "这个产业园的“沙发”，如何承托起家门口的好生活",
+          "url": "https://www.news.cn/local/20261220/98b8a7b40469491fa0c818e76c0cc313/c.html",
+          "date": "2026-12-20",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "146e9ab51d3e0c",
+          "source": "新华社",
+          "title": "镜观中国·年度记忆丨定格温暖中国",
+          "url": "https://www.news.cn/20261220/0391cf0cbb0d4fd8b006570124f94d1d/c.html",
           "date": "2026-12-20",
           "keyword": "综合时政"
         },
@@ -271544,6 +271704,30 @@ window.CURRENT_AFFAIRS_DATA = {
           "url": "https://www.news.cn/gangao/20261220/d786da9d237e49a6b5fb48a910ef2d9f/c.html",
           "date": "2026-12-20",
           "keyword": "综合时政"
+        },
+        {
+          "id": "47e49164963dc9",
+          "source": "求是",
+          "title": "习近平总书记重要指示激励广大干部群众锚定目标、实干兴农",
+          "url": "https://www.qstheory.cn/20261220/d6295b1989c7405fae72b9f4a19bdecd/c.html",
+          "date": "2026-12-20",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "e7c5905d3c96e6",
+          "source": "求是",
+          "title": "把准经济工作正确政治方向",
+          "url": "https://www.qstheory.cn/20261220/3be9b89f5c084e918b9105b6cb3f2909/c.html",
+          "date": "2026-12-20",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "dd1609e8f43aa9",
+          "source": "求是",
+          "title": "跨越大洋，感受中美青春之约的暖流",
+          "url": "https://www.qstheory.cn/20261220/ec886e298f3e4f7298f9615f05eb2357/c.html",
+          "date": "2026-12-20",
+          "keyword": "综合时政"
         }
       ],
       "sourceStatus": [
@@ -271551,44 +271735,44 @@ window.CURRENT_AFFAIRS_DATA = {
           "source": "新闻联播",
           "status": "error",
           "count": 0,
-          "duration": 24.5,
+          "duration": 14.5,
           "message": "404 Client Error: Not Found for url: https://tv.cctv.com/lm/xwlb/day/20261220.shtml"
         },
         {
           "source": "人民日报",
           "status": "ok",
           "count": 20,
-          "duration": 1.9
+          "duration": 3.2
         },
         {
           "source": "新华社",
           "status": "ok",
-          "count": 10,
-          "duration": 2.3
+          "count": 24,
+          "duration": 2.2
         },
         {
           "source": "半月谈",
           "status": "ok",
           "count": 0,
-          "duration": 12.7
+          "duration": 13.3
         },
         {
           "source": "求是",
           "status": "ok",
-          "count": 0,
-          "duration": 6.3
+          "count": 5,
+          "duration": 5.9
         },
         {
           "source": "光明日报",
           "status": "ok",
           "count": 25,
-          "duration": 2.0
+          "duration": 2.2
         },
         {
           "source": "南方周末",
           "status": "ok",
           "count": 0,
-          "duration": 15.6
+          "duration": 13.2
         },
         {
           "source": "学习强国",
@@ -271599,18 +271783,18 @@ window.CURRENT_AFFAIRS_DATA = {
         {
           "source": "中国政府网",
           "status": "ok",
-          "count": 0,
-          "duration": 9.0
+          "count": 2,
+          "duration": 7.7
         },
         {
           "source": "广东发布",
           "status": "error",
           "count": 0,
-          "duration": 211.3,
+          "duration": 211.6,
           "message": "HTTPSConnectionPool(host='www.gd.gov.cn', port=443): Max retries exceeded with url: /gdywdt/gdyw/ (Caused by NewConnecti"
         }
       ]
     }
   ],
-  "generatedAt": "2026-12-20T08:38:49+08:00"
+  "generatedAt": "2026-12-20T11:14:51+08:00"
 };
