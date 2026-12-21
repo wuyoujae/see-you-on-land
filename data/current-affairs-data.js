@@ -273849,7 +273849,300 @@ window.CURRENT_AFFAIRS_DATA = {
           "message": "HTTPSConnectionPool(host='www.gd.gov.cn', port=443): Max retries exceeded with url: /gdywdt/gdyw/ (Caused by NewConnecti"
         }
       ]
+    },
+    {
+      "date": "2026-12-22",
+      "keyword": "习近平",
+      "keywords": [
+        {
+          "name": "习近平",
+          "count": 2
+        }
+      ],
+      "articles": [
+        {
+          "id": "62d221045afcd8",
+          "source": "光明日报",
+          "title": "习近平听取岑浩辉述职报告",
+          "url": "https://epaper.gmw.cn/gmrb/html/content/202612/22/content_33581.html",
+          "date": "2026-12-22",
+          "keyword": "习近平"
+        },
+        {
+          "id": "0d3b62bef9062a",
+          "source": "光明日报",
+          "title": "习近平听取李家超述职报告",
+          "url": "https://epaper.gmw.cn/gmrb/html/content/202612/22/content_33580.html",
+          "date": "2026-12-22",
+          "keyword": "习近平"
+        },
+        {
+          "id": "becf1dea9180f3",
+          "source": "光明日报",
+          "title": "【光明时评】守住“国之大者” 端稳中国饭碗",
+          "url": "https://epaper.gmw.cn/gmrb/html/content/202612/22/content_33603.html",
+          "date": "2026-12-22",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "0ca35fb2066dc0",
+          "source": "光明日报",
+          "title": "【光明时评】建设清朗网络空间既要讲道理更要见行动",
+          "url": "https://epaper.gmw.cn/gmrb/html/content/202612/22/content_33604.html",
+          "date": "2026-12-22",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "7008e92445c646",
+          "source": "光明日报",
+          "title": "【光明论坛】培育壮大新动能 推动经济转型发展",
+          "url": "https://epaper.gmw.cn/gmrb/html/content/202612/22/content_33601.html",
+          "date": "2026-12-22",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "e6ba919378b794",
+          "source": "光明日报",
+          "title": "【文化评析】拼音为桥，让世界读懂中国",
+          "url": "https://epaper.gmw.cn/gmrb/html/content/202612/22/content_33602.html",
+          "date": "2026-12-22",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "bcf1fad8d90275",
+          "source": "光明日报",
+          "title": "【这些文化名人的光明故事】群贤躬耕，让这块专刊语脉流芳",
+          "url": "https://epaper.gmw.cn/gmrb/html/content/202612/22/content_33579.html",
+          "date": "2026-12-22",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "ef65e5ed1e3e0a",
+          "source": "光明日报",
+          "title": "丰富形式、见行见效",
+          "url": "https://epaper.gmw.cn/gmrb/html/content/202612/22/content_33582.html",
+          "date": "2026-12-22",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "462fe18bb5c9b8",
+          "source": "光明日报",
+          "title": "以育人实践坚守办学为民的价值追求",
+          "url": "https://epaper.gmw.cn/gmrb/html/content/202612/22/content_33605.html",
+          "date": "2026-12-22",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "ad633f2925b1b1",
+          "source": "光明日报",
+          "title": "全国首例不限流速高速公路桩基托换完成",
+          "url": "https://epaper.gmw.cn/gmrb/html/content/202612/22/content_33609.html",
+          "date": "2026-12-22",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "7c1ec0cfadd15f",
+          "source": "光明日报",
+          "title": "南水北调东线一期工程北延应急供水工程启动年度调水",
+          "url": "https://epaper.gmw.cn/gmrb/html/content/202612/22/content_33593.html",
+          "date": "2026-12-22",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "91c78788303f10",
+          "source": "光明日报",
+          "title": "司法部举办全国普法志愿服务规范化建设培训班",
+          "url": "https://epaper.gmw.cn/gmrb/html/content/202612/22/content_33608.html",
+          "date": "2026-12-22",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "0c2817e4b142ab",
+          "source": "光明日报",
+          "title": "增长新引擎 转型如何蓄动能",
+          "url": "https://epaper.gmw.cn/gmrb/html/content/202612/22/content_33583.html",
+          "date": "2026-12-22",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "edb121b06704d4",
+          "source": "光明日报",
+          "title": "山东港口智慧场站正式投产运营",
+          "url": "https://epaper.gmw.cn/gmrb/html/content/202612/22/content_33594.html",
+          "date": "2026-12-22",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "fa526478fae96b",
+          "source": "光明日报",
+          "title": "建强材料与化工学科 服务绿色建材产业发展",
+          "url": "https://epaper.gmw.cn/gmrb/html/content/202612/22/content_33612.html",
+          "date": "2026-12-22",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "548859c2d48260",
+          "source": "光明日报",
+          "title": "我国2027年起核发核电零碳电力证书",
+          "url": "https://epaper.gmw.cn/gmrb/html/content/202612/22/content_33592.html",
+          "date": "2026-12-22",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "e9d8d4e79dee2e",
+          "source": "光明日报",
+          "title": "河南：多方合力守护“校园餐”安全",
+          "url": "https://epaper.gmw.cn/gmrb/html/content/202612/22/content_33606.html",
+          "date": "2026-12-22",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "971657d07f850a",
+          "source": "光明日报",
+          "title": "洛阳黄河公铁大桥项目加速推进",
+          "url": "https://epaper.gmw.cn/gmrb/html/content/202612/22/content_33596.html",
+          "date": "2026-12-22",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "2320387b84667d",
+          "source": "光明日报",
+          "title": "赵乐际主持召开十四届全国人大常委会第七十七次委员长会议",
+          "url": "https://epaper.gmw.cn/gmrb/html/content/202612/22/content_33591.html",
+          "date": "2026-12-22",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "7ba53ea9749c12",
+          "source": "光明日报",
+          "title": "辽宁舰编队完成远海实战化训练",
+          "url": "https://epaper.gmw.cn/gmrb/html/content/202612/22/content_33607.html",
+          "date": "2026-12-22",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "06db5256e18bf3",
+          "source": "光明日报",
+          "title": "重庆永川：拓展消费场景 助力就业创业",
+          "url": "https://epaper.gmw.cn/gmrb/html/content/202612/22/content_33595.html",
+          "date": "2026-12-22",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "67e482872d2489",
+          "source": "光明日报",
+          "title": "金国藩院士逝世",
+          "url": "https://epaper.gmw.cn/gmrb/html/content/202612/22/content_33611.html",
+          "date": "2026-12-22",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "3d0d299c198a6b",
+          "source": "光明日报",
+          "title": "黑龙江集贤：让农民代表全程参与高标准农田建设",
+          "url": "https://epaper.gmw.cn/gmrb/html/content/202612/22/content_33597.html",
+          "date": "2026-12-22",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "da5960d4c6243a",
+          "source": "新华社",
+          "title": "我国成功发射微厘空间低轨卫星系统07组01星02星",
+          "url": "https://www.news.cn/tech/20261222/34d9899c207447aaa32c6b02d7b6f26d/c.html",
+          "date": "2026-12-22",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "2f37bc58407e0c",
+          "source": "新华社",
+          "title": "格陵兰岛官员：曾担心被美国绑架而制定应急预案",
+          "url": "https://www.news.cn/world/20261222/cc240e4bdb9a43678a80845b067734a7/c.html",
+          "date": "2026-12-22",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "fb231dd60369d6",
+          "source": "新华社",
+          "title": "苏丹东部一金矿坍塌致35人死亡",
+          "url": "https://www.news.cn/world/20261222/6cb804209ed841558f6fb933fdceb201/c.html",
+          "date": "2026-12-22",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "39d27c829bfaf7",
+          "source": "新华社",
+          "title": "黎巴嫩总理：追责不应有例外",
+          "url": "https://www.news.cn/world/20261222/ecfa2afecdcb47618cf72caa3193836a/c.html",
+          "date": "2026-12-22",
+          "keyword": "综合时政"
+        }
+      ],
+      "sourceStatus": [
+        {
+          "source": "新闻联播",
+          "status": "error",
+          "count": 0,
+          "duration": 7.7,
+          "message": "404 Client Error: Not Found for url: https://tv.cctv.com/lm/xwlb/day/20261222.shtml"
+        },
+        {
+          "source": "人民日报",
+          "status": "error",
+          "count": 0,
+          "duration": 5.2,
+          "message": "404 Client Error: Not Found for url: https://paper.people.com.cn/rmrb/pc/layout/202612/22/node_01.html"
+        },
+        {
+          "source": "新华社",
+          "status": "ok",
+          "count": 4,
+          "duration": 4.0
+        },
+        {
+          "source": "半月谈",
+          "status": "ok",
+          "count": 0,
+          "duration": 9.5
+        },
+        {
+          "source": "求是",
+          "status": "ok",
+          "count": 0,
+          "duration": 6.1
+        },
+        {
+          "source": "光明日报",
+          "status": "ok",
+          "count": 23,
+          "duration": 1.3
+        },
+        {
+          "source": "南方周末",
+          "status": "ok",
+          "count": 0,
+          "duration": 13.6
+        },
+        {
+          "source": "学习强国",
+          "status": "ok",
+          "count": 0,
+          "duration": 2.8
+        },
+        {
+          "source": "中国政府网",
+          "status": "ok",
+          "count": 0,
+          "duration": 8.4
+        },
+        {
+          "source": "广东发布",
+          "status": "error",
+          "count": 0,
+          "duration": 211.1,
+          "message": "HTTPSConnectionPool(host='www.gd.gov.cn', port=443): Max retries exceeded with url: /gdywdt/gdyw/ (Caused by NewConnecti"
+        }
+      ]
     }
   ],
-  "generatedAt": "2026-12-21T19:30:39+08:00"
+  "generatedAt": "2026-12-22T04:45:04+08:00"
 };
