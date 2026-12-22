@@ -274493,6 +274493,14 @@ window.CURRENT_AFFAIRS_DATA = {
           "keyword": "综合时政"
         },
         {
+          "id": "2853b250a4b4e1",
+          "source": "学习强国",
+          "title": "王沪宁对越南进行正式友好访问",
+          "url": "https://www.xuexi.cn/lgpage/detail/index.html?id=9326152414357374200&item_id=9326152414357374200",
+          "date": "2026-12-22",
+          "keyword": "综合时政"
+        },
+        {
           "id": "56f5fc6f938c97",
           "source": "学习强国",
           "title": "规范“一把手”履职用权",
@@ -274533,10 +274541,26 @@ window.CURRENT_AFFAIRS_DATA = {
           "keyword": "综合时政"
         },
         {
+          "id": "628c5458b8ae91",
+          "source": "新华社",
+          "title": "一图读懂丨2027年贺岁普通纪念币、纪念钞预约兑换新变化",
+          "url": "https://www.news.cn/fortune/20261222/9bebe8d1a20341929fcefbf82df680c5/c.html",
+          "date": "2026-12-22",
+          "keyword": "综合时政"
+        },
+        {
           "id": "6bc9f9393918b0",
           "source": "新华社",
           "title": "人民币市场汇价（12月22日）",
           "url": "https://www.news.cn/20261222/5ce9c6cea2414f85b74496644b737ca1/c.html",
+          "date": "2026-12-22",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "7a382af069eec1",
+          "source": "新华社",
+          "title": "以色列北部以黎边境地区响起警报声",
+          "url": "https://www.news.cn/20261222/7a3984f75a3342cdab6bfc7bffa2cbfa/c.html",
           "date": "2026-12-22",
           "keyword": "综合时政"
         },
@@ -274561,6 +274585,14 @@ window.CURRENT_AFFAIRS_DATA = {
           "source": "新华社",
           "title": "冬至福至，静候春归",
           "url": "https://www.news.cn/local/20261222/27625aa095304caea50da52029dc1d79/c.html",
+          "date": "2026-12-22",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "1fbce9fc7b4ac9",
+          "source": "新华社",
+          "title": "到海底“开发”建筑，未来空间有多大？",
+          "url": "https://www.news.cn/20261222/16205bb8f5fe417db243e3f115b95978/c.html",
           "date": "2026-12-22",
           "keyword": "综合时政"
         },
@@ -274605,18 +274637,18 @@ window.CURRENT_AFFAIRS_DATA = {
           "keyword": "综合时政"
         },
         {
-          "id": "f71b2009fca411",
-          "source": "新华社",
-          "title": "安理会向联大推荐联合国副秘书长波拉德为代理秘书长",
-          "url": "https://www.news.cn/world/20261222/b0fe502638c348baa2d2994a727821ef/c.html",
-          "date": "2026-12-22",
-          "keyword": "综合时政"
-        },
-        {
           "id": "3c5bcd5df2566e",
           "source": "新华社",
           "title": "安理会推荐联合国副秘书长波拉德为代理秘书长",
           "url": "https://www.news.cn/world/20261222/746839ae9a914191b192b7d8df888d5d/c.html",
+          "date": "2026-12-22",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "bca7efcf418451",
+          "source": "新华社",
+          "title": "寻找武夷山版“神奇动物”",
+          "url": "https://www.news.cn/local/20261222/e9c885267b464040a49317e20b23c5dd/c.html",
           "date": "2026-12-22",
           "keyword": "综合时政"
         },
@@ -274629,6 +274661,14 @@ window.CURRENT_AFFAIRS_DATA = {
           "keyword": "综合时政"
         },
         {
+          "id": "67fb76709fbc9b",
+          "source": "新华社",
+          "title": "年度最大满月24日登场 满月与近地点仅隔约7小时",
+          "url": "https://www.news.cn/local/20261222/6d8d577f6e6244d6b69bfce5193ba005/c.html",
+          "date": "2026-12-22",
+          "keyword": "综合时政"
+        },
+        {
           "id": "f029b5846cd8af",
           "source": "新华社",
           "title": "延时摄影领略梅里雪山壮美风光",
@@ -274637,18 +274677,10 @@ window.CURRENT_AFFAIRS_DATA = {
           "keyword": "综合时政"
         },
         {
-          "id": "10642c36956b08",
-          "source": "新华社",
-          "title": "当波兰与中国游戏玩家走进彼此故事",
-          "url": "https://www.news.cn/world/20261222/b2a7dcc765f14bf3ad0e569126f1dcf7/c.html",
-          "date": "2026-12-22",
-          "keyword": "综合时政"
-        },
-        {
-          "id": "629a69bdb4e206",
+          "id": "33a52904020395",
           "source": "新华社",
           "title": "我国快递年业务量首次突破2000亿件",
-          "url": "https://www.news.cn/20261222/a5337b3f73d5451e8b885483e62895c8/c.html",
+          "url": "https://www.news.cn/fortune/20261222/67aaa183ca214933b8953094c214a1f7/c.html",
           "date": "2026-12-22",
           "keyword": "综合时政"
         },
@@ -274673,6 +274705,14 @@ window.CURRENT_AFFAIRS_DATA = {
           "source": "新华社",
           "title": "新疆生产建设兵团原副司令员李旭被提起公诉",
           "url": "https://www.news.cn/legal/20261222/e1cc3f64ffd742ff9221f1b7bc9d6d15/c.html",
+          "date": "2026-12-22",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "1c1946443572f1",
+          "source": "新华社",
+          "title": "新长征·精神密码启示录丨从草鞋到非洲鞋城",
+          "url": "https://www.news.cn/politics/20261222/84034984a16345da8643eb28267b1979/c.html",
           "date": "2026-12-22",
           "keyword": "综合时政"
         },
@@ -274725,6 +274765,22 @@ window.CURRENT_AFFAIRS_DATA = {
           "keyword": "综合时政"
         },
         {
+          "id": "807b691b759a2f",
+          "source": "新华社",
+          "title": "湖北鹤峰：安装公路防护网消除落石隐患",
+          "url": "https://www.news.cn/photo/20261222/7cb2d99727b04fad8a4abcf43d25e136/c.html",
+          "date": "2026-12-22",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "37d15f53d7380f",
+          "source": "新华社",
+          "title": "热点问答丨联合国缘何要推出代理秘书长",
+          "url": "https://www.news.cn/world/20261222/23718ca1325548b69d7dd2b32867e3c1/c.html",
+          "date": "2026-12-22",
+          "keyword": "综合时政"
+        },
+        {
           "id": "77d93f931dd8e3",
           "source": "新华社",
           "title": "王沪宁对越南进行正式友好访问",
@@ -274761,14 +274817,6 @@ window.CURRENT_AFFAIRS_DATA = {
           "source": "新华社",
           "title": "网信部门从严整治短视频虚假人设乱象",
           "url": "https://www.news.cn/legal/20261222/589feb23f50a4f10a8c04a9e4df49622/c.html",
-          "date": "2026-12-22",
-          "keyword": "综合时政"
-        },
-        {
-          "id": "ca4a575fe73b14",
-          "source": "新华社",
-          "title": "美“星舰”V3版新型助推器首次被发射塔捕获回收",
-          "url": "https://www.news.cn/world/20261222/91c399759e9147d28d072a8c68ea055d/c.html",
           "date": "2026-12-22",
           "keyword": "综合时政"
         },
@@ -274869,6 +274917,14 @@ window.CURRENT_AFFAIRS_DATA = {
           "keyword": "综合时政"
         },
         {
+          "id": "1c389ae69fbd12",
+          "source": "新华社",
+          "title": "青衣绸子功有哪些门道？京剧演员 告诉 你",
+          "url": "https://www.news.cn/politics/20261222/81905d5eb241414dbae90179ab2ffab4/c.html",
+          "date": "2026-12-22",
+          "keyword": "综合时政"
+        },
+        {
           "id": "1b4b9cdbc24404",
           "source": "新华社",
           "title": "飞阅冰雪童话世界",
@@ -274925,6 +274981,14 @@ window.CURRENT_AFFAIRS_DATA = {
           "keyword": "综合时政"
         },
         {
+          "id": "2aade7d7464133",
+          "source": "求是",
+          "title": "我国推动产业基础能力提升的三条重要经验",
+          "url": "https://www.qstheory.cn/20261222/5e891542eedc43f99c409dee33015478/c.html",
+          "date": "2026-12-22",
+          "keyword": "综合时政"
+        },
+        {
           "id": "ccdcc98f5b8327",
           "source": "求是",
           "title": "提前“开跑” 年夜饭预订有何新风向",
@@ -274970,66 +275034,66 @@ window.CURRENT_AFFAIRS_DATA = {
           "source": "新闻联播",
           "status": "error",
           "count": 0,
-          "duration": 12.8,
+          "duration": 7.3,
           "message": "404 Client Error: Not Found for url: https://tv.cctv.com/lm/xwlb/day/20261222.shtml"
         },
         {
           "source": "人民日报",
           "status": "ok",
           "count": 25,
-          "duration": 2.2
+          "duration": 2.1
         },
         {
           "source": "新华社",
           "status": "ok",
-          "count": 54,
-          "duration": 5.5
+          "count": 60,
+          "duration": 2.3
         },
         {
           "source": "半月谈",
           "status": "ok",
           "count": 14,
-          "duration": 12.1
+          "duration": 14.7
         },
         {
           "source": "求是",
           "status": "ok",
-          "count": 10,
-          "duration": 6.1
+          "count": 11,
+          "duration": 5.9
         },
         {
           "source": "光明日报",
           "status": "ok",
           "count": 23,
-          "duration": 1.6
+          "duration": 1.3
         },
         {
           "source": "南方周末",
           "status": "ok",
           "count": 0,
-          "duration": 14.3
+          "duration": 13.6
         },
         {
           "source": "学习强国",
           "status": "ok",
-          "count": 8,
-          "duration": 2.6
+          "count": 9,
+          "duration": 5.8
         },
         {
           "source": "中国政府网",
           "status": "ok",
           "count": 1,
-          "duration": 8.5
+          "duration": 9.0
         },
         {
           "source": "广东发布",
           "status": "error",
           "count": 0,
-          "duration": 211.0,
+          "duration": 211.7,
           "message": "HTTPSConnectionPool(host='www.gd.gov.cn', port=443): Max retries exceeded with url: /gdywdt/gdyw/ (Caused by NewConnecti"
         }
       ]
     }
   ],
-  "generatedAt": "2026-12-22T11:11:28+08:00"
+  "generatedAt": "2026-12-22T13:10:42+08:00"
 };
