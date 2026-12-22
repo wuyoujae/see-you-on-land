@@ -275696,7 +275696,288 @@
           "message": "HTTPSConnectionPool(host='www.gd.gov.cn', port=443): Max retries exceeded with url: /gdywdt/gdyw/ (Caused by NewConnecti"
         }
       ]
+    },
+    {
+      "date": "2026-12-23",
+      "keyword": "华盛烟花",
+      "keywords": [
+        {
+          "name": "华盛烟花",
+          "count": 3
+        },
+        {
+          "name": "特别重大",
+          "count": 3
+        },
+        {
+          "name": "产安全责任事",
+          "count": 2
+        },
+        {
+          "name": "公司特别重大",
+          "count": 2
+        },
+        {
+          "name": "别重大生产安",
+          "count": 2
+        },
+        {
+          "name": "华盛烟花公司",
+          "count": 2
+        },
+        {
+          "name": "司特别重大生",
+          "count": 2
+        },
+        {
+          "name": "大生产安全责",
+          "count": 2
+        }
+      ],
+      "articles": [
+        {
+          "id": "b7f4635e9226a9",
+          "source": "光明日报",
+          "title": "3名中管干部因华盛烟花公司特别重大生产安全责任事故被问责",
+          "url": "https://epaper.gmw.cn/gmrb/html/content/202612/23/content_33655.html",
+          "date": "2026-12-23",
+          "keyword": "华盛烟花"
+        },
+        {
+          "id": "e9ca4c520eadbe",
+          "source": "光明日报",
+          "title": "华盛烟花公司特别重大生产安全责任事故相关责任人被严肃查处",
+          "url": "https://epaper.gmw.cn/gmrb/html/content/202612/23/content_33656.html",
+          "date": "2026-12-23",
+          "keyword": "华盛烟花"
+        },
+        {
+          "id": "67d45b4adfa225",
+          "source": "光明日报",
+          "title": "湖南长沙浏阳市华盛烟花制造燃放有限公司“5·4”特别重大爆炸事故调查报告公布",
+          "url": "https://epaper.gmw.cn/gmrb/html/content/202612/23/content_33654.html",
+          "date": "2026-12-23",
+          "keyword": "华盛烟花"
+        },
+        {
+          "id": "8561e6c9742795",
+          "source": "光明日报",
+          "title": "“万里同归——新时代文物追索返还成果展”在北京开幕",
+          "url": "https://epaper.gmw.cn/gmrb/html/content/202612/23/content_33648.html",
+          "date": "2026-12-23",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "c74eb1b4eb8c5c",
+          "source": "光明日报",
+          "title": "【民生总关情】“暖心饭”",
+          "url": "https://epaper.gmw.cn/gmrb/html/content/202612/23/content_33664.html",
+          "date": "2026-12-23",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "30c97d3084d3db",
+          "source": "光明日报",
+          "title": "【民生总关情】“饲喂队”",
+          "url": "https://epaper.gmw.cn/gmrb/html/content/202612/23/content_33665.html",
+          "date": "2026-12-23",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "00196ee5099026",
+          "source": "光明日报",
+          "title": "中国致公党十六届五中全会在京开幕",
+          "url": "https://epaper.gmw.cn/gmrb/html/content/202612/23/content_33672.html",
+          "date": "2026-12-23",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "16b080b8dd3a51",
+          "source": "光明日报",
+          "title": "中央农村工作会议划出重点",
+          "url": "https://epaper.gmw.cn/gmrb/html/content/202612/23/content_33663.html",
+          "date": "2026-12-23",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "5f8a51e444ae4c",
+          "source": "光明日报",
+          "title": "以“助残暖冬·技能圆梦”百日行动夯牢融合教育发展之路",
+          "url": "https://epaper.gmw.cn/gmrb/html/content/202612/23/content_33653.html",
+          "date": "2026-12-23",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "b3069f8bdee8d0",
+          "source": "光明日报",
+          "title": "以钉钉子精神解决群众急难愁盼",
+          "url": "https://epaper.gmw.cn/gmrb/html/content/202612/23/content_33662.html",
+          "date": "2026-12-23",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "bb3635b103206d",
+          "source": "光明日报",
+          "title": "会场搬到现场 难题解在一线",
+          "url": "https://epaper.gmw.cn/gmrb/html/content/202612/23/content_33652.html",
+          "date": "2026-12-23",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "652b4ee343ed64",
+          "source": "光明日报",
+          "title": "做好新年春节期间拥军优属拥政爱民工作",
+          "url": "https://epaper.gmw.cn/gmrb/html/content/202612/23/content_33671.html",
+          "date": "2026-12-23",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "eb360600861e33",
+          "source": "光明日报",
+          "title": "安全是发展的前提 发展是安全的保障",
+          "url": "https://epaper.gmw.cn/gmrb/html/content/202612/23/content_33661.html",
+          "date": "2026-12-23",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "03c765e8bbb435",
+          "source": "光明日报",
+          "title": "我国快递年业务量首次突破2000亿件",
+          "url": "https://epaper.gmw.cn/gmrb/html/content/202612/23/content_33649.html",
+          "date": "2026-12-23",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "2965f679e7a4af",
+          "source": "光明日报",
+          "title": "探索形成“五融五促”育人模式",
+          "url": "https://epaper.gmw.cn/gmrb/html/content/202612/23/content_33657.html",
+          "date": "2026-12-23",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "c056f72e88dee4",
+          "source": "光明日报",
+          "title": "柴达木盆地水资源配置一期工程总干段通水",
+          "url": "https://epaper.gmw.cn/gmrb/html/content/202612/23/content_33650.html",
+          "date": "2026-12-23",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "0dd9f1df349fc5",
+          "source": "光明日报",
+          "title": "河南商丘：遏制高额彩礼 推动移风易俗",
+          "url": "https://epaper.gmw.cn/gmrb/html/content/202612/23/content_33673.html",
+          "date": "2026-12-23",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "b4e06c11b6235d",
+          "source": "光明日报",
+          "title": "王沪宁对越南进行正式友好访问",
+          "url": "https://epaper.gmw.cn/gmrb/html/content/202612/23/content_33670.html",
+          "date": "2026-12-23",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "f322cd13f8101d",
+          "source": "光明日报",
+          "title": "研究部署甘肃会宁抗震救灾工作",
+          "url": "https://epaper.gmw.cn/gmrb/html/content/202612/23/content_33660.html",
+          "date": "2026-12-23",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "32463e5b3b891d",
+          "source": "新华社",
+          "title": "俄方：希望新年后举行新一轮俄美乌三方会谈",
+          "url": "https://www.news.cn/world/20261223/e36afe65eab9481582bd5ab1234a6bd6/c.html",
+          "date": "2026-12-23",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "9d0393ee776edf",
+          "source": "新华社",
+          "title": "巴西就1964年军政府时期迫害9名中国公民正式道歉",
+          "url": "https://www.news.cn/world/20261223/254b3be7cc974e42a273101a12b56046/c.html",
+          "date": "2026-12-23",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "c074a822d29623",
+          "source": "新华社",
+          "title": "秘鲁南部泥石流冲击公路已致23人死亡",
+          "url": "https://www.news.cn/world/20261223/837f3febc0e043338922e0217c980ed8/c.html",
+          "date": "2026-12-23",
+          "keyword": "综合时政"
+        }
+      ],
+      "sourceStatus": [
+        {
+          "source": "新闻联播",
+          "status": "error",
+          "count": 0,
+          "duration": 8.3,
+          "message": "404 Client Error: Not Found for url: https://tv.cctv.com/lm/xwlb/day/20261223.shtml"
+        },
+        {
+          "source": "人民日报",
+          "status": "error",
+          "count": 0,
+          "duration": 5.5,
+          "message": "404 Client Error: Not Found for url: https://paper.people.com.cn/rmrb/pc/layout/202612/23/node_01.html"
+        },
+        {
+          "source": "新华社",
+          "status": "ok",
+          "count": 3,
+          "duration": 3.6
+        },
+        {
+          "source": "半月谈",
+          "status": "ok",
+          "count": 0,
+          "duration": 10.2
+        },
+        {
+          "source": "求是",
+          "status": "ok",
+          "count": 0,
+          "duration": 5.8
+        },
+        {
+          "source": "光明日报",
+          "status": "ok",
+          "count": 19,
+          "duration": 1.5
+        },
+        {
+          "source": "南方周末",
+          "status": "ok",
+          "count": 0,
+          "duration": 13.6
+        },
+        {
+          "source": "学习强国",
+          "status": "ok",
+          "count": 0,
+          "duration": 2.6
+        },
+        {
+          "source": "中国政府网",
+          "status": "ok",
+          "count": 0,
+          "duration": 9.5
+        },
+        {
+          "source": "广东发布",
+          "status": "error",
+          "count": 0,
+          "duration": 211.7,
+          "message": "HTTPSConnectionPool(host='www.gd.gov.cn', port=443): Max retries exceeded with url: /gdywdt/gdyw/ (Caused by NewConnecti"
+        }
+      ]
     }
   ],
-  "generatedAt": "2026-12-22T21:23:18+08:00"
+  "generatedAt": "2026-12-23T04:11:46+08:00"
 }
