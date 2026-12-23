@@ -277583,7 +277583,288 @@ window.CURRENT_AFFAIRS_DATA = {
           "message": "HTTPSConnectionPool(host='www.gd.gov.cn', port=443): Max retries exceeded with url: /gdywdt/gdyw/ (Caused by NewConnecti"
         }
       ]
+    },
+    {
+      "date": "2026-12-24",
+      "keyword": "光明时评",
+      "keywords": [
+        {
+          "name": "光明时评",
+          "count": 2
+        },
+        {
+          "name": "光明论坛",
+          "count": 2
+        }
+      ],
+      "articles": [
+        {
+          "id": "cf85a30d3b9fd1",
+          "source": "光明日报",
+          "title": "【光明时评】持续提升银发群体数字素养",
+          "url": "https://epaper.gmw.cn/gmrb/html/content/202612/24/content_33802.html",
+          "date": "2026-12-24",
+          "keyword": "光明时评"
+        },
+        {
+          "id": "47a7935eb037df",
+          "source": "光明日报",
+          "title": "【光明时评】科技应更好成就文艺之“美”",
+          "url": "https://epaper.gmw.cn/gmrb/html/content/202612/24/content_33801.html",
+          "date": "2026-12-24",
+          "keyword": "光明时评"
+        },
+        {
+          "id": "6a8c71601ed80a",
+          "source": "光明日报",
+          "title": "【光明论坛】用好长征公园，感悟伟大精神力量",
+          "url": "https://epaper.gmw.cn/gmrb/html/content/202612/24/content_33800.html",
+          "date": "2026-12-24",
+          "keyword": "光明论坛"
+        },
+        {
+          "id": "50179740dcb04b",
+          "source": "光明日报",
+          "title": "【光明论坛】走好新时代党的群众路线",
+          "url": "https://epaper.gmw.cn/gmrb/html/content/202612/24/content_33799.html",
+          "date": "2026-12-24",
+          "keyword": "光明论坛"
+        },
+        {
+          "id": "bbac08e58fab7a",
+          "source": "光明日报",
+          "title": "2026年全国杰出专业技术人才和中华技能大奖表彰会在京举行",
+          "url": "https://epaper.gmw.cn/gmrb/html/content/202612/24/content_33774.html",
+          "date": "2026-12-24",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "3805cc65b90922",
+          "source": "光明日报",
+          "title": "“中国梦·劳动美”2027迎新年文艺演出上演",
+          "url": "https://epaper.gmw.cn/gmrb/html/content/202612/24/content_33794.html",
+          "date": "2026-12-24",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "580af3fe3388d5",
+          "source": "光明日报",
+          "title": "“健康赶场”",
+          "url": "https://epaper.gmw.cn/gmrb/html/content/202612/24/content_33797.html",
+          "date": "2026-12-24",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "18a121243019ca",
+          "source": "光明日报",
+          "title": "“探访武夷山国家公园”集中采访启动",
+          "url": "https://epaper.gmw.cn/gmrb/html/content/202612/24/content_33792.html",
+          "date": "2026-12-24",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "88ef4500cecf50",
+          "source": "光明日报",
+          "title": "【大美中国】石湖冬景",
+          "url": "https://epaper.gmw.cn/gmrb/html/content/202612/24/content_33768.html",
+          "date": "2026-12-24",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "d9f874fa64b7a1",
+          "source": "光明日报",
+          "title": "全国统一大市场建设稳步推进",
+          "url": "https://epaper.gmw.cn/gmrb/html/content/202612/24/content_33776.html",
+          "date": "2026-12-24",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "c1de1ea9122c70",
+          "source": "光明日报",
+          "title": "努力塑造对外开放新格局",
+          "url": "https://epaper.gmw.cn/gmrb/html/content/202612/24/content_33769.html",
+          "date": "2026-12-24",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "0ba4e4cca4c53a",
+          "source": "光明日报",
+          "title": "古街焕发新活力",
+          "url": "https://epaper.gmw.cn/gmrb/html/content/202612/24/content_33775.html",
+          "date": "2026-12-24",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "0d740fd5c9101b",
+          "source": "光明日报",
+          "title": "向产业问需育应用人才 以产教融合树西部标杆",
+          "url": "https://epaper.gmw.cn/gmrb/html/content/202612/24/content_33798.html",
+          "date": "2026-12-24",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "5cbd1bff6978ee",
+          "source": "光明日报",
+          "title": "建强电子信息学科 服务制造业“智改数转”",
+          "url": "https://epaper.gmw.cn/gmrb/html/content/202612/24/content_33803.html",
+          "date": "2026-12-24",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "d1fc775b6a505f",
+          "source": "光明日报",
+          "title": "强化政治引领管理监督激励关怀 努力让广大老干部生活幸福老有所为",
+          "url": "https://epaper.gmw.cn/gmrb/html/content/202612/24/content_33764.html",
+          "date": "2026-12-24",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "c0986c35fdb31a",
+          "source": "光明日报",
+          "title": "把握机遇勇担当 凝心聚力向未来",
+          "url": "https://epaper.gmw.cn/gmrb/html/content/202612/24/content_33766.html",
+          "date": "2026-12-24",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "06aa978dfaf921",
+          "source": "光明日报",
+          "title": "携手叩问苍穹 共筑寰宇梦想",
+          "url": "https://epaper.gmw.cn/gmrb/html/content/202612/24/content_33793.html",
+          "date": "2026-12-24",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "bf3e8056b757de",
+          "source": "光明日报",
+          "title": "李强将出席澜沧江－湄公河合作第五次领导人会议",
+          "url": "https://epaper.gmw.cn/gmrb/html/content/202612/24/content_33772.html",
+          "date": "2026-12-24",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "d1a9f022a3ee57",
+          "source": "光明日报",
+          "title": "武汉光谷：打造产业生态 吸引创新人才",
+          "url": "https://epaper.gmw.cn/gmrb/html/content/202612/24/content_33795.html",
+          "date": "2026-12-24",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "da40de49ec4e9a",
+          "source": "光明日报",
+          "title": "王沪宁对柬埔寨进行正式友好访问",
+          "url": "https://epaper.gmw.cn/gmrb/html/content/202612/24/content_33773.html",
+          "date": "2026-12-24",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "35d5b62ea80b70",
+          "source": "光明日报",
+          "title": "老工业基地奔涌新动能",
+          "url": "https://epaper.gmw.cn/gmrb/html/content/202612/24/content_33777.html",
+          "date": "2026-12-24",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "1c61dd8f1c575f",
+          "source": "光明日报",
+          "title": "落实好五年规划 开创高质量发展新局面",
+          "url": "https://epaper.gmw.cn/gmrb/html/content/202612/24/content_33765.html",
+          "date": "2026-12-24",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "560719effebbd3",
+          "source": "光明日报",
+          "title": "走深走实、入脑入心",
+          "url": "https://epaper.gmw.cn/gmrb/html/content/202612/24/content_33767.html",
+          "date": "2026-12-24",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "dcffb4ac876e4a",
+          "source": "新华社",
+          "title": "山西新绛一化工厂爆炸目前至少造成2人死亡",
+          "url": "https://www.news.cn/local/20261224/2cebaab87ea14daa8edc88ce2e0954e7/c.html",
+          "date": "2026-12-24",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "bf452491bc861c",
+          "source": "新华社",
+          "title": "航天员和有关航天领域专家代表与中外记者见面交流",
+          "url": "https://www.news.cn/20261224/1cd22ca623b04d7d853c3cf7b764bbe3/c.html",
+          "date": "2026-12-24",
+          "keyword": "综合时政"
+        }
+      ],
+      "sourceStatus": [
+        {
+          "source": "新闻联播",
+          "status": "error",
+          "count": 0,
+          "duration": 11.4,
+          "message": "404 Client Error: Not Found for url: https://tv.cctv.com/lm/xwlb/day/20261224.shtml"
+        },
+        {
+          "source": "人民日报",
+          "status": "error",
+          "count": 0,
+          "duration": 5.3,
+          "message": "404 Client Error: Not Found for url: https://paper.people.com.cn/rmrb/pc/layout/202612/24/node_01.html"
+        },
+        {
+          "source": "新华社",
+          "status": "ok",
+          "count": 2,
+          "duration": 1.5
+        },
+        {
+          "source": "半月谈",
+          "status": "ok",
+          "count": 0,
+          "duration": 7.4
+        },
+        {
+          "source": "求是",
+          "status": "ok",
+          "count": 0,
+          "duration": 5.6
+        },
+        {
+          "source": "光明日报",
+          "status": "ok",
+          "count": 23,
+          "duration": 0.6
+        },
+        {
+          "source": "南方周末",
+          "status": "ok",
+          "count": 0,
+          "duration": 15.4
+        },
+        {
+          "source": "学习强国",
+          "status": "ok",
+          "count": 0,
+          "duration": 2.5
+        },
+        {
+          "source": "中国政府网",
+          "status": "ok",
+          "count": 0,
+          "duration": 8.1
+        },
+        {
+          "source": "广东发布",
+          "status": "error",
+          "count": 0,
+          "duration": 211.1,
+          "message": "HTTPSConnectionPool(host='www.gd.gov.cn', port=443): Max retries exceeded with url: /gdywdt/gdyw/ (Caused by NewConnecti"
+        }
+      ]
     }
   ],
-  "generatedAt": "2026-12-23T20:01:54+08:00"
+  "generatedAt": "2026-12-24T02:44:25+08:00"
 };
