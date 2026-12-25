@@ -279460,11 +279460,11 @@ window.CURRENT_AFFAIRS_DATA = {
       "keywords": [
         {
           "name": "消费",
-          "count": 4
+          "count": 6
         },
         {
           "name": "经济",
-          "count": 4
+          "count": 5
         },
         {
           "name": "习近平",
@@ -279473,9 +279473,61 @@ window.CURRENT_AFFAIRS_DATA = {
         {
           "name": "教育",
           "count": 3
+        },
+        {
+          "name": "经济发展",
+          "count": 2
         }
       ],
       "articles": [
+        {
+          "id": "55b18fb53dd12a",
+          "source": "光明日报",
+          "title": "商务部：明年将进一步优化消费品以旧换新政策实施机制",
+          "url": "https://epaper.gmw.cn/gmrb/html/content/202612/25/content_33857.html",
+          "date": "2026-12-25",
+          "keyword": "消费"
+        },
+        {
+          "id": "528b51524f538f",
+          "source": "半月谈",
+          "title": "商务部：明年将进一步优化消费品以旧换新实施机制",
+          "url": "http://www.banyuetan.org/yw/detail/20261225/1000200033137441798115387307958344_1.html",
+          "date": "2026-12-25",
+          "keyword": "消费"
+        },
+        {
+          "id": "b5c9c7f274349a",
+          "source": "新华社",
+          "title": "从“一次心动”到“长期复购”情绪消费这样撬动大市场",
+          "url": "https://www.news.cn/fortune/20261225/ee461c80a19647b2b11e3682f9fccebf/c.html",
+          "date": "2026-12-25",
+          "keyword": "消费"
+        },
+        {
+          "id": "7dab2a7dd5f545",
+          "source": "新华社",
+          "title": "商务部：明年将进一步优化消费品以旧换新实施机制",
+          "url": "https://www.news.cn/tech/20261225/488a844ddcb94ebeaad8781f2fd294fd/c.html",
+          "date": "2026-12-25",
+          "keyword": "消费"
+        },
+        {
+          "id": "39200b7b7c7c5a",
+          "source": "新华社",
+          "title": "情绪消费这样撬动大市场",
+          "url": "https://www.news.cn/fashion/20261225/6907ef9039604621b285f6a498498798/c.html",
+          "date": "2026-12-25",
+          "keyword": "消费"
+        },
+        {
+          "id": "cdcc920ea9b91b",
+          "source": "求是",
+          "title": "商务部：明年将进一步优化消费品以旧换新实施机",
+          "url": "https://www.qstheory.cn/20261225/37455ac892ba44a5b24fddad1f15be09/c.html",
+          "date": "2026-12-25",
+          "keyword": "消费"
+        },
         {
           "id": "5caf38c5af01ca",
           "source": "人民日报",
@@ -279501,22 +279553,6 @@ window.CURRENT_AFFAIRS_DATA = {
           "keyword": "经济"
         },
         {
-          "id": "55b18fb53dd12a",
-          "source": "光明日报",
-          "title": "商务部：明年将进一步优化消费品以旧换新政策实施机制",
-          "url": "https://epaper.gmw.cn/gmrb/html/content/202612/25/content_33857.html",
-          "date": "2026-12-25",
-          "keyword": "消费"
-        },
-        {
-          "id": "528b51524f538f",
-          "source": "半月谈",
-          "title": "商务部：明年将进一步优化消费品以旧换新实施机制",
-          "url": "http://www.banyuetan.org/yw/detail/20261225/1000200033137441798115387307958344_1.html",
-          "date": "2026-12-25",
-          "keyword": "消费"
-        },
-        {
           "id": "dc95b6c1c62f3b",
           "source": "半月谈",
           "title": "进一步优化民营经济发展环境 多部门作出部署",
@@ -279525,20 +279561,12 @@ window.CURRENT_AFFAIRS_DATA = {
           "keyword": "经济"
         },
         {
-          "id": "b5c9c7f274349a",
-          "source": "新华社",
-          "title": "从“一次心动”到“长期复购”情绪消费这样撬动大市场",
-          "url": "https://www.news.cn/fortune/20261225/ee461c80a19647b2b11e3682f9fccebf/c.html",
+          "id": "12f04c95dd3019",
+          "source": "求是",
+          "title": "进一步优化民营经济发展环境 多部门作出部署",
+          "url": "https://www.qstheory.cn/20261225/1f430941b8db4259a2efeb15f8ab1561/c.html",
           "date": "2026-12-25",
-          "keyword": "消费"
-        },
-        {
-          "id": "7dab2a7dd5f545",
-          "source": "新华社",
-          "title": "商务部：明年将进一步优化消费品以旧换新实施机制",
-          "url": "https://www.news.cn/tech/20261225/488a844ddcb94ebeaad8781f2fd294fd/c.html",
-          "date": "2026-12-25",
-          "keyword": "消费"
+          "keyword": "经济"
         },
         {
           "id": "38ff88406f186c",
@@ -279989,6 +280017,14 @@ window.CURRENT_AFFAIRS_DATA = {
           "keyword": "综合时政"
         },
         {
+          "id": "3f41b21d7891ba",
+          "source": "新华社",
+          "title": "2027年中央企业怎么干？国资委划定六大重点任务",
+          "url": "https://www.news.cn/fortune/20261225/19a3f20649124da798cfa8059290ce6c/c.html",
+          "date": "2026-12-25",
+          "keyword": "综合时政"
+        },
+        {
           "id": "9d55b2c3ce396c",
           "source": "新华社",
           "title": "4乡村入选联合国“最佳旅游乡村” 中国乡村何以成为“旅游范本”",
@@ -280005,10 +280041,10 @@ window.CURRENT_AFFAIRS_DATA = {
           "keyword": "综合时政"
         },
         {
-          "id": "d80f239c416422",
+          "id": "583abd08915432",
           "source": "新华社",
-          "title": "“学位+急需高层次人才培养专项”试行管理办法实施",
-          "url": "https://www.news.cn/politics/20261225/6542a663d3e04e97a5451bc1eb826418/c.html",
+          "title": "“最佳旅游乡村”总数居首 中国乡村何以成“旅游范本”",
+          "url": "https://www.news.cn/politics/20261225/cd53a5ca8597402cb2fc287057a26037/c.html",
           "date": "2026-12-25",
           "keyword": "综合时政"
         },
@@ -280021,18 +280057,26 @@ window.CURRENT_AFFAIRS_DATA = {
           "keyword": "综合时政"
         },
         {
-          "id": "d41166eb893770",
+          "id": "307621458c7adc",
           "source": "新华社",
-          "title": "人民币市场汇价（12月25日）",
-          "url": "https://www.news.cn/20261225/5584ad7fccc4493b9f6260e01c5e9125/c.html",
+          "title": "中国南方电网有限责任公司董事、党组副书记任职",
+          "url": "https://www.news.cn/20261225/51f89fb4a68a41a6b0231a671ee134f8/c.html",
           "date": "2026-12-25",
           "keyword": "综合时政"
         },
         {
-          "id": "9f9b12f1102154",
+          "id": "0fb96e49a562b4",
           "source": "新华社",
-          "title": "伊拉克“真主旅”遭空袭致多人死伤",
-          "url": "https://www.news.cn/20261225/98aa80a1ab4f4db3b6960b7dbc1d46ab/c.html",
+          "title": "中国电影之夜活动在沙特吉达举行",
+          "url": "https://www.news.cn/20261225/32cd207b69164bc08f3c2f4c04cd9ee7/c.html",
+          "date": "2026-12-25",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "d41166eb893770",
+          "source": "新华社",
+          "title": "人民币市场汇价（12月25日）",
+          "url": "https://www.news.cn/20261225/5584ad7fccc4493b9f6260e01c5e9125/c.html",
           "date": "2026-12-25",
           "keyword": "综合时政"
         },
@@ -280045,18 +280089,42 @@ window.CURRENT_AFFAIRS_DATA = {
           "keyword": "综合时政"
         },
         {
-          "id": "d7b224c27a992a",
+          "id": "e95f6df5bff6f8",
           "source": "新华社",
-          "title": "公安机关依法严打元旦春节期间食品领域突出犯罪",
-          "url": "https://www.news.cn/legal/20261225/72c4382744564ecbabacc87e053c479e/c.html",
+          "title": "俄外交部：俄中合作取得了令人瞩目的成果",
+          "url": "https://www.news.cn/world/20261225/6b178cd9363549978a4a7989ecc9b3ff/c.html",
           "date": "2026-12-25",
           "keyword": "综合时政"
         },
         {
-          "id": "6ffb0e440b443a",
+          "id": "8552242addfc77",
           "source": "新华社",
-          "title": "刚果（金）首都洪灾致115人死亡",
-          "url": "https://www.news.cn/20261225/4fe14b100c2844fa9cd43a53b6f6cf4c/c.html",
+          "title": "全国检察机关共办理公益诉讼案件136.8万件",
+          "url": "https://www.news.cn/legal/20261225/c547c4c9080741e39f4c34d61783db0d/c.html",
+          "date": "2026-12-25",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "392fe93dfc2124",
+          "source": "新华社",
+          "title": "公安机关依法严打元旦春节期间食品领域突出犯罪",
+          "url": "https://www.news.cn/legal/20261225/13821854c32e4ef6ac62a576c7310733/c.html",
+          "date": "2026-12-25",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "7c7ff7c178f8e5",
+          "source": "新华社",
+          "title": "冬日大华山：云海雪景 宛若仙境",
+          "url": "http://www.jx.xinhuanet.com/20261225/c007d101399d44049d54e50d7a2d2d29/c.html",
+          "date": "2026-12-25",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "99cad1d9f20100",
+          "source": "新华社",
+          "title": "医保目录“上新” 这些药纳入报销范围",
+          "url": "https://www.news.cn/government/20261225/019c5d7ae2fd4a7f8390772eaa3660ac/c.html",
           "date": "2026-12-25",
           "keyword": "综合时政"
         },
@@ -280065,6 +280133,38 @@ window.CURRENT_AFFAIRS_DATA = {
           "source": "新华社",
           "title": "华北首座500千伏重建变电站投运",
           "url": "https://www.news.cn/tech/20261225/1c99d93135994a9cb93d3c9f79575d52/c.html",
+          "date": "2026-12-25",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "5ad8da27f84a4b",
+          "source": "新华社",
+          "title": "双语金句海报丨回眸2026，感悟总书记话语中的前行力量",
+          "url": "https://www.news.cn/politics/leaders/20261225/383b8b14cced4087b38fc65277be28b1/c.html",
+          "date": "2026-12-25",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "7fcf9c82722bad",
+          "source": "新华社",
+          "title": "古巴国家主席 ：必须继续加强战备应对威胁",
+          "url": "https://www.news.cn/world/20261225/9d7d7a2a0e9342e8a0aa4720a1cde333/c.html",
+          "date": "2026-12-25",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "00442b0cba2dbb",
+          "source": "新华社",
+          "title": "古巴说反对特立尼达和多巴哥与古巴断交",
+          "url": "https://www.news.cn/20261225/09a6f0e960094d25a210144c87bfb09a/c.html",
+          "date": "2026-12-25",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "915dbbbea12534",
+          "source": "新华社",
+          "title": "唠“科”话丨滑雪季到来，如何做到“正确摔”？",
+          "url": "https://www.news.cn/sports/20261225/b664e5d82b9045ce9df4202d36d2848e/c.html",
           "date": "2026-12-25",
           "keyword": "综合时政"
         },
@@ -280093,6 +280193,14 @@ window.CURRENT_AFFAIRS_DATA = {
           "keyword": "综合时政"
         },
         {
+          "id": "3e51ea1e79c5ac",
+          "source": "新华社",
+          "title": "岁末安全生产不容侥幸心态",
+          "url": "https://www.news.cn/20261225/14a81c2d541944128d592f728589f23b/c.html",
+          "date": "2026-12-25",
+          "keyword": "综合时政"
+        },
+        {
           "id": "e5ea17750b1f09",
           "source": "新华社",
           "title": "年末寒潮最冷时段到来 冰冻线南压",
@@ -280109,6 +280217,14 @@ window.CURRENT_AFFAIRS_DATA = {
           "keyword": "综合时政"
         },
         {
+          "id": "032b8a5fedfaa4",
+          "source": "新华社",
+          "title": "强化重点领域民生投入保障",
+          "url": "https://www.news.cn/fortune/20261225/b4f3f2216ef04d3a8087c04ee05d0a5c/c.html",
+          "date": "2026-12-25",
+          "keyword": "综合时政"
+        },
+        {
           "id": "f9c4c7988d0bee",
           "source": "新华社",
           "title": "意大利罗马：节日缤纷",
@@ -280117,18 +280233,34 @@ window.CURRENT_AFFAIRS_DATA = {
           "keyword": "综合时政"
         },
         {
-          "id": "d72219234d3f8d",
+          "id": "36e7854f0dcfff",
           "source": "新华社",
-          "title": "探访俄罗斯科米共和国传统村落",
-          "url": "https://www.news.cn/world/20261225/b9175b99c19c48eaad3e1a1b96c451cc/c.html",
+          "title": "我国将试点实施“学位+急需高层次人才培养专项”",
+          "url": "https://education.news.cn/20261225/873ca8d26f78499cbf5ccdc3e43c8f66/c.html",
           "date": "2026-12-25",
           "keyword": "综合时政"
         },
         {
-          "id": "3e51ea1e79c5ac",
+          "id": "3811465f0f4a39",
           "source": "新华社",
-          "title": "新华时评丨岁末安全生产不容侥幸心态",
-          "url": "https://www.news.cn/20261225/14a81c2d541944128d592f728589f23b/c.html",
+          "title": "拓宽市场空间 零食赛道比拼“鲜”意",
+          "url": "https://www.news.cn/fortune/20261225/5dd43fa00d67479799f1ebb5d370b40b/c.html",
+          "date": "2026-12-25",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "5cf7855a627ef3",
+          "source": "新华社",
+          "title": "探访俄罗斯科米共和国传统村落",
+          "url": "https://www.news.cn/photo/20261225/5c4213b755ba4824bdd4dada10415e19/c.html",
+          "date": "2026-12-25",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "0619eecd9d2b13",
+          "source": "新华社",
+          "title": "新华网财经观察丨“城市矿山”如何点废成金",
+          "url": "https://www.news.cn/fortune/20261225/1177860c343f4af69149bab425e75580/c.html",
           "date": "2026-12-25",
           "keyword": "综合时政"
         },
@@ -280157,10 +280289,50 @@ window.CURRENT_AFFAIRS_DATA = {
           "keyword": "综合时政"
         },
         {
-          "id": "577942081e2b05",
+          "id": "8dc5aa6d488a44",
+          "source": "新华社",
+          "title": "明年楼市怎么稳？看懂住建部的新部署",
+          "url": "https://www.news.cn/fortune/20261225/4cd4bfbb8dfd482198989b310c69e22e/c.html",
+          "date": "2026-12-25",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "222a10fdbd911b",
+          "source": "新华社",
+          "title": "河南三门峡：冬日黄河湿地飞鸟翔集",
+          "url": "https://www.news.cn/photo/20261225/1381ebb5fba649b388890bbb53f9d2d5/c.html",
+          "date": "2026-12-25",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "f7fdf0b2092ef4",
+          "source": "新华社",
+          "title": "特写丨在土耳其感受“中文热”升温",
+          "url": "https://www.news.cn/world/20261225/3c70692d55714f3b8998c312fb8a27cd/c.html",
+          "date": "2026-12-25",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "91929e5708e8eb",
+          "source": "新华社",
+          "title": "特朗普称不允许古巴对美国构成“任何威胁”",
+          "url": "https://www.news.cn/world/20261225/17440a1030f041f8934a38b4d4251a0a/c.html",
+          "date": "2026-12-25",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "fa8d54e9beb369",
           "source": "新华社",
           "title": "特朗普称将在几周内决定是否对古巴采取军事行动",
-          "url": "https://www.news.cn/20261225/dfa9f60e348a400a9f3654f32554b563/c.html",
+          "url": "https://www.news.cn/world/20261225/7f12a64d111940559346ce2f83ba3f21/c.html",
+          "date": "2026-12-25",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "e44a21118ae98c",
+          "source": "新华社",
+          "title": "石谋军任黑龙江省委副书记、省政府党组书记",
+          "url": "https://www.news.cn/politics/20261225/f27dc39c03f24fa4baed36cdb79c85a2/c.html",
           "date": "2026-12-25",
           "keyword": "综合时政"
         },
@@ -280205,6 +280377,14 @@ window.CURRENT_AFFAIRS_DATA = {
           "keyword": "综合时政"
         },
         {
+          "id": "79fbfb26989dfe",
+          "source": "新华社",
+          "title": "荷兰禁止销售美国元宇宙公司多款智能眼镜",
+          "url": "https://www.news.cn/world/20261225/dd560f92549f42d68c2e94d5b8af5957/c.html",
+          "date": "2026-12-25",
+          "keyword": "综合时政"
+        },
+        {
           "id": "57045c117fe9fd",
           "source": "新华社",
           "title": "落后3球可多上1人：足球青训里的“弱队补强”探索",
@@ -280213,10 +280393,42 @@ window.CURRENT_AFFAIRS_DATA = {
           "keyword": "综合时政"
         },
         {
+          "id": "01a64de10db752",
+          "source": "新华社",
+          "title": "记者手记丨“猪湾事件”幸存者的战争记忆",
+          "url": "https://www.news.cn/world/20261225/eb14f8c5a9cd4b33abfa0038c6c7f6ca/c.html",
+          "date": "2026-12-25",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "22191803b955f6",
+          "source": "新华社",
+          "title": "财政部：明年财政既要持续用力更要突出提效",
+          "url": "https://www.news.cn/fortune/20261225/59f0caa459244c47867217854c58d226/c.html",
+          "date": "2026-12-25",
+          "keyword": "综合时政"
+        },
+        {
           "id": "b0fc58daeab740",
           "source": "新华社",
           "title": "走了4年，我们终于读懂了“文明中国”……",
           "url": "https://www.news.cn/government/20261225/59e54e4c110545c59fbf48d28f326125/c.html",
+          "date": "2026-12-25",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "53ce0ba61b8164",
+          "source": "新华社",
+          "title": "选购老人鞋看清国标要求",
+          "url": "https://www.news.cn/fashion/20261225/4ee92ffd5bc34d6c83b49e55408c1c3f/c.html",
+          "date": "2026-12-25",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "fe5927fd607967",
+          "source": "新华社",
+          "title": "镜观中国·年度记忆丨从“Chinamaxxing”读懂东方新韵",
+          "url": "https://www.news.cn/politics/20261225/964aaa39e2f3401db121bd91d3dbff15/c.html",
           "date": "2026-12-25",
           "keyword": "综合时政"
         },
@@ -280233,6 +280445,14 @@ window.CURRENT_AFFAIRS_DATA = {
           "source": "新华社",
           "title": "阿塞拜疆外长说阿中关系达到历史新高度",
           "url": "https://www.news.cn/20261225/8512ff53922a4b53a6ba45141f404827/c.html",
+          "date": "2026-12-25",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "c8bb12df80dcc0",
+          "source": "新华社",
+          "title": "风帆永继 南海千年 一个记者的南海八问",
+          "url": "https://www.news.cn/politics/20261225/a3e146f7db4d4141bca772f54e8a55a8/c.html",
           "date": "2026-12-25",
           "keyword": "综合时政"
         },
@@ -280261,6 +280481,14 @@ window.CURRENT_AFFAIRS_DATA = {
           "keyword": "综合时政"
         },
         {
+          "id": "07f199e5a88fb2",
+          "source": "求是",
+          "title": "医保目录“上新” 这些药纳入报销范围",
+          "url": "https://www.qstheory.cn/20261225/e73495a921244fcb99b5994cb442e3b7/c.html",
+          "date": "2026-12-25",
+          "keyword": "综合时政"
+        },
+        {
           "id": "7d31eb70bfdb31",
           "source": "求是",
           "title": "坚持和加强党对国有企业的领导有哪些重点任务",
@@ -280277,10 +280505,34 @@ window.CURRENT_AFFAIRS_DATA = {
           "keyword": "综合时政"
         },
         {
+          "id": "00af8296b7c53e",
+          "source": "求是",
+          "title": "我国建设现代化产业体系有哪些基础和优势？",
+          "url": "https://www.qstheory.cn/20261225/f4797e46d0a142aea0d820073d723a25/c.html",
+          "date": "2026-12-25",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "c0381f1a6a7d86",
+          "source": "求是",
+          "title": "我国明年将组织实施嫦娥七号、揽月一号等八次飞行任务 任务标识向社会公开征集",
+          "url": "https://www.qstheory.cn/20261225/da86c53290c74143b41adb1a355e0702/c.html",
+          "date": "2026-12-25",
+          "keyword": "综合时政"
+        },
+        {
           "id": "c3eb627db8b9e6",
           "source": "求是",
           "title": "新时代我国先进制造业的主攻方向是什么",
           "url": "https://www.qstheory.cn/20261225/3deaaab8ebf548ebb7553551cdd56709/c.html",
+          "date": "2026-12-25",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "55cc2987bc1828",
+          "source": "求是",
+          "title": "新闻分析：本轮寒潮为何降温幅度更大",
+          "url": "https://www.qstheory.cn/20261225/794c4b87372e4f03873b6b3bfe22e37e/c.html",
           "date": "2026-12-25",
           "keyword": "综合时政"
         },
@@ -280298,65 +280550,65 @@ window.CURRENT_AFFAIRS_DATA = {
           "source": "新闻联播",
           "status": "error",
           "count": 0,
-          "duration": 7.5,
+          "duration": 11.0,
           "message": "404 Client Error: Not Found for url: https://tv.cctv.com/lm/xwlb/day/20261225.shtml"
         },
         {
           "source": "人民日报",
           "status": "ok",
           "count": 24,
-          "duration": 2.5
+          "duration": 3.2
         },
         {
           "source": "新华社",
           "status": "ok",
-          "count": 34,
-          "duration": 2.2
+          "count": 59,
+          "duration": 2.1
         },
         {
           "source": "半月谈",
           "status": "ok",
           "count": 13,
-          "duration": 12.2
+          "duration": 18.7
         },
         {
           "source": "求是",
           "status": "ok",
-          "count": 8,
-          "duration": 31.6
+          "count": 14,
+          "duration": 6.1
         },
         {
           "source": "光明日报",
           "status": "ok",
           "count": 21,
-          "duration": 2.1
+          "duration": 1.7
         },
         {
           "source": "南方周末",
           "status": "ok",
           "count": 0,
-          "duration": 14.2
+          "duration": 15.7
         },
         {
           "source": "学习强国",
           "status": "ok",
           "count": 1,
-          "duration": 2.9
+          "duration": 3.2
         },
         {
           "source": "中国政府网",
           "status": "ok",
           "count": 0,
-          "duration": 11.6
+          "duration": 9.5
         },
         {
           "source": "广东发布",
           "status": "ok",
           "count": 1,
-          "duration": 23.6
+          "duration": 24.3
         }
       ]
     }
   ],
-  "generatedAt": "2026-12-25T10:16:00+08:00"
+  "generatedAt": "2026-12-25T12:10:55+08:00"
 };
