@@ -282322,7 +282322,259 @@ window.CURRENT_AFFAIRS_DATA = {
           "duration": 18.4
         }
       ]
+    },
+    {
+      "date": "2026-12-27",
+      "keyword": "今日时政",
+      "keywords": [
+        {
+          "name": "今日时政",
+          "count": 22
+        }
+      ],
+      "articles": [
+        {
+          "id": "7b389a9f38c52e",
+          "source": "光明日报",
+          "title": "2025年全国高校院所科技成果转化总合同金额突破2300亿元",
+          "url": "https://epaper.gmw.cn/gmrb/html/content/202612/27/content_33955.html",
+          "date": "2026-12-27",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "52bb340bd1294c",
+          "source": "光明日报",
+          "title": "【大美中国】斑斓村寨",
+          "url": "https://epaper.gmw.cn/gmrb/html/content/202612/27/content_33948.html",
+          "date": "2026-12-27",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "3c1ed1cd111500",
+          "source": "光明日报",
+          "title": "【我是这样做学问的】笃学践思，深耕刑法学不辍",
+          "url": "https://epaper.gmw.cn/gmrb/html/content/202612/27/content_33949.html",
+          "date": "2026-12-27",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "04596e7c9c5bdf",
+          "source": "光明日报",
+          "title": "中国制造强国发展指数跃居全球第三",
+          "url": "https://epaper.gmw.cn/gmrb/html/content/202612/27/content_33953.html",
+          "date": "2026-12-27",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "c07b553b343abc",
+          "source": "光明日报",
+          "title": "为世界经济谋增长，中国方案如何作答",
+          "url": "https://epaper.gmw.cn/gmrb/html/content/202612/27/content_33947.html",
+          "date": "2026-12-27",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "886c661bba965b",
+          "source": "光明日报",
+          "title": "京冀首条跨省域地铁正式通车运营",
+          "url": "https://epaper.gmw.cn/gmrb/html/content/202612/27/content_33954.html",
+          "date": "2026-12-27",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "d5da948bf1c77f",
+          "source": "光明日报",
+          "title": "以心相交 成其久远",
+          "url": "https://epaper.gmw.cn/gmrb/html/content/202612/27/content_33946.html",
+          "date": "2026-12-27",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "57b8a81477258d",
+          "source": "光明日报",
+          "title": "做好元旦春节期间正风肃纪工作",
+          "url": "https://epaper.gmw.cn/gmrb/html/content/202612/27/content_33952.html",
+          "date": "2026-12-27",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "f344d6395d920a",
+          "source": "光明日报",
+          "title": "八十载漂泊，子弹库帛书全部回家",
+          "url": "https://epaper.gmw.cn/gmrb/html/content/202612/27/content_33966.html",
+          "date": "2026-12-27",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "d3cdd60d673578",
+          "source": "光明日报",
+          "title": "前11个月“义新欧”中欧班列进出口超去年全年",
+          "url": "https://epaper.gmw.cn/gmrb/html/content/202612/27/content_33956.html",
+          "date": "2026-12-27",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "3ab087c5d8e594",
+          "source": "光明日报",
+          "title": "四川达州：紧盯民生小事 办好民心大事",
+          "url": "https://epaper.gmw.cn/gmrb/html/content/202612/27/content_33965.html",
+          "date": "2026-12-27",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "1958056eefe685",
+          "source": "光明日报",
+          "title": "广西桂林：以法治之力守护峰林碧水",
+          "url": "https://epaper.gmw.cn/gmrb/html/content/202612/27/content_33962.html",
+          "date": "2026-12-27",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "ca6782c24979a0",
+          "source": "光明日报",
+          "title": "我国粮食流通质效进一步提升",
+          "url": "https://epaper.gmw.cn/gmrb/html/content/202612/27/content_33959.html",
+          "date": "2026-12-27",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "955bd2377c64dc",
+          "source": "光明日报",
+          "title": "服务下沉一线 效能向上生长",
+          "url": "https://epaper.gmw.cn/gmrb/html/content/202612/27/content_33957.html",
+          "date": "2026-12-27",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "450d4ab4d3c353",
+          "source": "光明日报",
+          "title": "水利部会商部署黄河封河期防凌工作",
+          "url": "https://epaper.gmw.cn/gmrb/html/content/202612/27/content_33961.html",
+          "date": "2026-12-27",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "18e2d3c70395cb",
+          "source": "光明日报",
+          "title": "泥塑创作迎新年",
+          "url": "https://epaper.gmw.cn/gmrb/html/content/202612/27/content_33963.html",
+          "date": "2026-12-27",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "1d557ade63d1b5",
+          "source": "光明日报",
+          "title": "济滨高铁开通运营",
+          "url": "https://epaper.gmw.cn/gmrb/html/content/202612/27/content_33964.html",
+          "date": "2026-12-27",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "32fe443b7b3c37",
+          "source": "光明日报",
+          "title": "湖南长沙：紧盯“小校服” 守住“大民生”",
+          "url": "https://epaper.gmw.cn/gmrb/html/content/202612/27/content_33968.html",
+          "date": "2026-12-27",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "19ea4a8ce67453",
+          "source": "光明日报",
+          "title": "烟火不息 温情常在",
+          "url": "https://epaper.gmw.cn/gmrb/html/content/202612/27/content_33960.html",
+          "date": "2026-12-27",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "cb2de35d6ff505",
+          "source": "光明日报",
+          "title": "留住老城记忆 增添生活滋味",
+          "url": "https://epaper.gmw.cn/gmrb/html/content/202612/27/content_33967.html",
+          "date": "2026-12-27",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "7f73e444ad465b",
+          "source": "光明日报",
+          "title": "辽宁建平发现两座辽代壁画墓",
+          "url": "https://epaper.gmw.cn/gmrb/html/content/202612/27/content_33969.html",
+          "date": "2026-12-27",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "aa7cd2146b66cf",
+          "source": "新华社",
+          "title": "尼日利亚再次发生踩踏事故 至少20人死亡",
+          "url": "https://www.news.cn/world/20261227/010536e02d35496f890916061e405331/c.html",
+          "date": "2026-12-27",
+          "keyword": "综合时政"
+        }
+      ],
+      "sourceStatus": [
+        {
+          "source": "新闻联播",
+          "status": "error",
+          "count": 0,
+          "duration": 9.7,
+          "message": "404 Client Error: Not Found for url: https://tv.cctv.com/lm/xwlb/day/20261227.shtml"
+        },
+        {
+          "source": "人民日报",
+          "status": "error",
+          "count": 0,
+          "duration": 6.7,
+          "message": "404 Client Error: Not Found for url: https://paper.people.com.cn/rmrb/pc/layout/202612/27/node_01.html"
+        },
+        {
+          "source": "新华社",
+          "status": "ok",
+          "count": 1,
+          "duration": 2.6
+        },
+        {
+          "source": "半月谈",
+          "status": "ok",
+          "count": 0,
+          "duration": 22.2
+        },
+        {
+          "source": "求是",
+          "status": "ok",
+          "count": 0,
+          "duration": 5.9
+        },
+        {
+          "source": "光明日报",
+          "status": "ok",
+          "count": 21,
+          "duration": 4.5
+        },
+        {
+          "source": "南方周末",
+          "status": "ok",
+          "count": 0,
+          "duration": 15.1
+        },
+        {
+          "source": "学习强国",
+          "status": "ok",
+          "count": 0,
+          "duration": 2.9
+        },
+        {
+          "source": "中国政府网",
+          "status": "ok",
+          "count": 0,
+          "duration": 9.2
+        },
+        {
+          "source": "广东发布",
+          "status": "ok",
+          "count": 0,
+          "duration": 21.8
+        }
+      ]
     }
   ],
-  "generatedAt": "2026-12-26T19:25:17+08:00"
+  "generatedAt": "2026-12-27T01:14:50+08:00"
 };
