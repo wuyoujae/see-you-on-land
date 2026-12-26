@@ -281338,7 +281338,7 @@ window.CURRENT_AFFAIRS_DATA = {
       "keywords": [
         {
           "name": "经济",
-          "count": 5
+          "count": 6
         },
         {
           "name": "全面从严治党",
@@ -281375,6 +281375,14 @@ window.CURRENT_AFFAIRS_DATA = {
           "source": "新华社",
           "title": "学习领会中央经济工作会议精神述评⑥：坚持统筹近中远 一体贯通谋发展",
           "url": "https://www.news.cn/fortune/20261226/dd8622cb915348b0845247cdd5b944b3/c.html",
+          "date": "2026-12-26",
+          "keyword": "经济"
+        },
+        {
+          "id": "e8ae892836e163",
+          "source": "新华社",
+          "title": "普京说确保经济稳定是俄政府今年最主要成绩",
+          "url": "https://www.news.cn/20261226/5a9c767db07e40f88d63475402ed8e49/c.html",
           "date": "2026-12-26",
           "keyword": "经济"
         },
@@ -281715,10 +281723,10 @@ window.CURRENT_AFFAIRS_DATA = {
           "keyword": "综合时政"
         },
         {
-          "id": "25f01f65117d26",
+          "id": "e1d63a7a6cba84",
           "source": "新华社",
           "title": "45年前方案助“旅行者一号”复工",
-          "url": "https://www.news.cn/20261226/087cf7590ddc4cca8ee980b2e60f9ec8/c.html",
+          "url": "https://www.news.cn/world/20261226/2e3e2a01f92c46e188e87e36de727963/c.html",
           "date": "2026-12-26",
           "keyword": "综合时政"
         },
@@ -281747,6 +281755,14 @@ window.CURRENT_AFFAIRS_DATA = {
           "keyword": "综合时政"
         },
         {
+          "id": "7810c909e44edd",
+          "source": "新华社",
+          "title": "中俄青年对话会在莫斯科举办",
+          "url": "https://www.news.cn/20261226/8efa961b17f94810802fe5eb3b7b61c7/c.html",
+          "date": "2026-12-26",
+          "keyword": "综合时政"
+        },
+        {
           "id": "acf41ffeae6127",
           "source": "新华社",
           "title": "乌兹别克斯坦总统：将继续致力于同上合组织密切合作",
@@ -281755,10 +281771,10 @@ window.CURRENT_AFFAIRS_DATA = {
           "keyword": "综合时政"
         },
         {
-          "id": "25ddacaa923fb6",
+          "id": "b6781a2f74505b",
           "source": "新华社",
           "title": "也门政府军与胡塞武装激战致数十人死亡",
-          "url": "https://www.news.cn/world/20261226/ad3d781d56dc49fa9eb301c013b1100c/c.html",
+          "url": "https://www.news.cn/20261226/0a8628c36269435198973ac7d5f0ddc8/c.html",
           "date": "2026-12-26",
           "keyword": "综合时政"
         },
@@ -281771,10 +281787,18 @@ window.CURRENT_AFFAIRS_DATA = {
           "keyword": "综合时政"
         },
         {
-          "id": "6f6b91b8483442",
+          "id": "87e7c5c72b3ad6",
+          "source": "新华社",
+          "title": "以水治理现代化开启澜湄合作新“金色十年”",
+          "url": "https://www.news.cn/world/20261226/7ffcb13000554bd6afd56f7f4369d8f6/c.html",
+          "date": "2026-12-26",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "42d015c722da08",
           "source": "新华社",
           "title": "以防长呼吁调查内塔尼亚胡卸任前下令备战伊朗一事",
-          "url": "https://www.news.cn/world/20261226/1734c8fc269d4bbf8541292971ec22ee/c.html",
+          "url": "https://www.news.cn/20261226/0346469f9696468db4bbbe68deee1894/c.html",
           "date": "2026-12-26",
           "keyword": "综合时政"
         },
@@ -281803,6 +281827,22 @@ window.CURRENT_AFFAIRS_DATA = {
           "keyword": "综合时政"
         },
         {
+          "id": "a66159f26340d3",
+          "source": "新华社",
+          "title": "俄罗斯科米共和国期待加强与中方伙伴的友好合作",
+          "url": "https://www.news.cn/20261226/1247c442503c44ca83f990545c932ce5/c.html",
+          "date": "2026-12-26",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "3e78c8f0fbd2c4",
+          "source": "新华社",
+          "title": "保护和利用好历史文化街区",
+          "url": "https://www.news.cn/politics/20261226/700997f3dca44108a8590fbcee8bf1e3/c.html",
+          "date": "2026-12-26",
+          "keyword": "综合时政"
+        },
+        {
           "id": "2d680f15a9dce3",
           "source": "新华社",
           "title": "冲击还是机遇？“AI数学家”袭来，人类数学家何为",
@@ -281819,18 +281859,18 @@ window.CURRENT_AFFAIRS_DATA = {
           "keyword": "综合时政"
         },
         {
-          "id": "2088059c1b514e",
-          "source": "新华社",
-          "title": "加纳发生三车相撞事故致10死约50伤",
-          "url": "https://www.news.cn/20261226/96669ff50cf54fea9f0a11e8fd54ee72/c.html",
-          "date": "2026-12-26",
-          "keyword": "综合时政"
-        },
-        {
           "id": "68588d92fc8b8b",
           "source": "新华社",
           "title": "半月谈丨2026这一年，AI 何以走向普惠向善",
           "url": "https://www.news.cn/tech/20261226/212a254c9b7542738017fe307d66434f/c.html",
+          "date": "2026-12-26",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "fe619ccf9abda5",
+          "source": "新华社",
+          "title": "单根逾400日元 日本黄瓜价格涨至有统计以来最高值",
+          "url": "https://www.news.cn/world/20261226/1f24dbbdd156407d8930e102174774e0/c.html",
           "date": "2026-12-26",
           "keyword": "综合时政"
         },
@@ -281851,10 +281891,26 @@ window.CURRENT_AFFAIRS_DATA = {
           "keyword": "综合时政"
         },
         {
-          "id": "de6185c6585de3",
+          "id": "6e939b07abcfe6",
+          "source": "新华社",
+          "title": "国宝合璧 子弹库战国帛书《四时令》回归祖国",
+          "url": "https://www.news.cn/politics/20261226/f3ee21d36847402d8e834c67686cae56/c.html",
+          "date": "2026-12-26",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "8f407e352540b0",
           "source": "新华社",
           "title": "土耳其国产五代战机“可汗”新原型机首飞",
-          "url": "https://www.news.cn/20261226/05c8c20235e64d26a8141a7bdd41d15a/c.html",
+          "url": "https://www.news.cn/world/20261226/fd17a72f43224d67935801fa1ddd1c20/c.html",
+          "date": "2026-12-26",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "18269d75b4cde7",
+          "source": "新华社",
+          "title": "巴拉圭已有至少28人死于暴雨和洪水",
+          "url": "https://www.news.cn/20261226/9300dc3cd38845c992067746125a462d/c.html",
           "date": "2026-12-26",
           "keyword": "综合时政"
         },
@@ -281867,14 +281923,6 @@ window.CURRENT_AFFAIRS_DATA = {
           "keyword": "综合时政"
         },
         {
-          "id": "dfd42ee7a99b81",
-          "source": "新华社",
-          "title": "帧藏2026丨中国传统文化“上新”了",
-          "url": "https://www.news.cn/politics/20261226/5d196d1d3949402eb0547a9d2736b9f5/c.html",
-          "date": "2026-12-26",
-          "keyword": "综合时政"
-        },
-        {
           "id": "d7bd78fbcdc0e2",
           "source": "新华社",
           "title": "我科学家重建贵州西部3400年生态演化史",
@@ -281883,18 +281931,18 @@ window.CURRENT_AFFAIRS_DATA = {
           "keyword": "综合时政"
         },
         {
-          "id": "6d8ebc0ff12e17",
-          "source": "新华社",
-          "title": "日本黄瓜价格涨至有统计以来最高值",
-          "url": "https://www.news.cn/20261226/9e2df96009ca4830b8188182610d9588/c.html",
-          "date": "2026-12-26",
-          "keyword": "综合时政"
-        },
-        {
           "id": "965efbf7453ea7",
           "source": "新华社",
           "title": "普京签署总统令征兵28.6万人",
           "url": "https://www.news.cn/world/20261226/84cfe75e19994766a25f455836532df6/c.html",
+          "date": "2026-12-26",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "bd0cdbda089766",
+          "source": "新华社",
+          "title": "澜湄减贫合作的村庄答卷",
+          "url": "https://www.news.cn/world/20261226/9d89d04c19c64cd5bee524b18c33c716/c.html",
           "date": "2026-12-26",
           "keyword": "综合时政"
         },
@@ -281923,6 +281971,14 @@ window.CURRENT_AFFAIRS_DATA = {
           "keyword": "综合时政"
         },
         {
+          "id": "b6c9f6b3540cf6",
+          "source": "新华社",
+          "title": "青海省海东市政协原一级巡视员赵宁军接受审查调查",
+          "url": "https://www.news.cn/legal/20261226/af384659bee542ffab293ca73c45fadc/c.html",
+          "date": "2026-12-26",
+          "keyword": "综合时政"
+        },
+        {
           "id": "737b4b18ac1ed1",
           "source": "新华社",
           "title": "韩国全面排查AI作弊 近九千考生进入核查名单",
@@ -281931,10 +281987,10 @@ window.CURRENT_AFFAIRS_DATA = {
           "keyword": "综合时政"
         },
         {
-          "id": "303f40f3d66b1a",
+          "id": "98319d9a8ded86",
           "source": "新华社",
           "title": "韩国拟扩展数字“橡皮擦” 助删父母“晒娃”痕迹",
-          "url": "https://www.news.cn/20261226/2e5ff492cc03415c8526974ca40ad4ad/c.html",
+          "url": "https://www.news.cn/world/20261226/83d9afa067174398a776133f772377f3/c.html",
           "date": "2026-12-26",
           "keyword": "综合时政"
         },
@@ -282000,66 +282056,66 @@ window.CURRENT_AFFAIRS_DATA = {
           "source": "新闻联播",
           "status": "error",
           "count": 0,
-          "duration": 15.8,
+          "duration": 19.5,
           "message": "404 Client Error: Not Found for url: https://tv.cctv.com/lm/xwlb/day/20261226.shtml"
         },
         {
           "source": "人民日报",
           "status": "ok",
           "count": 19,
-          "duration": 1.6
+          "duration": 1.5
         },
         {
           "source": "新华社",
           "status": "ok",
-          "count": 30,
-          "duration": 2.2
+          "count": 37,
+          "duration": 2.0
         },
         {
           "source": "半月谈",
           "status": "error",
           "count": 0,
-          "duration": 87.1,
+          "duration": 83.5,
           "message": "HTTPConnectionPool(host='www.banyuetan.org', port=80): Max retries exceeded with url: /byt/jicengzhili/index.html (Cause"
         },
         {
           "source": "求是",
           "status": "ok",
           "count": 10,
-          "duration": 5.7
+          "duration": 5.6
         },
         {
           "source": "光明日报",
           "status": "ok",
           "count": 20,
-          "duration": 1.4
+          "duration": 2.1
         },
         {
           "source": "南方周末",
           "status": "ok",
           "count": 0,
-          "duration": 15.5
+          "duration": 15.4
         },
         {
           "source": "学习强国",
           "status": "ok",
           "count": 0,
-          "duration": 2.4
+          "duration": 2.8
         },
         {
           "source": "中国政府网",
           "status": "ok",
           "count": 0,
-          "duration": 11.2
+          "duration": 8.6
         },
         {
           "source": "广东发布",
           "status": "ok",
           "count": 1,
-          "duration": 25.1
+          "duration": 40.7
         }
       ]
     }
   ],
-  "generatedAt": "2026-12-26T10:07:40+08:00"
+  "generatedAt": "2026-12-26T12:10:32+08:00"
 };
