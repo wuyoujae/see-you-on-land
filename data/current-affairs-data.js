@@ -282325,14 +282325,202 @@ window.CURRENT_AFFAIRS_DATA = {
     },
     {
       "date": "2026-12-27",
-      "keyword": "今日时政",
+      "keyword": "经济",
       "keywords": [
         {
-          "name": "今日时政",
-          "count": 22
+          "name": "经济",
+          "count": 5
+        },
+        {
+          "name": "习近平",
+          "count": 2
         }
       ],
       "articles": [
+        {
+          "id": "bbad1c26d67280",
+          "source": "人民日报",
+          "title": "应用新技术，生产效率提两成（经济新方位·从“0”到“1”，把“1”拉长）",
+          "url": "https://paper.people.com.cn/rmrb/pc/content/202612/27/content_30200052.html",
+          "date": "2026-12-27",
+          "keyword": "经济"
+        },
+        {
+          "id": "b08d2fd2c05314",
+          "source": "人民日报",
+          "title": "破除卡点堵点，变潜力为势能（稳中求进，做好2027年经济工作）",
+          "url": "https://paper.people.com.cn/rmrb/pc/content/202612/27/content_30200045.html",
+          "date": "2026-12-27",
+          "keyword": "经济"
+        },
+        {
+          "id": "5f66ead1abf255",
+          "source": "人民日报",
+          "title": "秉持开放精神，凝聚世界经济增长合力（国际论坛）",
+          "url": "https://paper.people.com.cn/rmrb/pc/content/202612/27/content_30200058.html",
+          "date": "2026-12-27",
+          "keyword": "经济"
+        },
+        {
+          "id": "c07b553b343abc",
+          "source": "光明日报",
+          "title": "为世界经济谋增长，中国方案如何作答",
+          "url": "https://epaper.gmw.cn/gmrb/html/content/202612/27/content_33947.html",
+          "date": "2026-12-27",
+          "keyword": "经济"
+        },
+        {
+          "id": "77275e864ae3e5",
+          "source": "新华社",
+          "title": "专访丨“为推动世界经济增长汇聚创新力量”——习近平主席在二十国集团领导人峰会上的重要讲话持续引发热烈国际反响（三）",
+          "url": "https://www.news.cn/world/20261227/fa85eccf38c948d68a694f453c069097/c.html",
+          "date": "2026-12-27",
+          "keyword": "经济"
+        },
+        {
+          "id": "3c96787efd1c53",
+          "source": "新华社",
+          "title": "习近平主席在二十国集团领导人峰会上的重要讲话持续引发热烈国际反响",
+          "url": "https://www.news.cn/politics/leaders/20261227/92e92177e19a4082a4506dd571a5d91f/c.html",
+          "date": "2026-12-27",
+          "keyword": "习近平"
+        },
+        {
+          "id": "2dc6cf23ec699e",
+          "source": "人民日报",
+          "title": "“推动多边合作更好回应现实需求”",
+          "url": "https://paper.people.com.cn/rmrb/pc/content/202612/27/content_30200059.html",
+          "date": "2026-12-27",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "b1da8dc6526fd4",
+          "source": "人民日报",
+          "title": "“最可靠的白衣卫士”",
+          "url": "https://paper.people.com.cn/rmrb/pc/content/202612/27/content_30200060.html",
+          "date": "2026-12-27",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "ebbbd407ab31e9",
+          "source": "人民日报",
+          "title": "一条地铁连京冀，通勤线也是发展线",
+          "url": "https://paper.people.com.cn/rmrb/pc/content/202612/27/content_30200051.html",
+          "date": "2026-12-27",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "c6efd1c6626602",
+          "source": "人民日报",
+          "title": "中国企业正在更广泛参与全球发展（民营企业“走出去”）",
+          "url": "https://paper.people.com.cn/rmrb/pc/content/202612/27/content_30200056.html",
+          "date": "2026-12-27",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "829e8612d52d07",
+          "source": "人民日报",
+          "title": "为健康中国建设贡献中医力量",
+          "url": "https://paper.people.com.cn/rmrb/pc/content/202612/27/content_30200046.html",
+          "date": "2026-12-27",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "467435ce19f981",
+          "source": "人民日报",
+          "title": "京冀首条跨省域地铁开通试运营",
+          "url": "https://paper.people.com.cn/rmrb/pc/content/202612/27/content_30200048.html",
+          "date": "2026-12-27",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "0c9b9f4575ff48",
+          "source": "人民日报",
+          "title": "以身作则 真抓实干（今日谈）",
+          "url": "https://paper.people.com.cn/rmrb/pc/content/202612/27/content_30200049.html",
+          "date": "2026-12-27",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "4709fad17964fd",
+          "source": "人民日报",
+          "title": "做好2027年元旦春节期间正风肃纪工作",
+          "url": "https://paper.people.com.cn/rmrb/pc/content/202612/27/content_30200062.html",
+          "date": "2026-12-27",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "ba9ef6596b6363",
+          "source": "人民日报",
+          "title": "光影为桥，中国故事打动波兰观众",
+          "url": "https://paper.people.com.cn/rmrb/pc/content/202612/27/content_30200061.html",
+          "date": "2026-12-27",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "d8cbd31ef029b0",
+          "source": "人民日报",
+          "title": "化解“登记难” 安居又安心（贯彻五中全会精神一线见闻）",
+          "url": "https://paper.people.com.cn/rmrb/pc/content/202612/27/content_30200047.html",
+          "date": "2026-12-27",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "13ca84c4571f92",
+          "source": "人民日报",
+          "title": "四川加力夯实农业农村现代化基础",
+          "url": "https://paper.people.com.cn/rmrb/pc/content/202612/27/content_30200043.html",
+          "date": "2026-12-27",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "b5d70b3176bacd",
+          "source": "人民日报",
+          "title": "我国日均词元调用量超1200万亿",
+          "url": "https://paper.people.com.cn/rmrb/pc/content/202612/27/content_30200050.html",
+          "date": "2026-12-27",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "e317ce0630d095",
+          "source": "人民日报",
+          "title": "护佑安宁，做世界和平的建设者（和音）",
+          "url": "https://paper.people.com.cn/rmrb/pc/content/202612/27/content_30200057.html",
+          "date": "2026-12-27",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "359cc58ffb1de7",
+          "source": "人民日报",
+          "title": "暖“心”角，服务实实在在（新就业群体的巾帼风采）",
+          "url": "https://paper.people.com.cn/rmrb/pc/content/202612/27/content_30200064.html",
+          "date": "2026-12-27",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "a37ec9b1faf0ba",
+          "source": "人民日报",
+          "title": "甘肃筑牢国家西部生态安全屏障",
+          "url": "https://paper.people.com.cn/rmrb/pc/content/202612/27/content_30200044.html",
+          "date": "2026-12-27",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "aeeda0320225af",
+          "source": "人民日报",
+          "title": "管理更规范 小区添活力（深阅读）",
+          "url": "https://paper.people.com.cn/rmrb/pc/content/202612/27/content_30200063.html",
+          "date": "2026-12-27",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "91df017a87722b",
+          "source": "人民日报",
+          "title": "精准揭榜 定向牵手（编辑手记）",
+          "url": "https://paper.people.com.cn/rmrb/pc/content/202612/27/content_30200053.html",
+          "date": "2026-12-27",
+          "keyword": "综合时政"
+        },
         {
           "id": "7b389a9f38c52e",
           "source": "光明日报",
@@ -282362,14 +282550,6 @@ window.CURRENT_AFFAIRS_DATA = {
           "source": "光明日报",
           "title": "中国制造强国发展指数跃居全球第三",
           "url": "https://epaper.gmw.cn/gmrb/html/content/202612/27/content_33953.html",
-          "date": "2026-12-27",
-          "keyword": "综合时政"
-        },
-        {
-          "id": "c07b553b343abc",
-          "source": "光明日报",
-          "title": "为世界经济谋增长，中国方案如何作答",
-          "url": "https://epaper.gmw.cn/gmrb/html/content/202612/27/content_33947.html",
           "date": "2026-12-27",
           "keyword": "综合时政"
         },
@@ -282502,10 +282682,138 @@ window.CURRENT_AFFAIRS_DATA = {
           "keyword": "综合时政"
         },
         {
-          "id": "aa7cd2146b66cf",
+          "id": "949707cc5a33f4",
+          "source": "新华社",
+          "title": "“纸上云霞”特展呈现悠久中国造纸史",
+          "url": "https://www.news.cn/ci/20261227/c0b18845edd0460aa1a6e2b1220830fa/c.html",
+          "date": "2026-12-27",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "8f1d4a2cdedae3",
+          "source": "新华社",
+          "title": "一个伊朗咖啡店主的新年心愿",
+          "url": "https://www.news.cn/world/20261227/d7c0c85d57654d8ebfc08e4a5a1a44ac/c.html",
+          "date": "2026-12-27",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "17a4ce1aed8038",
+          "source": "新华社",
+          "title": "中俄青年对话会在莫斯科举办",
+          "url": "https://www.news.cn/world/20261227/fde00618ba58402686f9f11eef2aa618/c.html",
+          "date": "2026-12-27",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "1dc84b4a1631a7",
+          "source": "新华社",
+          "title": "中国企业正在更广泛参与全球发展",
+          "url": "https://www.news.cn/world/20261227/3267c02f721047fbb72fd644dc4704b0/c.html",
+          "date": "2026-12-27",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "b286af2bd5a924",
+          "source": "新华社",
+          "title": "丹麦国防部：将组建新巡逻部队加强格陵兰岛防务",
+          "url": "https://www.news.cn/20261227/508c68617af74cd8b7bb63133ae6a56c/c.html",
+          "date": "2026-12-27",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "31a443043e9c70",
+          "source": "新华社",
+          "title": "从“看景”到“入戏” 丽江古城文化体验引客来",
+          "url": "https://www.news.cn/local/20261227/8ad2ea61310d4fd19549857fd7d9e404/c.html",
+          "date": "2026-12-27",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "bba77435ad335a",
+          "source": "新华社",
+          "title": "以军打死哈马斯约旦河西岸总部负责人",
+          "url": "https://www.news.cn/world/20261227/69863d559f7d4c42a9e97751db3e4e8b/c.html",
+          "date": "2026-12-27",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "ce055b9a4927c4",
+          "source": "新华社",
+          "title": "以军称打死黎真主党武装总参谋长",
+          "url": "https://www.news.cn/20261227/5b529bb3c1af403d9f51fcfb39c2b162/c.html",
+          "date": "2026-12-27",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "e63244a9e4f203",
+          "source": "新华社",
+          "title": "全国大部晴朗干燥持续 气温将陆续回升",
+          "url": "https://www.news.cn/local/20261227/fd977b9cce9e46eeaac31788b02a756f/c.html",
+          "date": "2026-12-27",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "778025957c5fe6",
+          "source": "新华社",
+          "title": "厄瓜多尔本轮厄尔尼诺相关灾害已致逾百人遇难",
+          "url": "https://www.news.cn/20261227/0226ddb1664941cabd57066ba00bdc09/c.html",
+          "date": "2026-12-27",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "c96e7d1dd74d04",
+          "source": "新华社",
+          "title": "古巴国家主席：古巴不会投降，也不会措手不及",
+          "url": "https://www.news.cn/world/20261227/8c79c22b629044ccb1f011e752a4bfd9/c.html",
+          "date": "2026-12-27",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "3d17cd8d286e75",
+          "source": "新华社",
+          "title": "吉林辽源1000吨电制甲醇将出口欧洲",
+          "url": "https://www.news.cn/photo/20261227/1c1321a694384ff3802a7e8b69aef8f9/c.html",
+          "date": "2026-12-27",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "03628df1b430c2",
           "source": "新华社",
           "title": "尼日利亚再次发生踩踏事故 至少20人死亡",
-          "url": "https://www.news.cn/world/20261227/010536e02d35496f890916061e405331/c.html",
+          "url": "https://www.news.cn/20261227/8e9f9c1277c64a4aa24a399ade53bc9b/c.html",
+          "date": "2026-12-27",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "eedf54b5ac5453",
+          "source": "新华社",
+          "title": "波兰国防部长称疑似俄罗斯无人机在波兰境内坠毁",
+          "url": "https://www.news.cn/20261227/5db1074746bb4ae98ab727fb08c0a109/c.html",
+          "date": "2026-12-27",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "19e0bfec0bbffa",
+          "source": "新华社",
+          "title": "海拔4400米的风雪坚守，为了打通“生命通道”",
+          "url": "https://www.news.cn/local/20261227/491dfd6bc6b84861b74fa3a995f0b35c/c.html",
+          "date": "2026-12-27",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "c4668da2ba6872",
+          "source": "新华社",
+          "title": "美国佛罗里达州一公寓发生凶杀致4死3伤",
+          "url": "https://www.news.cn/20261227/1a77bd5199c14ea3b5d0ec1d66971324/c.html",
+          "date": "2026-12-27",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "abf7660087ea9e",
+          "source": "新华社",
+          "title": "黎巴嫩贝鲁特机场因抗议活动暂停27日部分时段航班",
+          "url": "https://www.news.cn/20261227/2979fe5ba16949a9b14c25273e51b285/c.html",
           "date": "2026-12-27",
           "keyword": "综合时政"
         }
@@ -282515,27 +282823,26 @@ window.CURRENT_AFFAIRS_DATA = {
           "source": "新闻联播",
           "status": "error",
           "count": 0,
-          "duration": 9.7,
+          "duration": 9.6,
           "message": "404 Client Error: Not Found for url: https://tv.cctv.com/lm/xwlb/day/20261227.shtml"
         },
         {
           "source": "人民日报",
-          "status": "error",
-          "count": 0,
-          "duration": 6.7,
-          "message": "404 Client Error: Not Found for url: https://paper.people.com.cn/rmrb/pc/layout/202612/27/node_01.html"
+          "status": "ok",
+          "count": 20,
+          "duration": 1.4
         },
         {
           "source": "新华社",
           "status": "ok",
-          "count": 1,
-          "duration": 2.6
+          "count": 19,
+          "duration": 2.5
         },
         {
           "source": "半月谈",
           "status": "ok",
           "count": 0,
-          "duration": 22.2
+          "duration": 22.1
         },
         {
           "source": "求是",
@@ -282547,34 +282854,34 @@ window.CURRENT_AFFAIRS_DATA = {
           "source": "光明日报",
           "status": "ok",
           "count": 21,
-          "duration": 4.5
+          "duration": 1.1
         },
         {
           "source": "南方周末",
           "status": "ok",
           "count": 0,
-          "duration": 15.1
+          "duration": 15.3
         },
         {
           "source": "学习强国",
           "status": "ok",
           "count": 0,
-          "duration": 2.9
+          "duration": 2.5
         },
         {
           "source": "中国政府网",
           "status": "ok",
           "count": 0,
-          "duration": 9.2
+          "duration": 9.7
         },
         {
           "source": "广东发布",
           "status": "ok",
           "count": 0,
-          "duration": 21.8
+          "duration": 21.1
         }
       ]
     }
   ],
-  "generatedAt": "2026-12-27T01:14:50+08:00"
+  "generatedAt": "2026-12-27T09:17:55+08:00"
 };
