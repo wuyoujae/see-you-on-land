@@ -285315,7 +285315,514 @@ window.CURRENT_AFFAIRS_DATA = {
           "duration": 21.0
         }
       ]
+    },
+    {
+      "date": "2026-12-29",
+      "keyword": "十五五",
+      "keywords": [
+        {
+          "name": "十五五",
+          "count": 2
+        }
+      ],
+      "articles": [
+        {
+          "id": "6a5b605a965847",
+          "source": "人民日报",
+          "title": "中办印发《国家哲学社会科学发展“十五五”规划》",
+          "url": "https://paper.people.com.cn/rmrb/pc/content/202612/29/content_30200470.html",
+          "date": "2026-12-29",
+          "keyword": "十五五"
+        },
+        {
+          "id": "e924e1d4964310",
+          "source": "光明日报",
+          "title": "中办印发《国家哲学社会科学发展“十五五”规划》",
+          "url": "https://epaper.gmw.cn/gmrb/html/content/202612/29/content_34154.html",
+          "date": "2026-12-29",
+          "keyword": "十五五"
+        },
+        {
+          "id": "9ab6825726a290",
+          "source": "人民日报",
+          "title": "11月全国查处违反中央八项规定精神问题43332起",
+          "url": "https://paper.people.com.cn/rmrb/pc/content/202612/29/content_30200487.html",
+          "date": "2026-12-29",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "4a1fc47c5220c4",
+          "source": "人民日报",
+          "title": "2025年国内生产总值最终核实为1400573亿元",
+          "url": "https://paper.people.com.cn/rmrb/pc/content/202612/29/content_30200476.html",
+          "date": "2026-12-29",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "577455968cebe0",
+          "source": "人民日报",
+          "title": "дЄ≠жЯђж≥∞дЄЙжЦєйҐЖеѓЉдЇЇдЉЪжЩ§еПСи°®ж°ВжЮЧеЕ±иѓЖ",
+          "url": "https://paper.people.com.cn/rmrb/pc/content/202612/29/content_30200481.html",
+          "date": "2026-12-29",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "35994129f7d092",
+          "source": "人民日报",
+          "title": "жЊЬж≤Іж±ЯвАФжєДеЕђж≤≥еРИдљЬзђђдЇФжђ°йҐЖеѓЉдЇЇдЉЪиЃЃж°ВжЮЧеЃ£и®А",
+          "url": "https://paper.people.com.cn/rmrb/pc/content/202612/29/content_30200479.html",
+          "date": "2026-12-29",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "b050179c2c6435",
+          "source": "人民日报",
+          "title": "жЭОеЉЇдЄїжМБдЄ≠жЯђж≥∞дЄЙжЦєйҐЖеѓЉдЇЇдЉЪжЩ§",
+          "url": "https://paper.people.com.cn/rmrb/pc/content/202612/29/content_30200478.html",
+          "date": "2026-12-29",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "078445f9b1c690",
+          "source": "人民日报",
+          "title": "жЭОеЉЇеИЖеИЂдЉЪиІБж≥∞еЫљжАїзРЖйШњеК™еїЈгАБиґКеНЧжАїзРЖйїОжШОеЕігАБиАБжМЭжАїзРЖж≤ЩдЉ¶иµЫ",
+          "url": "https://paper.people.com.cn/rmrb/pc/content/202612/29/content_30200480.html",
+          "date": "2026-12-29",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "6b429107b90cc7",
+          "source": "人民日报",
+          "title": "иГЄжААе§©дЄЛпЉМдЄЇеЃМеЦДеЕ®зРГж≤їзРЖж±ЗжЩЇиБЪеКЫпЉИеТМйЯ≥пЉЙ",
+          "url": "https://paper.people.com.cn/rmrb/pc/content/202612/29/content_30200482.html",
+          "date": "2026-12-29",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "574c623013fd3b",
+          "source": "人民日报",
+          "title": "“问不倒”的讲解员“小林”",
+          "url": "https://paper.people.com.cn/rmrb/pc/content/202612/29/content_30200475.html",
+          "date": "2026-12-29",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "906539d81d2dad",
+          "source": "人民日报",
+          "title": "《全民科学素质行动规划纲要实施方案》",
+          "url": "https://paper.people.com.cn/rmrb/pc/content/202612/29/content_30200484.html",
+          "date": "2026-12-29",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "fdbc0b11dbdc93",
+          "source": "人民日报",
+          "title": "中国人权研究会发布《中国人权事业发展报告（2026）》",
+          "url": "https://paper.people.com.cn/rmrb/pc/content/202612/29/content_30200488.html",
+          "date": "2026-12-29",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "cf0e06221881f5",
+          "source": "人民日报",
+          "title": "中央政法委印发通知要求学习宣传龙进品同志先进事迹",
+          "url": "https://paper.people.com.cn/rmrb/pc/content/202612/29/content_30200494.html",
+          "date": "2026-12-29",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "93302e8f99b765",
+          "source": "人民日报",
+          "title": "今年消费品以旧换新带动相关商品销售超2.4万亿元",
+          "url": "https://paper.people.com.cn/rmrb/pc/content/202612/29/content_30200489.html",
+          "date": "2026-12-29",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "35d50c189f4aaa",
+          "source": "人民日报",
+          "title": "加快动能转换，推动经济转型发展（稳中求进，做好2027年经济工作）",
+          "url": "https://paper.people.com.cn/rmrb/pc/content/202612/29/content_30200472.html",
+          "date": "2026-12-29",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "2f16b5776c1e7c",
+          "source": "人民日报",
+          "title": "十四届全国人大常委会第二十六次会议在京举行",
+          "url": "https://paper.people.com.cn/rmrb/pc/content/202612/29/content_30200474.html",
+          "date": "2026-12-29",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "983179fd0cc8f3",
+          "source": "人民日报",
+          "title": "十四届全国人大常委会第二十六次会议审议多部法律草案",
+          "url": "https://paper.people.com.cn/rmrb/pc/content/202612/29/content_30200493.html",
+          "date": "2026-12-29",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "b35dd548dbfda5",
+          "source": "人民日报",
+          "title": "强化精确防范精细管控精准打击 纵深推进新时代禁毒人民战争",
+          "url": "https://paper.people.com.cn/rmrb/pc/content/202612/29/content_30200485.html",
+          "date": "2026-12-29",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "81d436830478b6",
+          "source": "人民日报",
+          "title": "持续推进深化扫黑除恶专项斗争 切实维护人民群众合法权益",
+          "url": "https://paper.people.com.cn/rmrb/pc/content/202612/29/content_30200483.html",
+          "date": "2026-12-29",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "237f39c599055b",
+          "source": "人民日报",
+          "title": "李强出席澜沧江—湄公河合作第五次领导人会议",
+          "url": "https://paper.people.com.cn/rmrb/pc/content/202612/29/content_30200473.html",
+          "date": "2026-12-29",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "cad4ac144979dc",
+          "source": "人民日报",
+          "title": "立足实际、注重实效、鼓舞干劲（学习贯彻党的二十届五中全会精神）",
+          "url": "https://paper.people.com.cn/rmrb/pc/content/202612/29/content_30200492.html",
+          "date": "2026-12-29",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "4b27d78cce46fe",
+          "source": "人民日报",
+          "title": "部署军队出席党的二十一大代表选举工作",
+          "url": "https://paper.people.com.cn/rmrb/pc/content/202612/29/content_30200471.html",
+          "date": "2026-12-29",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "13ec8c5dfc4a7a",
+          "source": "光明日报",
+          "title": "11月全国查处违反中央八项规定精神问题43332起",
+          "url": "https://epaper.gmw.cn/gmrb/html/content/202612/29/content_34144.html",
+          "date": "2026-12-29",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "2e1601504b1229",
+          "source": "光明日报",
+          "title": "15条举措支持北京（京津冀）国际科技创新中心建设",
+          "url": "https://epaper.gmw.cn/gmrb/html/content/202612/29/content_34145.html",
+          "date": "2026-12-29",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "12345947aa8353",
+          "source": "光明日报",
+          "title": "【大美中国】赏花",
+          "url": "https://epaper.gmw.cn/gmrb/html/content/202612/29/content_34157.html",
+          "date": "2026-12-29",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "c919d5d4ce6f5a",
+          "source": "光明日报",
+          "title": "【抵近观察⑫】塔里木河连年畅流探因",
+          "url": "https://epaper.gmw.cn/gmrb/html/content/202612/29/content_34153.html",
+          "date": "2026-12-29",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "d87c9056bc13e2",
+          "source": "光明日报",
+          "title": "中国人权研究会发布《中国人权事业发展报告（2026）》",
+          "url": "https://epaper.gmw.cn/gmrb/html/content/202612/29/content_34143.html",
+          "date": "2026-12-29",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "3ba186dbba89b5",
+          "source": "光明日报",
+          "title": "中国科协有关负责人就《全民科学素质行动规划纲要实施方案》答记者问",
+          "url": "https://epaper.gmw.cn/gmrb/html/content/202612/29/content_34168.html",
+          "date": "2026-12-29",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "b6596646b2984f",
+          "source": "光明日报",
+          "title": "中柬泰三方领导人会晤发表桂林共识",
+          "url": "https://epaper.gmw.cn/gmrb/html/content/202612/29/content_34162.html",
+          "date": "2026-12-29",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "ca915d3c2b4583",
+          "source": "光明日报",
+          "title": "京沪高铁首次开行一站直达列车",
+          "url": "https://epaper.gmw.cn/gmrb/html/content/202612/29/content_34151.html",
+          "date": "2026-12-29",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "c3a340d2e32229",
+          "source": "光明日报",
+          "title": "北京工业职业技术学院机电工程学院：红链领航融产教 机艺匠心育智造",
+          "url": "https://epaper.gmw.cn/gmrb/html/content/202612/29/content_34150.html",
+          "date": "2026-12-29",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "a219ee0bedf5e8",
+          "source": "光明日报",
+          "title": "十四届全国人大常委会第二十六次会议在京举行",
+          "url": "https://epaper.gmw.cn/gmrb/html/content/202612/29/content_34166.html",
+          "date": "2026-12-29",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "c45c8c5a65a873",
+          "source": "光明日报",
+          "title": "国办印发《全民科学素质行动规划纲要实施方案》",
+          "url": "https://epaper.gmw.cn/gmrb/html/content/202612/29/content_34167.html",
+          "date": "2026-12-29",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "bcc5228f2d783a",
+          "source": "光明日报",
+          "title": "整合科研力量 释放创新活力",
+          "url": "https://epaper.gmw.cn/gmrb/html/content/202612/29/content_34142.html",
+          "date": "2026-12-29",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "38f44d1710e255",
+          "source": "光明日报",
+          "title": "李强主持中柬泰三方领导人会晤",
+          "url": "https://epaper.gmw.cn/gmrb/html/content/202612/29/content_34161.html",
+          "date": "2026-12-29",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "21697e03c7e139",
+          "source": "光明日报",
+          "title": "李强会见泰国总理阿努廷",
+          "url": "https://epaper.gmw.cn/gmrb/html/content/202612/29/content_34163.html",
+          "date": "2026-12-29",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "a1a65cddbd4cad",
+          "source": "光明日报",
+          "title": "李强会见老挝总理沙伦赛",
+          "url": "https://epaper.gmw.cn/gmrb/html/content/202612/29/content_34165.html",
+          "date": "2026-12-29",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "d3727ba177c4d3",
+          "source": "光明日报",
+          "title": "李强会见越南总理黎明兴",
+          "url": "https://epaper.gmw.cn/gmrb/html/content/202612/29/content_34164.html",
+          "date": "2026-12-29",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "158121aade44a4",
+          "source": "光明日报",
+          "title": "李强出席澜沧江－湄公河合作第五次领导人会议",
+          "url": "https://epaper.gmw.cn/gmrb/html/content/202612/29/content_34160.html",
+          "date": "2026-12-29",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "dae4ca3fab75d3",
+          "source": "光明日报",
+          "title": "海南医科大学马克思主义学院：深化思政课教学改革 服务自贸港医学人才培养",
+          "url": "https://epaper.gmw.cn/gmrb/html/content/202612/29/content_34152.html",
+          "date": "2026-12-29",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "90d557d5d117e6",
+          "source": "光明日报",
+          "title": "立足实际、注重实效、鼓舞干劲",
+          "url": "https://epaper.gmw.cn/gmrb/html/content/202612/29/content_34156.html",
+          "date": "2026-12-29",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "54cda68601505b",
+          "source": "光明日报",
+          "title": "粤湘将再添一条高速公路大通道",
+          "url": "https://epaper.gmw.cn/gmrb/html/content/202612/29/content_34149.html",
+          "date": "2026-12-29",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "927a0fb6e40fb9",
+          "source": "光明日报",
+          "title": "遵义—吉安天然气管道工程开工建设",
+          "url": "https://epaper.gmw.cn/gmrb/html/content/202612/29/content_34148.html",
+          "date": "2026-12-29",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "7f5e6ca4783a02",
+          "source": "光明日报",
+          "title": "部署军队出席党的二十一大代表选举工作",
+          "url": "https://epaper.gmw.cn/gmrb/html/content/202612/29/content_34155.html",
+          "date": "2026-12-29",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "ee6001d7c71f51",
+          "source": "新华社",
+          "title": "叙利亚过渡政府外长：以色列两年来侵犯叙超5000次",
+          "url": "https://www.news.cn/world/20261229/e987fd14ff424a25965484b8448347eb/c.html",
+          "date": "2026-12-29",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "f49d852301ead3",
+          "source": "新华社",
+          "title": "古巴宣布与美国断交 特朗普称军事行动目标达成",
+          "url": "https://www.news.cn/world/20261229/803c1d81a84d46bd82e3db804de79a20/c.html",
+          "date": "2026-12-29",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "106b577f316d81",
+          "source": "新华社",
+          "title": "哈瓦那民众举行游行",
+          "url": "https://www.news.cn/world/20261229/366523c2be974339a751f5907f4c905f/c.html",
+          "date": "2026-12-29",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "275f1de472b789",
+          "source": "新华社",
+          "title": "日本防卫大臣对自卫队员死亡事件“深刻反省”",
+          "url": "https://www.news.cn/20261229/5473de7f68544f858f5108432c38fcee/c.html",
+          "date": "2026-12-29",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "196c87e91e2036",
+          "source": "新华社",
+          "title": "普京：俄导弹因技术故障误入芬兰 将彻查此事",
+          "url": "https://www.news.cn/20261229/efdaa680506c44d9b48fa9c2d573c638/c.html",
+          "date": "2026-12-29",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "e2904699022b78",
+          "source": "新华社",
+          "title": "特朗普称他可能会与古巴领导层沟通",
+          "url": "https://www.news.cn/20261229/a297ceda02a44a8d8241870a168eae72/c.html",
+          "date": "2026-12-29",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "c7e6628ad0c234",
+          "source": "新华社",
+          "title": "特朗普：美对古军事行动目标达成 威胁古巴勿报复",
+          "url": "https://www.news.cn/20261229/5e20b53643b0477cb67e2f897fbaee4e/c.html",
+          "date": "2026-12-29",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "9e50edd29bcec4",
+          "source": "新华社",
+          "title": "美古关系紧张加剧时间线",
+          "url": "https://www.news.cn/world/20261229/538ade4b4a9140cda8356afd2db3f4a8/c.html",
+          "date": "2026-12-29",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "6565ba05504fdc",
+          "source": "新华社",
+          "title": "美国多名国会议员批评特朗普政府军事打击古巴",
+          "url": "https://www.news.cn/20261229/54fa06fc9ea84e34988eb69bcc0252a3/c.html",
+          "date": "2026-12-29",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "18c7c4e9344c0c",
+          "source": "新华社",
+          "title": "美国联邦航空局：延长古巴相关空域飞行限制",
+          "url": "https://www.news.cn/20261229/8a350e75ef1d4a138268ca92744180fc/c.html",
+          "date": "2026-12-29",
+          "keyword": "综合时政"
+        }
+      ],
+      "sourceStatus": [
+        {
+          "source": "新闻联播",
+          "status": "error",
+          "count": 0,
+          "duration": 8.8,
+          "message": "404 Client Error: Not Found for url: https://tv.cctv.com/lm/xwlb/day/20261229.shtml"
+        },
+        {
+          "source": "人民日报",
+          "status": "ok",
+          "count": 21,
+          "duration": 1.7
+        },
+        {
+          "source": "新华社",
+          "status": "ok",
+          "count": 10,
+          "duration": 1.2
+        },
+        {
+          "source": "半月谈",
+          "status": "ok",
+          "count": 0,
+          "duration": 13.5
+        },
+        {
+          "source": "求是",
+          "status": "ok",
+          "count": 0,
+          "duration": 5.6
+        },
+        {
+          "source": "光明日报",
+          "status": "ok",
+          "count": 23,
+          "duration": 1.8
+        },
+        {
+          "source": "南方周末",
+          "status": "ok",
+          "count": 0,
+          "duration": 13.5
+        },
+        {
+          "source": "学习强国",
+          "status": "ok",
+          "count": 0,
+          "duration": 3.2
+        },
+        {
+          "source": "中国政府网",
+          "status": "ok",
+          "count": 0,
+          "duration": 8.6
+        },
+        {
+          "source": "广东发布",
+          "status": "ok",
+          "count": 0,
+          "duration": 22.3
+        }
+      ]
     }
   ],
-  "generatedAt": "2026-12-28T21:52:03+08:00"
+  "generatedAt": "2026-12-29T07:37:39+08:00"
 };
