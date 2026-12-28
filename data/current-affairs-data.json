@@ -283328,14 +283328,742 @@
     },
     {
       "date": "2026-12-28",
-      "keyword": "今日时政",
+      "keyword": "经济",
       "keywords": [
         {
-          "name": "今日时政",
+          "name": "经济",
+          "count": 8
+        },
+        {
+          "name": "高质量发展",
           "count": 3
+        },
+        {
+          "name": "习近平",
+          "count": 2
         }
       ],
       "articles": [
+        {
+          "id": "bfcd7004e5778d",
+          "source": "中国政府网",
+          "title": "总书记的人民情怀 | “促进民营经济健康发展、高质量发展”",
+          "url": "https://www.gov.cn/yaowen/liebiao/202612/content_7089795.htm",
+          "date": "2026-12-28",
+          "keyword": "经济"
+        },
+        {
+          "id": "9145b524ad3f1d",
+          "source": "人民日报",
+          "title": "“促进民营经济健康发展、高质量发展”（总书记的人民情怀）",
+          "url": "https://paper.people.com.cn/rmrb/pc/content/202612/28/content_30200085.html",
+          "date": "2026-12-28",
+          "keyword": "经济"
+        },
+        {
+          "id": "4882221237ee6e",
+          "source": "人民日报",
+          "title": "中国技术西班牙组装，“三蹦子”欧洲热销（经济新方位·中国好物“享”得到）",
+          "url": "https://paper.people.com.cn/rmrb/pc/content/202612/28/content_30200093.html",
+          "date": "2026-12-28",
+          "keyword": "经济"
+        },
+        {
+          "id": "7f2bc8a9e970ce",
+          "source": "光明日报",
+          "title": "广东深圳：在经济发展一线彰显组织担当",
+          "url": "https://epaper.gmw.cn/gmrb/html/content/202612/28/content_34040.html",
+          "date": "2026-12-28",
+          "keyword": "经济"
+        },
+        {
+          "id": "0a8a7bc1df1b9e",
+          "source": "半月谈",
+          "title": "专访丨“为推动世界经济增长汇聚创新力量”——习近平主席在二十国集团领导人峰会上的重要讲话持续引发热烈国际反响（三）",
+          "url": "http://www.banyuetan.org/yw/detail/20261228/1000200033137441798421409853080693_1.html",
+          "date": "2026-12-28",
+          "keyword": "经济"
+        },
+        {
+          "id": "4da8173be2ff2d",
+          "source": "半月谈",
+          "title": "新华述评丨引领创新 为世界经济开辟更广阔发展空间——深入学习领会习近平主席二十国集团领导人峰会重要讲话述评之三",
+          "url": "http://www.banyuetan.org/yw/detail/20261228/1000200033137441798421350587079718_1.html",
+          "date": "2026-12-28",
+          "keyword": "经济"
+        },
+        {
+          "id": "1b7f8395f317ac",
+          "source": "求是",
+          "title": "“促进民营经济健康发展、高质量发展”",
+          "url": "https://www.qstheory.cn/20261228/ed5926a7149a4aabbd43fad9a03664f7/c.html",
+          "date": "2026-12-28",
+          "keyword": "经济"
+        },
+        {
+          "id": "056247cd67cddd",
+          "source": "求是",
+          "title": "引领创新 为世界经济开辟更广阔发展空间",
+          "url": "https://www.qstheory.cn/20261228/9e76121ee0984be5b3427c17cf822b63/c.html",
+          "date": "2026-12-28",
+          "keyword": "经济"
+        },
+        {
+          "id": "79a4b65887b367",
+          "source": "人民日报",
+          "title": "“瓷器是文化，是艺术，也是文明交流的见证”",
+          "url": "https://paper.people.com.cn/rmrb/pc/content/202612/28/content_30200105.html",
+          "date": "2026-12-28",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "bb544c004ed885",
+          "source": "人民日报",
+          "title": "“老药方”保护将有法可依（政策解读）",
+          "url": "https://paper.people.com.cn/rmrb/pc/content/202612/28/content_30200095.html",
+          "date": "2026-12-28",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "8745956e3004d6",
+          "source": "人民日报",
+          "title": "中央军委表彰全军装备保障先进单位和先进个人",
+          "url": "https://paper.people.com.cn/rmrb/pc/content/202612/28/content_30200086.html",
+          "date": "2026-12-28",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "f7d4e9fdef1502",
+          "source": "人民日报",
+          "title": "中比友好合作续写新篇章",
+          "url": "https://paper.people.com.cn/rmrb/pc/content/202612/28/content_30200106.html",
+          "date": "2026-12-28",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "36d7c0789199c1",
+          "source": "人民日报",
+          "title": "凝聚多边共识，携手应对全球性挑战（国际论坛）",
+          "url": "https://paper.people.com.cn/rmrb/pc/content/202612/28/content_30200103.html",
+          "date": "2026-12-28",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "196d59c4f5bc08",
+          "source": "人民日报",
+          "title": "出海办厂 互利共赢（专家点评）",
+          "url": "https://paper.people.com.cn/rmrb/pc/content/202612/28/content_30200094.html",
+          "date": "2026-12-28",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "c61c0960a6a68e",
+          "source": "人民日报",
+          "title": "前11月熊猫债券累计发行超2900亿元",
+          "url": "https://paper.people.com.cn/rmrb/pc/content/202612/28/content_30200100.html",
+          "date": "2026-12-28",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "44e1d8851886ad",
+          "source": "人民日报",
+          "title": "哪些职业资格证书可享个税专项附加扣除（政策问答·回应关切）",
+          "url": "https://paper.people.com.cn/rmrb/pc/content/202612/28/content_30200089.html",
+          "date": "2026-12-28",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "da5da6c12d2003",
+          "source": "人民日报",
+          "title": "外资企业缘何选择扎根重庆？（见证·中国机遇）",
+          "url": "https://paper.people.com.cn/rmrb/pc/content/202612/28/content_30200101.html",
+          "date": "2026-12-28",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "334a24f8444837",
+          "source": "人民日报",
+          "title": "夜间门诊，让群众就医更方便（深阅读）",
+          "url": "https://paper.people.com.cn/rmrb/pc/content/202612/28/content_30200107.html",
+          "date": "2026-12-28",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "85bc6860a09125",
+          "source": "人民日报",
+          "title": "安徽创新发展四记",
+          "url": "https://paper.people.com.cn/rmrb/pc/content/202612/28/content_30200087.html",
+          "date": "2026-12-28",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "27c15c4f12118b",
+          "source": "人民日报",
+          "title": "年底12306会员积分会清零吗？（信息服务台）",
+          "url": "https://paper.people.com.cn/rmrb/pc/content/202612/28/content_30200098.html",
+          "date": "2026-12-28",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "794a6792ba177c",
+          "source": "人民日报",
+          "title": "感悟地瓜“长”出的方法论（人民论坛）",
+          "url": "https://paper.people.com.cn/rmrb/pc/content/202612/28/content_30200108.html",
+          "date": "2026-12-28",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "70e9f2f78cba0b",
+          "source": "人民日报",
+          "title": "挖掘冰雪资源 冬歇变冬忙",
+          "url": "https://paper.people.com.cn/rmrb/pc/content/202612/28/content_30200097.html",
+          "date": "2026-12-28",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "d2fc959e09aae0",
+          "source": "人民日报",
+          "title": "提升海域垂直空间利用效率",
+          "url": "https://paper.people.com.cn/rmrb/pc/content/202612/28/content_30200099.html",
+          "date": "2026-12-28",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "85400c98a6b7d7",
+          "source": "人民日报",
+          "title": "明年将在一千个社区实施完整社区建设改造",
+          "url": "https://paper.people.com.cn/rmrb/pc/content/202612/28/content_30200096.html",
+          "date": "2026-12-28",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "f4cf2d2a8c504b",
+          "source": "人民日报",
+          "title": "服务送到街头、矛盾化解在源头（贯彻五中全会精神一线见闻）",
+          "url": "https://paper.people.com.cn/rmrb/pc/content/202612/28/content_30200088.html",
+          "date": "2026-12-28",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "5336ef67c5953a",
+          "source": "人民日报",
+          "title": "立己达人，赋能全球发展的合作力（和音）",
+          "url": "https://paper.people.com.cn/rmrb/pc/content/202612/28/content_30200102.html",
+          "date": "2026-12-28",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "27e7c094521891",
+          "source": "人民日报",
+          "title": "规上工业企业利润同比增14.8%",
+          "url": "https://paper.people.com.cn/rmrb/pc/content/202612/28/content_30200091.html",
+          "date": "2026-12-28",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "ecc46e699b3594",
+          "source": "人民日报",
+          "title": "食品销售连锁企业《食品安全风险管控清单》发布",
+          "url": "https://paper.people.com.cn/rmrb/pc/content/202612/28/content_30200109.html",
+          "date": "2026-12-28",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "cdfe1ad99e8210",
+          "source": "光明日报",
+          "title": "2026年长江干线港口货物吞吐量预计超41亿吨",
+          "url": "https://epaper.gmw.cn/gmrb/html/content/202612/28/content_34047.html",
+          "date": "2026-12-28",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "437c14169f352d",
+          "source": "光明日报",
+          "title": "【光明时评】深入推进“人工智能+”行动",
+          "url": "https://epaper.gmw.cn/gmrb/html/content/202612/28/content_34014.html",
+          "date": "2026-12-28",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "5442ba25931d70",
+          "source": "光明日报",
+          "title": "【光明时评】进一步挖掘冰雪价值正当其时",
+          "url": "https://epaper.gmw.cn/gmrb/html/content/202612/28/content_34015.html",
+          "date": "2026-12-28",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "64a9ad11912cfb",
+          "source": "光明日报",
+          "title": "【光明论坛】技术赋能治理，人文温度不可或缺",
+          "url": "https://epaper.gmw.cn/gmrb/html/content/202612/28/content_34013.html",
+          "date": "2026-12-28",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "7794cb7cb90c74",
+          "source": "光明日报",
+          "title": "【光明论坛】要敢于在化解矛盾中担当作为",
+          "url": "https://epaper.gmw.cn/gmrb/html/content/202612/28/content_34012.html",
+          "date": "2026-12-28",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "b1d7c243a2cdfc",
+          "source": "光明日报",
+          "title": "【新闻随笔】把银发潜能转化为发展动能",
+          "url": "https://epaper.gmw.cn/gmrb/html/content/202612/28/content_34016.html",
+          "date": "2026-12-28",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "756e0ec6da55a4",
+          "source": "光明日报",
+          "title": "【民生总关情】“代跑”服务",
+          "url": "https://epaper.gmw.cn/gmrb/html/content/202612/28/content_33989.html",
+          "date": "2026-12-28",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "79b1c5bea13726",
+          "source": "光明日报",
+          "title": "【民生总关情】“错峰”上岗",
+          "url": "https://epaper.gmw.cn/gmrb/html/content/202612/28/content_33990.html",
+          "date": "2026-12-28",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "5946f8d217beda",
+          "source": "光明日报",
+          "title": "【这些古村镇的文化记忆⑥】宁静与潮涌",
+          "url": "https://epaper.gmw.cn/gmrb/html/content/202612/28/content_33995.html",
+          "date": "2026-12-28",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "03bde9fdd1b246",
+          "source": "光明日报",
+          "title": "中国民航大学：深耕运维沃土育栋梁 矢志航空报国谱华章",
+          "url": "https://epaper.gmw.cn/gmrb/html/content/202612/28/content_34050.html",
+          "date": "2026-12-28",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "5fd75668b4675c",
+          "source": "光明日报",
+          "title": "中央军委表彰全军装备保障先进单位和先进个人",
+          "url": "https://epaper.gmw.cn/gmrb/html/content/202612/28/content_33991.html",
+          "date": "2026-12-28",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "f9cd106c0f132c",
+          "source": "光明日报",
+          "title": "健全养老服务体系 托举幸福“夕阳红”",
+          "url": "https://epaper.gmw.cn/gmrb/html/content/202612/28/content_34046.html",
+          "date": "2026-12-28",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "f5af55097fd53d",
+          "source": "光明日报",
+          "title": "全国铁路实行新列车运行图",
+          "url": "https://epaper.gmw.cn/gmrb/html/content/202612/28/content_33994.html",
+          "date": "2026-12-28",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "20c676e372253e",
+          "source": "光明日报",
+          "title": "吉林辽源1000吨绿色电制甲醇将出口欧洲",
+          "url": "https://epaper.gmw.cn/gmrb/html/content/202612/28/content_34048.html",
+          "date": "2026-12-28",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "2fd321379097bd",
+          "source": "光明日报",
+          "title": "广西兴业：“三下乡”把服务送到群众心坎上",
+          "url": "https://epaper.gmw.cn/gmrb/html/content/202612/28/content_34043.html",
+          "date": "2026-12-28",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "0188f9368d3663",
+          "source": "光明日报",
+          "title": "李圭白院士逝世",
+          "url": "https://epaper.gmw.cn/gmrb/html/content/202612/28/content_34049.html",
+          "date": "2026-12-28",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "25f58e262e6ac7",
+          "source": "光明日报",
+          "title": "河南郑州金水区：精准监督护航“医养结合”养老服务提质增效",
+          "url": "https://epaper.gmw.cn/gmrb/html/content/202612/28/content_34044.html",
+          "date": "2026-12-28",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "bdb0b0ab86f8cc",
+          "source": "光明日报",
+          "title": "浙江象山：红色乡音牵山海 流动党员有归处",
+          "url": "https://epaper.gmw.cn/gmrb/html/content/202612/28/content_34042.html",
+          "date": "2026-12-28",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "bad9cdfbf8a27a",
+          "source": "光明日报",
+          "title": "海南什运至白沙高速公路鹦哥岭隧道建成通车",
+          "url": "https://epaper.gmw.cn/gmrb/html/content/202612/28/content_34041.html",
+          "date": "2026-12-28",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "45f054bbd3e4d4",
+          "source": "光明日报",
+          "title": "相向而行 为世界能源格局注入稳定力量",
+          "url": "https://epaper.gmw.cn/gmrb/html/content/202612/28/content_33992.html",
+          "date": "2026-12-28",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "2f7116069d43bf",
+          "source": "光明日报",
+          "title": "要切实增强群众意识",
+          "url": "https://epaper.gmw.cn/gmrb/html/content/202612/28/content_33993.html",
+          "date": "2026-12-28",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "c64db2f1d99cb7",
+          "source": "半月谈",
+          "title": "2026年全球“潮流中国”现象观察",
+          "url": "http://www.banyuetan.org/dyp/detail/20261228/1000200033135231798422834179974067_1.html",
+          "date": "2026-12-28",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "3fc6a38b226f72",
+          "source": "半月谈",
+          "title": "472.89亿斤的背后：一块黑土地上的“五良”账本",
+          "url": "http://www.banyuetan.org/yw/detail/20261228/1000200033137441798420608366966874_1.html",
+          "date": "2026-12-28",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "94d4028d598b62",
+          "source": "半月谈",
+          "title": "“南水”进京12载 累计达124亿立方米",
+          "url": "http://www.banyuetan.org/yw/detail/20261228/1000200033137441798421275965078415_1.html",
+          "date": "2026-12-28",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "a938a98623ef08",
+          "source": "半月谈",
+          "title": "“城超”：“成”在何处，“超”向何方",
+          "url": "http://www.banyuetan.org/xszg/detail/20261228/1000200033137251798422531858973908_1.html",
+          "date": "2026-12-28",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "2c01e9a2d65676",
+          "source": "半月谈",
+          "title": "“新大众文艺”崛起的这一年，你参与了多少？",
+          "url": "http://www.banyuetan.org/pl/detail/20261228/1000200033136001798420535913965861_1.html",
+          "date": "2026-12-28",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "a0edc5490f4c2b",
+          "source": "半月谈",
+          "title": "中东部气温回升昼夜温差加大 新疆西藏等地警惕较强降雪",
+          "url": "http://www.banyuetan.org/yw/detail/20261228/1000200033137441798420506978964881_1.html",
+          "date": "2026-12-28",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "5ceea732c681d0",
+          "source": "半月谈",
+          "title": "中央军委表彰全军装备保障先进单位和先进个人",
+          "url": "http://www.banyuetan.org/yw/detail/20261228/1000200033137441798421185347972409_1.html",
+          "date": "2026-12-28",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "76ecc024519616",
+          "source": "半月谈",
+          "title": "五中全会精神在基层丨数智赋能涉企执法监督优化营商环境",
+          "url": "http://www.banyuetan.org/yw/detail/20261228/1000200033137441798421143860971637_1.html",
+          "date": "2026-12-28",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "c7debf9457761c",
+          "source": "半月谈",
+          "title": "冰雪“热”起来 消费“火”起来——宁夏银川大众冰雪季见闻",
+          "url": "http://www.banyuetan.org/jj/detail/20261228/1000200033136091798422222493082164_1.html",
+          "date": "2026-12-28",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "b53321feaba97b",
+          "source": "半月谈",
+          "title": "哪些职业资格证书可享个税专项附加扣除",
+          "url": "http://www.banyuetan.org/yw/detail/20261228/1000200033137441798420813402969295_1.html",
+          "date": "2026-12-28",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "1c0da1942de0d5",
+          "source": "半月谈",
+          "title": "商务部：对美两起贸易壁垒调查已完成 将适时公布结论",
+          "url": "http://www.banyuetan.org/yw/detail/20261228/1000200033137441798420638310967782_1.html",
+          "date": "2026-12-28",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "f91a637c50ce42",
+          "source": "半月谈",
+          "title": "新华社旗下四大财经媒体看“十五五”开局成绩单丨海阔扬帆——外贸蓄能突围的增长答卷",
+          "url": "http://www.banyuetan.org/yw/detail/20261228/1000200033137441798421057995970764_1.html",
+          "date": "2026-12-28",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "9cba57ad4bcdeb",
+          "source": "半月谈",
+          "title": "第一观察｜总书记的2026，一瞬一帧的印记",
+          "url": "http://www.banyuetan.org/dyp/detail/20261228/1000200033135231798420415297963527_1.html",
+          "date": "2026-12-28",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "ff8ad84344349e",
+          "source": "半月谈",
+          "title": "首部专门保护中医药传统知识的行政法规明年起施行 “老药方”保护将有法可依",
+          "url": "http://www.banyuetan.org/yw/detail/20261228/1000200033137441798420710523968276_1.html",
+          "date": "2026-12-28",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "cea600d309996f",
+          "source": "广东发布",
+          "title": "向海图强 全链发力 “海上新广东”加快成势 一二三产业融合、全产业链发展新格局初步形成",
+          "url": "https://www.gd.gov.cn/gdywdt/bmdt/content/post_5010299.html",
+          "date": "2026-12-28",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "4a5670819be0ff",
+          "source": "新华社",
+          "title": "2027年值得关注的科学发现和事件",
+          "url": "https://www.news.cn/tech/20261228/e70bd72adfea44db9f8a89c6b93c2f54/c.html",
+          "date": "2026-12-28",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "14180fce4acb20",
+          "source": "新华社",
+          "title": "中东部气温回升 新疆西藏等地警惕较强降雪",
+          "url": "https://www.news.cn/local/20261228/39e52a74a2aa45c6ab13cde6a2a71c7f/c.html",
+          "date": "2026-12-28",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "ad8859121ce41d",
+          "source": "新华社",
+          "title": "中国“人形机器人”走进欧洲汽车工厂",
+          "url": "https://www.news.cn/tech/20261228/ca4b09c69a3c409fb801018c6f4af158/c.html",
+          "date": "2026-12-28",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "a87c2aaff4d307",
+          "source": "新华社",
+          "title": "中芭《寻梦三叠》首演",
+          "url": "https://www.news.cn/culture/20261228/b7d9b6bd3bfa49c78b888ce2f60e9fac/c.html",
+          "date": "2026-12-28",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "68c95367d51464",
+          "source": "新华社",
+          "title": "京沪高铁首次开行一站直达列车",
+          "url": "https://www.news.cn/politics/20261228/c44cdf628da44b4a88bc788abcd93807/c.html",
+          "date": "2026-12-28",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "435467ac33f91b",
+          "source": "新华社",
+          "title": "全程4小时08分",
+          "url": "https://www.news.cn/politics/20261228/d4f452a31bb44c7dafff54cc2064771e/c.html",
+          "date": "2026-12-28",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "d8977a85623e35",
+          "source": "新华社",
+          "title": "匠心接续 守护传承——当千年徽墨邂逅青春力量",
+          "url": "https://www.news.cn/culture/20261228/46da3a56e5094a5a881ccd848c577200/c.html",
+          "date": "2026-12-28",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "2031aa763f52cc",
+          "source": "新华社",
+          "title": "厄瓜多尔发生沉船事故致6人死亡",
+          "url": "https://www.news.cn/20261228/ed509b44ee2649929a0022559de22df4/c.html",
+          "date": "2026-12-28",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "42a16e88717ca9",
+          "source": "新华社",
+          "title": "古巴国家主席：不希望但也不惧怕发生战争",
+          "url": "https://www.news.cn/20261228/eb950c992cc4491ca8e28ab3a921c1ee/c.html",
+          "date": "2026-12-28",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "38c5370e64098d",
+          "source": "新华社",
+          "title": "古巴外长 ：找借口是美国政府肮脏政治的一部分",
+          "url": "https://www.news.cn/world/20261228/4386d190ccc74911866061cafb446709/c.html",
+          "date": "2026-12-28",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "718b8b6ed1cf1e",
+          "source": "新华社",
+          "title": "哪些职业资格证书可享个税专项附加扣除",
+          "url": "https://www.news.cn/fortune/20261228/6b17a0c1ac2d4d6da1950f4fd74fe714/c.html",
+          "date": "2026-12-28",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "35764d6ed10a26",
+          "source": "新华社",
+          "title": "喀麦隆发生踩踏事件",
+          "url": "https://www.news.cn/world/20261228/c10fb977f365474a8a55a0fda16063db/c.html",
+          "date": "2026-12-28",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "90b1fed13113c8",
+          "source": "新华社",
+          "title": "国产高端算力迎来黄金发展期",
+          "url": "https://www.news.cn/tech/20261228/2909dc7ec0024cc9a964e5efe26fdf48/c.html",
+          "date": "2026-12-28",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "a798136fb397df",
+          "source": "新华社",
+          "title": "塞尔维亚“学生再次获胜”公民团体宣布萨伊契奇赢得总统选举",
+          "url": "https://www.news.cn/world/20261228/823fa48333c445eaa8a1ec001a7c5c8d/c.html",
+          "date": "2026-12-28",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "2b758f8a1af152",
+          "source": "新华社",
+          "title": "封关一年，海南“购”热“游”旺",
+          "url": "https://www.news.cn/fortune/20261228/d0618bd5eb6c480995ab9f459c2e822e/c.html",
+          "date": "2026-12-28",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "905ee78a1b2a48",
+          "source": "新华社",
+          "title": "尊重规律、释放活力 “老药方”保护将有法可依",
+          "url": "https://www.news.cn/legal/20261228/cf38461df4e54ca6b54930a4e69a6540/c.html",
+          "date": "2026-12-28",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "946e50e2d39d79",
+          "source": "新华社",
+          "title": "山东魏桥、山东鲁能分获乒超联赛男、女团冠军",
+          "url": "https://www.news.cn/sports/20261228/ef2011f2d6984ba89c0332768ca8ba21/c.html",
+          "date": "2026-12-28",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "5f7966dd2a3767",
+          "source": "新华社",
+          "title": "市场监管总局部署冬季供暖锅炉安全保供工作",
+          "url": "https://www.news.cn/government/20261228/599e2e56a2e84e23bf8edd4ff5b09858/c.html",
+          "date": "2026-12-28",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "ed0fc03085e6d3",
+          "source": "新华社",
+          "title": "年内科创债新发规模达1.85万亿元",
+          "url": "https://www.news.cn/20261228/1fcd955a8bcc4b0396a077ba093679c1/c.html",
+          "date": "2026-12-28",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "ec4d5bf09a0979",
+          "source": "新华社",
+          "title": "总行级战略签约密集落地 银行同业合作转向“能力共建”",
+          "url": "https://www.news.cn/20261228/bd783213d1894894b31f0dbb1ce55226/c.html",
+          "date": "2026-12-28",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "f9137dc836c101",
+          "source": "新华社",
+          "title": "我的光影故事丨古老徽州的时代新图景",
+          "url": "https://www.news.cn/photo/20261228/0ec9dff1213646819370d0325cf5987a/c.html",
+          "date": "2026-12-28",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "b0711240f44353",
+          "source": "新华社",
+          "title": "新华社快讯：“学生再次获胜”公民团体宣布，贝尔格莱德大学教授萨伊契奇在塞尔维亚总统选举中获胜",
+          "url": "https://www.news.cn/20261228/102a7c1b8ef840ee8e3cd7c7960f8776/c.html",
+          "date": "2026-12-28",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "482c411598ca6f",
+          "source": "新华社",
+          "title": "日本文部科学大臣关芳弘递交辞呈",
+          "url": "https://www.news.cn/20261228/9ea1ead5ef494fd3814a046355da4257/c.html",
+          "date": "2026-12-28",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "fadafb184bd747",
+          "source": "新华社",
+          "title": "有年轻人开始买机器自己做衣服",
+          "url": "https://www.news.cn/fashion/20261228/b1cdf14fa1514db89ad2cc6619724130/c.html",
+          "date": "2026-12-28",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "11348f2cd386d6",
+          "source": "新华社",
+          "title": "权威数读丨前11月规上工业企业利润同比增长14.8%",
+          "url": "https://www.news.cn/fortune/20261228/1ded75244f55457d878f82c697c91631/c.html",
+          "date": "2026-12-28",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "e7358adec36704",
+          "source": "新华社",
+          "title": "格陵兰岛自治政府总理称曾四次拒绝与特朗普通话",
+          "url": "https://www.news.cn/20261228/23a9ee3c42064129a8b8d0b4c98996fc/c.html",
+          "date": "2026-12-28",
+          "keyword": "综合时政"
+        },
         {
           "id": "fd0c6c7316addc",
           "source": "新华社",
@@ -283345,10 +284073,26 @@
           "keyword": "综合时政"
         },
         {
+          "id": "a2ec523bc78d66",
+          "source": "新华社",
+          "title": "特朗普称古巴拥有并正在生产导弹和无人机",
+          "url": "https://www.news.cn/20261228/0fbedc51889d4bdbb74a63542a679752/c.html",
+          "date": "2026-12-28",
+          "keyword": "综合时政"
+        },
+        {
           "id": "fcd756b0599205",
           "source": "新华社",
-          "title": "第一观察｜总书记的2026，一瞬一帧的印记",
+          "title": "第一观察丨总书记的2026，一瞬一帧的印记",
           "url": "https://www.news.cn/politics/leaders/20261228/e47e2cf3086646f68cca0ced13b46e5c/c.html",
+          "date": "2026-12-28",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "b8afc5ae13e986",
+          "source": "新华社",
+          "title": "第三届全国青少年三大球运动会在渝闭幕",
+          "url": "https://www.news.cn/sports/20261228/b3c6e700ffc44f7aaa9fea21015841ad/c.html",
           "date": "2026-12-28",
           "keyword": "综合时政"
         },
@@ -283359,6 +284103,86 @@
           "url": "https://www.news.cn/20261228/38ac2cc7e5f7440a9a544136c8d88cf5/c.html",
           "date": "2026-12-28",
           "keyword": "综合时政"
+        },
+        {
+          "id": "0e8e04c839688a",
+          "source": "新华社",
+          "title": "苏丹宣布埃塞俄比亚为“侵略国” 并召回驻埃塞大使",
+          "url": "https://www.news.cn/20261228/746e01e3b6694465b017cb64de6f847a/c.html",
+          "date": "2026-12-28",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "dd31556b3a2943",
+          "source": "新华社",
+          "title": "莫桑比克北部发生恐怖袭击致至少34人死亡",
+          "url": "https://www.news.cn/20261228/183a49dd4cbf439aa48857e6237f1621/c.html",
+          "date": "2026-12-28",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "c4f74b0a7e7756",
+          "source": "新华社",
+          "title": "走进俄罗斯科米共和国首府瑟克特夫卡尔",
+          "url": "https://www.news.cn/world/20261228/485b359af383476ca3d193c4ef1f83fb/c.html",
+          "date": "2026-12-28",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "dc20253c5eef3d",
+          "source": "新华社",
+          "title": "辽宁将突出扩内需稳工业惠民生",
+          "url": "https://www.news.cn/government/20261228/a610f0b205a6462fb3db129d97a17df9/c.html",
+          "date": "2026-12-28",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "258a61f8fe774a",
+          "source": "新华社",
+          "title": "遭以军空袭的黎巴嫩多海特霍斯地区",
+          "url": "https://www.news.cn/world/20261228/fbe077ca88e945c2afa72d6ddf367e0f/c.html",
+          "date": "2026-12-28",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "2b2baaec782b83",
+          "source": "新华社",
+          "title": "黎巴嫩首都现抗议活动 8名安全部队人员受伤",
+          "url": "https://www.news.cn/20261228/8c6d9c06fe724e219b1761817681c418/c.html",
+          "date": "2026-12-28",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "0b9e484c4265da",
+          "source": "新华社",
+          "title": "黎巴嫩首都贝鲁特南郊发生爆炸",
+          "url": "https://www.news.cn/20261228/3172bf12ba16479e823937756d987119/c.html",
+          "date": "2026-12-28",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "cc5de8089d4e7a",
+          "source": "求是",
+          "title": "什么是中国特色的社会帮扶？",
+          "url": "https://www.qstheory.cn/20261228/86ba5fbf821447fcb63358d24ca846e4/c.html",
+          "date": "2026-12-28",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "cfcc00961fcc49",
+          "source": "求是",
+          "title": "总书记的2026，一瞬一帧的印记",
+          "url": "https://www.qstheory.cn/20261228/bc56e662f33548b3bfd59abd4a8ce827/c.html",
+          "date": "2026-12-28",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "fd2023f6160175",
+          "source": "求是",
+          "title": "把加强党性修养作为终身课题",
+          "url": "https://www.qstheory.cn/20261228/833c1a880d764be7ba60d84899e6c996/c.html",
+          "date": "2026-12-28",
+          "keyword": "综合时政"
         }
       ],
       "sourceStatus": [
@@ -283366,67 +284190,65 @@
           "source": "新闻联播",
           "status": "error",
           "count": 0,
-          "duration": 7.2,
+          "duration": 11.2,
           "message": "404 Client Error: Not Found for url: https://tv.cctv.com/lm/xwlb/day/20261228.shtml"
         },
         {
           "source": "人民日报",
-          "status": "error",
-          "count": 0,
-          "duration": 4.7,
-          "message": "404 Client Error: Not Found for url: https://paper.people.com.cn/rmrb/pc/layout/202612/28/node_01.html"
+          "status": "ok",
+          "count": 22,
+          "duration": 1.1
         },
         {
           "source": "新华社",
           "status": "ok",
-          "count": 3,
-          "duration": 3.0
+          "count": 38,
+          "duration": 2.0
         },
         {
           "source": "半月谈",
           "status": "ok",
-          "count": 0,
-          "duration": 7.7
+          "count": 16,
+          "duration": 6.6
         },
         {
           "source": "求是",
           "status": "ok",
-          "count": 0,
-          "duration": 6.5
+          "count": 5,
+          "duration": 7.0
         },
         {
           "source": "光明日报",
-          "status": "error",
-          "count": 0,
-          "duration": 5.0,
-          "message": "404 Client Error: Not Found for url: https://epaper.gmw.cn/gmrb/html/layout/202612/28/node_01.html"
+          "status": "ok",
+          "count": 22,
+          "duration": 1.7
         },
         {
           "source": "南方周末",
           "status": "ok",
           "count": 0,
-          "duration": 16.9
+          "duration": 12.0
         },
         {
           "source": "学习强国",
           "status": "ok",
           "count": 0,
-          "duration": 2.8
+          "duration": 2.4
         },
         {
           "source": "中国政府网",
           "status": "ok",
-          "count": 0,
-          "duration": 9.7
+          "count": 1,
+          "duration": 9.0
         },
         {
           "source": "广东发布",
           "status": "ok",
-          "count": 0,
-          "duration": 43.0
+          "count": 1,
+          "duration": 23.2
         }
       ]
     }
   ],
-  "generatedAt": "2026-12-28T01:16:20+08:00"
+  "generatedAt": "2026-12-28T09:59:36+08:00"
 }
