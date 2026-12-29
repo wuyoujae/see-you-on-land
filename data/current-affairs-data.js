@@ -287197,7 +287197,355 @@ window.CURRENT_AFFAIRS_DATA = {
           "duration": 22.0
         }
       ]
+    },
+    {
+      "date": "2026-12-30",
+      "keyword": "经济",
+      "keywords": [
+        {
+          "name": "经济",
+          "count": 2
+        }
+      ],
+      "articles": [
+        {
+          "id": "8c4327479f7779",
+          "source": "光明日报",
+          "title": "引领创新 为世界经济开辟更广阔发展空间",
+          "url": "https://epaper.gmw.cn/gmrb/html/content/202612/30/content_34276.html",
+          "date": "2026-12-30",
+          "keyword": "经济"
+        },
+        {
+          "id": "6c0f67ef2fa3b2",
+          "source": "光明日报",
+          "title": "浙江经济职业技术学院：潮起钱塘 泽润天山",
+          "url": "https://epaper.gmw.cn/gmrb/html/content/202612/30/content_34288.html",
+          "date": "2026-12-30",
+          "keyword": "经济"
+        },
+        {
+          "id": "360f98e39a5a73",
+          "source": "光明日报",
+          "title": "2027年“两新”政策发布",
+          "url": "https://epaper.gmw.cn/gmrb/html/content/202612/30/content_34284.html",
+          "date": "2026-12-30",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "262e2fbdf51ae4",
+          "source": "光明日报",
+          "title": "【光明时评】在发展中传承中华饮食文化",
+          "url": "https://epaper.gmw.cn/gmrb/html/content/202612/30/content_34290.html",
+          "date": "2026-12-30",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "4d1dfdd606f91e",
+          "source": "光明日报",
+          "title": "【光明论坛】重农爱农强农，推进农业农村现代化",
+          "url": "https://epaper.gmw.cn/gmrb/html/content/202612/30/content_34289.html",
+          "date": "2026-12-30",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "ab6263ca7a88ef",
+          "source": "光明日报",
+          "title": "【大美中国】水清景美",
+          "url": "https://epaper.gmw.cn/gmrb/html/content/202612/30/content_34278.html",
+          "date": "2026-12-30",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "34440a2b512232",
+          "source": "光明日报",
+          "title": "【我与光明日报】感恩呵护与陪伴",
+          "url": "https://epaper.gmw.cn/gmrb/html/content/202612/30/content_34279.html",
+          "date": "2026-12-30",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "b049fb6d06dcac",
+          "source": "光明日报",
+          "title": "【文化评析】协同发力推动AI赋能文化高质量出海",
+          "url": "https://epaper.gmw.cn/gmrb/html/content/202612/30/content_34291.html",
+          "date": "2026-12-30",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "86d05df5ffc952",
+          "source": "光明日报",
+          "title": "【新闻随笔】“最炫蔬菜风”走红带来的启示",
+          "url": "https://epaper.gmw.cn/gmrb/html/content/202612/30/content_34292.html",
+          "date": "2026-12-30",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "7a750a8e0a1841",
+          "source": "光明日报",
+          "title": "【民生总关情】“搭”好就业桥",
+          "url": "https://epaper.gmw.cn/gmrb/html/content/202612/30/content_34273.html",
+          "date": "2026-12-30",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "e0f6d8df324b30",
+          "source": "光明日报",
+          "title": "【民生总关情】“织”出好日子",
+          "url": "https://epaper.gmw.cn/gmrb/html/content/202612/30/content_34274.html",
+          "date": "2026-12-30",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "76fc9872409f92",
+          "source": "光明日报",
+          "title": "一年来全国人大常委会法工委收到公民、组织提出的审查建议3800多件",
+          "url": "https://epaper.gmw.cn/gmrb/html/content/202612/30/content_34261.html",
+          "date": "2026-12-30",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "673f4d0e68d735",
+          "source": "光明日报",
+          "title": "中央军委表彰全军军事训练先进单位和先进个人",
+          "url": "https://epaper.gmw.cn/gmrb/html/content/202612/30/content_34275.html",
+          "date": "2026-12-30",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "cb33c7538dbf64",
+          "source": "光明日报",
+          "title": "党的二十届五中全会主要文件外文版和民族文版出版发行",
+          "url": "https://epaper.gmw.cn/gmrb/html/content/202612/30/content_34282.html",
+          "date": "2026-12-30",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "922f6b8453c37f",
+          "source": "光明日报",
+          "title": "十四届全国人大四次会议8406件代表建议全部办理完毕",
+          "url": "https://epaper.gmw.cn/gmrb/html/content/202612/30/content_34260.html",
+          "date": "2026-12-30",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "dcefbb3d54302a",
+          "source": "光明日报",
+          "title": "十四届全国人大常委会第二十六次会议举行第二次全体会议",
+          "url": "https://epaper.gmw.cn/gmrb/html/content/202612/30/content_34259.html",
+          "date": "2026-12-30",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "7973538e49617e",
+          "source": "光明日报",
+          "title": "围绕大局依法履职 充分发挥代表作用",
+          "url": "https://epaper.gmw.cn/gmrb/html/content/202612/30/content_34258.html",
+          "date": "2026-12-30",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "74c0072e173bb4",
+          "source": "光明日报",
+          "title": "当好“桥梁”",
+          "url": "https://epaper.gmw.cn/gmrb/html/content/202612/30/content_34277.html",
+          "date": "2026-12-30",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "e1c09c9cd40a14",
+          "source": "光明日报",
+          "title": "技能点亮青春 匠心照亮前程",
+          "url": "https://epaper.gmw.cn/gmrb/html/content/202612/30/content_34283.html",
+          "date": "2026-12-30",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "928ed0c4be3570",
+          "source": "光明日报",
+          "title": "李强会见柬埔寨首相洪玛奈",
+          "url": "https://epaper.gmw.cn/gmrb/html/content/202612/30/content_34257.html",
+          "date": "2026-12-30",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "6421a15e3a4d18",
+          "source": "光明日报",
+          "title": "李强会见缅甸总统敏昂莱",
+          "url": "https://epaper.gmw.cn/gmrb/html/content/202612/30/content_34256.html",
+          "date": "2026-12-30",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "5d0943ecbbade6",
+          "source": "光明日报",
+          "title": "江西建设职业技术学院：专业建在产业链上 实训沉到真项目里",
+          "url": "https://epaper.gmw.cn/gmrb/html/content/202612/30/content_34287.html",
+          "date": "2026-12-30",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "30a7ac669d5343",
+          "source": "光明日报",
+          "title": "石谋军任黑龙江省代省长",
+          "url": "https://epaper.gmw.cn/gmrb/html/content/202612/30/content_34263.html",
+          "date": "2026-12-30",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "f13ca6470a9376",
+          "source": "光明日报",
+          "title": "粤港澳大湾区诞生我国第五个7亿吨级港口",
+          "url": "https://epaper.gmw.cn/gmrb/html/content/202612/30/content_34262.html",
+          "date": "2026-12-30",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "cbe064d24cd745",
+          "source": "光明日报",
+          "title": "重庆理工大学：构建党员教育培训体系 锻造新时代红岩先锋",
+          "url": "https://epaper.gmw.cn/gmrb/html/content/202612/30/content_34286.html",
+          "date": "2026-12-30",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "ec8692a27bbdc9",
+          "source": "光明日报",
+          "title": "黑龙江农业工程职业技术大学生物制药学院：党建领航强思政 四域融通育新人",
+          "url": "https://epaper.gmw.cn/gmrb/html/content/202612/30/content_34293.html",
+          "date": "2026-12-30",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "7513e38c019b6e",
+          "source": "新华社",
+          "title": "2026，总书记治国理政的难忘瞬间",
+          "url": "https://www.news.cn/politics/leaders/20261230/363e1d7e54844ed3a1588c62dfb47a74/c.html",
+          "date": "2026-12-30",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "af08bbdb2feaed",
+          "source": "新华社",
+          "title": "4项贷款贴息政策延续实施",
+          "url": "https://www.news.cn/fortune/20261230/aab9b5b30da64b21bdf2652d8cc90fff/c.html",
+          "date": "2026-12-30",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "80a01e66576ee9",
+          "source": "新华社",
+          "title": "中方在联合国安理会强烈谴责美国军事打击古巴",
+          "url": "https://www.news.cn/20261230/7b2a6c71af8e4325a183b93427ec7474/c.html",
+          "date": "2026-12-30",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "b82298d69d87db",
+          "source": "新华社",
+          "title": "俄总统助理：俄乌将交换1400名被俘人员",
+          "url": "https://www.news.cn/20261230/9a8f6cef849944c1b2d04e6a1503fb4d/c.html",
+          "date": "2026-12-30",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "add3872eedb669",
+          "source": "新华社",
+          "title": "十四届全国人大四次会议代表建议办理故事",
+          "url": "https://www.news.cn/politics/20261230/ab8bc31af1fb4a1e99698632391e9d6a/c.html",
+          "date": "2026-12-30",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "bb3ac740a1360e",
+          "source": "新华社",
+          "title": "我国原创身份认证技术纳入国际标准",
+          "url": "https://www.news.cn/20261230/35cd926b22a44c8da57919d36c2b31d8/c.html",
+          "date": "2026-12-30",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "a51d1a0130b815",
+          "source": "新华社",
+          "title": "第48届世界技能大赛获奖选手代表讲述奋斗故事",
+          "url": "https://www.news.cn/politics/20261230/467fff8174174232b6b1d65564c53640/c.html",
+          "date": "2026-12-30",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "4914e53771fd74",
+          "source": "新华社",
+          "title": "西班牙国王提名费霍为首相候选人",
+          "url": "https://www.news.cn/world/20261230/a27d41d369374a4895102b159002b6a9/c.html",
+          "date": "2026-12-30",
+          "keyword": "综合时政"
+        }
+      ],
+      "sourceStatus": [
+        {
+          "source": "新闻联播",
+          "status": "error",
+          "count": 0,
+          "duration": 19.7,
+          "message": "404 Client Error: Not Found for url: https://tv.cctv.com/lm/xwlb/day/20261230.shtml"
+        },
+        {
+          "source": "人民日报",
+          "status": "error",
+          "count": 0,
+          "duration": 5.6,
+          "message": "404 Client Error: Not Found for url: https://paper.people.com.cn/rmrb/pc/layout/202612/30/node_01.html"
+        },
+        {
+          "source": "新华社",
+          "status": "ok",
+          "count": 8,
+          "duration": 3.6
+        },
+        {
+          "source": "半月谈",
+          "status": "ok",
+          "count": 0,
+          "duration": 12.6
+        },
+        {
+          "source": "求是",
+          "status": "ok",
+          "count": 0,
+          "duration": 5.9
+        },
+        {
+          "source": "光明日报",
+          "status": "ok",
+          "count": 26,
+          "duration": 2.6
+        },
+        {
+          "source": "南方周末",
+          "status": "ok",
+          "count": 0,
+          "duration": 13.1
+        },
+        {
+          "source": "学习强国",
+          "status": "ok",
+          "count": 0,
+          "duration": 2.6
+        },
+        {
+          "source": "中国政府网",
+          "status": "ok",
+          "count": 0,
+          "duration": 8.7
+        },
+        {
+          "source": "广东发布",
+          "status": "ok",
+          "count": 0,
+          "duration": 20.8
+        }
+      ]
     }
   ],
-  "generatedAt": "2026-12-29T22:23:55+08:00"
+  "generatedAt": "2026-12-30T05:42:25+08:00"
 };
