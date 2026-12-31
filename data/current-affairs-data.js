@@ -291329,7 +291329,355 @@ window.CURRENT_AFFAIRS_DATA = {
           "duration": 27.7
         }
       ]
+    },
+    {
+      "date": "2027-01-01",
+      "keyword": "习近平",
+      "keywords": [
+        {
+          "name": "习近平",
+          "count": 2
+        }
+      ],
+      "articles": [
+        {
+          "id": "92a9ff3e956d63",
+          "source": "光明日报",
+          "title": "国家主席习近平发表二〇二七年新年贺词",
+          "url": "https://epaper.gmw.cn/gmrb/html/content/202701/01/content_34439.html",
+          "date": "2027-01-01",
+          "keyword": "习近平"
+        },
+        {
+          "id": "88ae28efba60fb",
+          "source": "新华社",
+          "title": "习近平总书记二〇二七年新年贺词激励全国人民带着热爱和期许走好新的征程",
+          "url": "https://www.news.cn/politics/leaders/20270101/2d436ba645f34e2fb63f88a1648a9d38/c.html",
+          "date": "2027-01-01",
+          "keyword": "习近平"
+        },
+        {
+          "id": "6ced32a5b6c571",
+          "source": "光明日报",
+          "title": "12月份我国经济总体产出较上月扩张",
+          "url": "https://epaper.gmw.cn/gmrb/html/content/202701/01/content_34431.html",
+          "date": "2027-01-01",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "7c7ca6b986f463",
+          "source": "光明日报",
+          "title": "2027年3月4日召开全国政协十四届五次会议",
+          "url": "https://epaper.gmw.cn/gmrb/html/content/202701/01/content_34425.html",
+          "date": "2027-01-01",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "ce2c0afe10236b",
+          "source": "光明日报",
+          "title": "《节水型社会建设行动方案》印发",
+          "url": "https://epaper.gmw.cn/gmrb/html/content/202701/01/content_34430.html",
+          "date": "2027-01-01",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "12cc6d5de6258a",
+          "source": "光明日报",
+          "title": "【社论】民生总关情",
+          "url": "https://epaper.gmw.cn/gmrb/html/content/202701/01/content_34427.html",
+          "date": "2027-01-01",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "28134de5a3b3a1",
+          "source": "光明日报",
+          "title": "一起创造和守护幸福",
+          "url": "https://epaper.gmw.cn/gmrb/html/content/202701/01/content_34437.html",
+          "date": "2027-01-01",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "e8f35fbcad4bea",
+          "source": "光明日报",
+          "title": "三部门发文进一步加强东西部人社协作工作",
+          "url": "https://epaper.gmw.cn/gmrb/html/content/202701/01/content_34433.html",
+          "date": "2027-01-01",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "9cbd3b39dd2204",
+          "source": "光明日报",
+          "title": "中俄两国元首互致新年贺电",
+          "url": "https://epaper.gmw.cn/gmrb/html/content/202701/01/content_34442.html",
+          "date": "2027-01-01",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "4c4283a3c92a62",
+          "source": "光明日报",
+          "title": "全国人大常委会举行宪法宣誓仪式",
+          "url": "https://epaper.gmw.cn/gmrb/html/content/202701/01/content_34424.html",
+          "date": "2027-01-01",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "c6896326122294",
+          "source": "光明日报",
+          "title": "全国政协举行新年茶话会",
+          "url": "https://epaper.gmw.cn/gmrb/html/content/202701/01/content_34443.html",
+          "date": "2027-01-01",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "b7696340bdc7dc",
+          "source": "光明日报",
+          "title": "公布《国务院关于修改和废止部分行政法规的决定》",
+          "url": "https://epaper.gmw.cn/gmrb/html/content/202701/01/content_34419.html",
+          "date": "2027-01-01",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "f5fde56e7cac2f",
+          "source": "光明日报",
+          "title": "加强国际传播能力建设创新传播载体和方式 展现可信可爱可敬的中国形象",
+          "url": "https://epaper.gmw.cn/gmrb/html/content/202701/01/content_34440.html",
+          "date": "2027-01-01",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "7de86105722ff7",
+          "source": "光明日报",
+          "title": "十四届全国人大五次会议将于2027年3月5日在京召开",
+          "url": "https://epaper.gmw.cn/gmrb/html/content/202701/01/content_34423.html",
+          "date": "2027-01-01",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "d8b0a952b02916",
+          "source": "光明日报",
+          "title": "十四届全国人大常委会举行第七十九次委员长会议",
+          "url": "https://epaper.gmw.cn/gmrb/html/content/202701/01/content_34422.html",
+          "date": "2027-01-01",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "21b2c3ccf24a98",
+          "source": "光明日报",
+          "title": "十四届全国人大常委会第二十六次会议在京闭幕",
+          "url": "https://epaper.gmw.cn/gmrb/html/content/202701/01/content_34420.html",
+          "date": "2027-01-01",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "97b90dd6d3a92c",
+          "source": "光明日报",
+          "title": "国办印发《关于开展第三次全国污染源普查的通知》",
+          "url": "https://epaper.gmw.cn/gmrb/html/content/202701/01/content_34426.html",
+          "date": "2027-01-01",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "0760bf365e300c",
+          "source": "光明日报",
+          "title": "在全国政协新年茶话会上的讲话",
+          "url": "https://epaper.gmw.cn/gmrb/html/content/202701/01/content_34435.html",
+          "date": "2027-01-01",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "c89c4e17586a25",
+          "source": "光明日报",
+          "title": "惠民生 暖人心 润乡土",
+          "url": "https://epaper.gmw.cn/gmrb/html/content/202701/01/content_34428.html",
+          "date": "2027-01-01",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "c93a5159597a8c",
+          "source": "光明日报",
+          "title": "李强主持召开国务院常务会议",
+          "url": "https://epaper.gmw.cn/gmrb/html/content/202701/01/content_34418.html",
+          "date": "2027-01-01",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "86c4e39413bdaf",
+          "source": "光明日报",
+          "title": "深入学习贯彻党的二十届五中全会精神",
+          "url": "https://epaper.gmw.cn/gmrb/html/content/202701/01/content_34436.html",
+          "date": "2027-01-01",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "b2b6243ea8d3e1",
+          "source": "光明日报",
+          "title": "满怀热爱期许 追逐荣光梦想",
+          "url": "https://epaper.gmw.cn/gmrb/html/content/202701/01/content_34438.html",
+          "date": "2027-01-01",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "74264b43d60894",
+          "source": "光明日报",
+          "title": "贯彻党中央决策部署 立足人大职能职责抓好落实",
+          "url": "https://epaper.gmw.cn/gmrb/html/content/202701/01/content_34421.html",
+          "date": "2027-01-01",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "7e789b1c5602be",
+          "source": "光明日报",
+          "title": "铁路元旦假期运输启动",
+          "url": "https://epaper.gmw.cn/gmrb/html/content/202701/01/content_34432.html",
+          "date": "2027-01-01",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "172e25d654aa7e",
+          "source": "光明日报",
+          "title": "黄岩岛保护区首次发现高密度文昌鱼种群",
+          "url": "https://epaper.gmw.cn/gmrb/html/content/202701/01/content_34434.html",
+          "date": "2027-01-01",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "6fd606f266b3f5",
+          "source": "新华社",
+          "title": "2026年贺岁档电影票房超19亿元",
+          "url": "https://www.news.cn/20270101/b3b9919d8f3d43b08ebd548c2eacf82e/c.html",
+          "date": "2027-01-01",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "875bd823817950",
+          "source": "新华社",
+          "title": "一个“人”字，诠释大国胸怀担当",
+          "url": "https://www.news.cn/politics/leaders/20270101/536990ffc146407583a45fbcced590b1/c.html",
+          "date": "2027-01-01",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "87fbfff0e6a3e2",
+          "source": "新华社",
+          "title": "世界各地迎新年",
+          "url": "https://www.news.cn/photo/20270101/be93614ba57e4c7b9aa86137cf9329c1/c.html",
+          "date": "2027-01-01",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "dfe741174a3b09",
+          "source": "新华社",
+          "title": "向梦想进发 为赶路加油",
+          "url": "https://www.news.cn/politics/20270101/64863e0082314c2798051de394d541f7/c.html",
+          "date": "2027-01-01",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "8286429de70a3c",
+          "source": "新华社",
+          "title": "团结一心 拼搏进取",
+          "url": "https://www.news.cn/politics/leaders/20270101/a214748ba1fe4cdaa29597741457b176/c.html",
+          "date": "2027-01-01",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "d39e028dd7d544",
+          "source": "新华社",
+          "title": "国防部：两岸同胞要携手为实现祖国完全统一而努力",
+          "url": "https://www.news.cn/20270101/8435c883f2fd433ab1313e80ed4f8178/c.html",
+          "date": "2027-01-01",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "81eabf9dff4228",
+          "source": "新华社",
+          "title": "满怀热爱期许 追逐荣光梦想——聆听二〇二七年新年贺词",
+          "url": "https://www.news.cn/politics/leaders/20270101/8eaa5c1dd3e246b19dcf2b950ea4d09b/c.html",
+          "date": "2027-01-01",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "96f0e0102613c9",
+          "source": "新华社",
+          "title": "特朗普称尚未决定是否再袭伊朗",
+          "url": "https://www.news.cn/20270101/07a70ad1ebe74a838cd62ff950e8234b/c.html",
+          "date": "2027-01-01",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "7a285c6afa4f68",
+          "source": "新华社",
+          "title": "阿巴斯承诺巴勒斯坦2027年举行总统和立法委员会选举",
+          "url": "https://www.news.cn/20270101/53b5e8f0994a44b4adca4fa149b8d8be/c.html",
+          "date": "2027-01-01",
+          "keyword": "综合时政"
+        }
+      ],
+      "sourceStatus": [
+        {
+          "source": "新闻联播",
+          "status": "error",
+          "count": 0,
+          "duration": 6.4,
+          "message": "404 Client Error: Not Found for url: https://tv.cctv.com/lm/xwlb/day/20270101.shtml"
+        },
+        {
+          "source": "人民日报",
+          "status": "error",
+          "count": 0,
+          "duration": 4.8,
+          "message": "404 Client Error: Not Found for url: https://paper.people.com.cn/rmrb/pc/layout/202701/01/node_01.html"
+        },
+        {
+          "source": "新华社",
+          "status": "ok",
+          "count": 10,
+          "duration": 4.6
+        },
+        {
+          "source": "半月谈",
+          "status": "ok",
+          "count": 0,
+          "duration": 24.1
+        },
+        {
+          "source": "求是",
+          "status": "ok",
+          "count": 0,
+          "duration": 5.7
+        },
+        {
+          "source": "光明日报",
+          "status": "ok",
+          "count": 24,
+          "duration": 1.3
+        },
+        {
+          "source": "南方周末",
+          "status": "ok",
+          "count": 0,
+          "duration": 15.3
+        },
+        {
+          "source": "学习强国",
+          "status": "ok",
+          "count": 0,
+          "duration": 2.7
+        },
+        {
+          "source": "中国政府网",
+          "status": "ok",
+          "count": 0,
+          "duration": 7.8
+        },
+        {
+          "source": "广东发布",
+          "status": "ok",
+          "count": 0,
+          "duration": 22.9
+        }
+      ]
     }
   ],
-  "generatedAt": "2026-12-31T20:51:38+08:00"
+  "generatedAt": "2027-01-01T04:22:43+08:00"
 };
