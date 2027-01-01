@@ -291336,7 +291336,7 @@ window.CURRENT_AFFAIRS_DATA = {
       "keywords": [
         {
           "name": "习近平",
-          "count": 10
+          "count": 18
         },
         {
           "name": "十五五",
@@ -291393,18 +291393,82 @@ window.CURRENT_AFFAIRS_DATA = {
           "keyword": "习近平"
         },
         {
-          "id": "88ae28efba60fb",
-          "source": "新华社",
-          "title": "习近平总书记二〇二七年新年贺词激励全国人民带着热爱和期许走好新的征程",
-          "url": "https://www.news.cn/politics/leaders/20270101/2d436ba645f34e2fb63f88a1648a9d38/c.html",
-          "date": "2027-01-01",
-          "keyword": "习近平"
-        },
-        {
           "id": "9b5a1d10eff684",
           "source": "新华社",
           "title": "以习近平同志为核心的党中央“十五五”开局之年治国理政纪实",
           "url": "https://www.news.cn/politics/leaders/20270101/c2b0da3bbaab4dbabaa562b1731904a8/c.html",
+          "date": "2027-01-01",
+          "keyword": "习近平"
+        },
+        {
+          "id": "77f56ca2db0aad",
+          "source": "新华社",
+          "title": "聆听习近平主席新年贺词中的大国担当",
+          "url": "https://www.news.cn/politics/leaders/20270101/cda7f4306df4477da9a015223b291c97/c.html",
+          "date": "2027-01-01",
+          "keyword": "习近平"
+        },
+        {
+          "id": "1a52fd56dc189d",
+          "source": "新华社",
+          "title": "聆听习近平主席的新年祝福",
+          "url": "https://www.news.cn/video/20270101/a27806d7bc5d456fbffbc02252503f37/c.html",
+          "date": "2027-01-01",
+          "keyword": "习近平"
+        },
+        {
+          "id": "a3ee9c9966809a",
+          "source": "新闻联播",
+          "title": "《求是》杂志发表习近平总书记重要文章《深入学习贯彻党的二十届五中全会精神》",
+          "url": "https://tv.cctv.com/2027/01/01/VIDEAg7KHN0K52qmspBkZJ1m270101.shtml",
+          "date": "2027-01-01",
+          "keyword": "习近平"
+        },
+        {
+          "id": "6681696237b229",
+          "source": "新闻联播",
+          "title": "习近平向瑞士新任联邦主席致贺电",
+          "url": "https://tv.cctv.com/2027/01/01/VIDE10jkuEX3Xpsim01xp2la270101.shtml",
+          "date": "2027-01-01",
+          "keyword": "习近平"
+        },
+        {
+          "id": "1947d3ddcb4b4b",
+          "source": "新闻联播",
+          "title": "加强国际传播能力建设 为深化文明交流互鉴 推动构建人类命运共同体作出新贡献——习近平总书记致信祝贺中国国际电视台开播10周年引发热烈反响",
+          "url": "https://tv.cctv.com/2027/01/01/VIDEKmimn4EqVXnOAKPUPBuV270101.shtml",
+          "date": "2027-01-01",
+          "keyword": "习近平"
+        },
+        {
+          "id": "d2c7c54a29fd95",
+          "source": "新闻联播",
+          "title": "团结一心拼搏进取 走好新的长征路——习近平主席二〇二七年新年贺词引发热烈反响",
+          "url": "https://tv.cctv.com/2027/01/01/VIDElWnUiqNhkXSr9kXJqin1270101.shtml",
+          "date": "2027-01-01",
+          "keyword": "习近平"
+        },
+        {
+          "id": "6cebe6fb6dde01",
+          "source": "新闻联播",
+          "title": "电视专题片《续写中国奇迹新篇章——习近平总书记2026年治国理政纪实》今晚播出",
+          "url": "https://tv.cctv.com/2027/01/01/VIDEIVNjnADW6ULAfSXR3L8C270101.shtml",
+          "date": "2027-01-01",
+          "keyword": "习近平"
+        },
+        {
+          "id": "5a5e4e6e353ea1",
+          "source": "新闻联播",
+          "title": "立己达人美美与共 携手同行共创未来——国际人士高度评价习近平主席二〇二七年新年贺词",
+          "url": "https://tv.cctv.com/2027/01/01/VIDEiOmW76fnfplXABWNy9V7270101.shtml",
+          "date": "2027-01-01",
+          "keyword": "习近平"
+        },
+        {
+          "id": "63c6efa98015e6",
+          "source": "求是",
+          "title": "【新闻联播】《求是》杂志发表习近平总书记重要文章《深入学习贯彻党的二十届五中全会精神》",
+          "url": "https://www.qstheory.cn/20270101/7234c68121e843e598a7dd9f04f62d8c/c.html",
           "date": "2027-01-01",
           "keyword": "习近平"
         },
@@ -291423,6 +291487,14 @@ window.CURRENT_AFFAIRS_DATA = {
           "url": "https://www.qstheory.cn/20270101/f1d312b250b64a0a9bb8d0ff6099d220/c.html",
           "date": "2027-01-01",
           "keyword": "习近平"
+        },
+        {
+          "id": "94aea305c373e3",
+          "source": "中国政府网",
+          "title": "刘国中在北京调研农业普查工作时强调 精心组织开展现场登记 高质量完成农业普查任务",
+          "url": "https://www.gov.cn/yaowen/liebiao/202701/content_7090349.htm",
+          "date": "2027-01-01",
+          "keyword": "综合时政"
         },
         {
           "id": "69b7ba9150db94",
@@ -291745,6 +291817,14 @@ window.CURRENT_AFFAIRS_DATA = {
           "keyword": "综合时政"
         },
         {
+          "id": "543103354e764f",
+          "source": "学习强国",
+          "title": "刘国中在北京调研农业普查工作",
+          "url": "https://www.xuexi.cn/lgpage/detail/index.html?id=6381549962518845755&item_id=6381549962518845755",
+          "date": "2027-01-01",
+          "keyword": "综合时政"
+        },
+        {
           "id": "4efeba1ecaf3dd",
           "source": "广东发布",
           "title": "全国政协举行新年茶话会",
@@ -291757,6 +291837,22 @@ window.CURRENT_AFFAIRS_DATA = {
           "source": "广东发布",
           "title": "李强主持召开国务院常务会议 部署“两重”建设有关工作等",
           "url": "https://www.gd.gov.cn/gdywdt/gdyw/content/post_5013269.html",
+          "date": "2027-01-01",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "3c9037bb63999e",
+          "source": "新华社",
+          "title": "1日预计超2亿人次出行",
+          "url": "https://www.news.cn/politics/20270101/d063f0e223ee47d990f1dab187ada59f/c.html",
+          "date": "2027-01-01",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "ec981b48edb211",
+          "source": "新华社",
+          "title": "1月1日全国铁路预计发送旅客1888万人次",
+          "url": "https://www.news.cn/20270101/628950289f104aa1af0ac8ad683fec49/c.html",
           "date": "2027-01-01",
           "keyword": "综合时政"
         },
@@ -291793,18 +291889,18 @@ window.CURRENT_AFFAIRS_DATA = {
           "keyword": "综合时政"
         },
         {
-          "id": "6fd606f266b3f5",
+          "id": "abcf3b6191ca9b",
           "source": "新华社",
-          "title": "2026年贺岁档电影票房超19亿元",
-          "url": "https://www.news.cn/20270101/b3b9919d8f3d43b08ebd548c2eacf82e/c.html",
+          "title": "2026年访港旅客超5500万人次",
+          "url": "https://www.news.cn/20270101/7b1a1ca69856429fa6254edfbf9d7b67/c.html",
           "date": "2027-01-01",
           "keyword": "综合时政"
         },
         {
-          "id": "dbf44229a9099c",
+          "id": "a97570ea381405",
           "source": "新华社",
-          "title": "2027晨光启新",
-          "url": "https://www.news.cn/photo/20270101/55dcf094dcde452596ec8654a1f690b7/c.html",
+          "title": "2027聚力启新丨沐光赴新程",
+          "url": "https://www.news.cn/politics/20270101/2fa93e4688bd4471b64b1b3130a34762/c.html",
           "date": "2027-01-01",
           "keyword": "综合时政"
         },
@@ -291825,10 +291921,10 @@ window.CURRENT_AFFAIRS_DATA = {
           "keyword": "综合时政"
         },
         {
-          "id": "178dacb9abcaa0",
+          "id": "7d4aa83eaecd98",
           "source": "新华社",
-          "title": "一线听心声 启新向未来",
-          "url": "https://www.news.cn/politics/20270101/9dd9fd2de82d4ca89c8f47929d9dfab0/c.html",
+          "title": "一簇火，两座城，赴一场北国冰雪与青春之约",
+          "url": "https://www.news.cn/sports/20270101/8539f04e03fb446f83b833df53e30324/c.html",
           "date": "2027-01-01",
           "keyword": "综合时政"
         },
@@ -291841,42 +291937,34 @@ window.CURRENT_AFFAIRS_DATA = {
           "keyword": "综合时政"
         },
         {
-          "id": "d6b8bfca909b70",
+          "id": "dc0866bc34a593",
           "source": "新华社",
-          "title": "三部门发文 做好军人家属证发放和使用管理工作",
-          "url": "https://www.news.cn/politics/20270101/0589a1d699434ac7bc0541661e7fe79a/c.html",
+          "title": "万象更新 共赴新年",
+          "url": "https://www.news.cn/photo/20270101/7602c5930fbd4efb908b2690928f21f9/c.html",
           "date": "2027-01-01",
           "keyword": "综合时政"
         },
         {
-          "id": "2977c8a858f57c",
+          "id": "0fb445086176a8",
           "source": "新华社",
-          "title": "专访丨深化合作是推动波中经贸关系的关键",
-          "url": "https://www.news.cn/world/20270101/9b372ba666764cef8f62394ae133b50c/c.html",
+          "title": "上海口岸2026年出入境外籍人员增长19.5%",
+          "url": "https://www.news.cn/local/20270101/6cd857167b64410c8fee3176253d1a56/c.html",
           "date": "2027-01-01",
           "keyword": "综合时政"
         },
         {
-          "id": "87fbfff0e6a3e2",
+          "id": "653a451229d8dc",
           "source": "新华社",
-          "title": "世界各地迎新年",
-          "url": "https://www.news.cn/photo/20270101/be93614ba57e4c7b9aa86137cf9329c1/c.html",
+          "title": "中共一大纪念馆单日接待观众创历史新高",
+          "url": "https://www.news.cn/20270101/50718d178f2047a1ba8a514e8f95efd7/c.html",
           "date": "2027-01-01",
           "keyword": "综合时政"
         },
         {
-          "id": "90c48d50ef3bc8",
+          "id": "bc500244768731",
           "source": "新华社",
-          "title": "东极哨所新年战位见闻",
-          "url": "https://www.news.cn/politics/20270101/5616ef5dfc1747078e557308eb72c8cc/c.html",
-          "date": "2027-01-01",
-          "keyword": "综合时政"
-        },
-        {
-          "id": "0b4ed8c58e308e",
-          "source": "新华社",
-          "title": "中国使馆确认在古巴中国同胞均安全",
-          "url": "https://www.news.cn/20270101/afb56e0774ac4c559b13c532892a7547/c.html",
+          "title": "中越边境河口口岸举行2027年元旦升旗仪式",
+          "url": "https://www.news.cn/20270101/a443577de4f44bab84d4286fb1b9d807/c.html",
           "date": "2027-01-01",
           "keyword": "综合时政"
         },
@@ -291889,66 +291977,90 @@ window.CURRENT_AFFAIRS_DATA = {
           "keyword": "综合时政"
         },
         {
-          "id": "4136579028a9e5",
+          "id": "663105fbbcb2ff",
           "source": "新华社",
-          "title": "亚运的余温，让杭州更“热乎”了",
-          "url": "https://www.news.cn/20270101/8f1ab5264b5e465a94ecc82caed327c0/c.html",
+          "title": "乘势而上 迈入2027香港各界满怀期待",
+          "url": "https://www.news.cn/gangao/20270101/2a1b0074c8fc4e6d9cedaa6349a5a152/c.html",
           "date": "2027-01-01",
           "keyword": "综合时政"
         },
         {
-          "id": "3b1cc4d214e0a2",
+          "id": "dacbd200b725ba",
           "source": "新华社",
-          "title": "伊朗称捣毁一涉摩萨德武器走私网络",
-          "url": "https://www.news.cn/20270101/30f9cfa66f994e80a9d01dd49f4b3863/c.html",
+          "title": "京昆高速广绵段扩容项目全线通车",
+          "url": "https://www.news.cn/20270101/bd4222ed8e594271bb0c7316f8b3b384/c.html",
           "date": "2027-01-01",
           "keyword": "综合时政"
         },
         {
-          "id": "49f70ba46a36b3",
+          "id": "b636aa23732296",
           "source": "新华社",
-          "title": "元旦假期寒潮影响持续 南方冷意回归北方寒意加剧",
-          "url": "https://www.news.cn/politics/20270101/2f06954153a344e9b8baa4d9ca6ae726/c.html",
+          "title": "伊朗将举行地区国家外长会议",
+          "url": "https://www.news.cn/20270101/779f1ee7dfd040a79572cf26443598db/c.html",
           "date": "2027-01-01",
           "keyword": "综合时政"
         },
         {
-          "id": "2334a52f81af7c",
+          "id": "0b9b6fe9afb3fc",
           "source": "新华社",
-          "title": "刚果（金）政府与反政府联盟同意人道主义停火",
-          "url": "https://www.news.cn/world/20270101/62abdb3963684d6b91e7480931fc6b34/c.html",
+          "title": "会宁灾区新年第一天：烟火升腾 暖意相伴",
+          "url": "https://www.news.cn/local/20270101/f4e1d6eb9eca4acf94298693182971ea/c.html",
           "date": "2027-01-01",
           "keyword": "综合时政"
         },
         {
-          "id": "73eba728d94f01",
+          "id": "677cae2caaf546",
           "source": "新华社",
-          "title": "北京加快分级诊疗 鼓励社区开展儿科、血透等服务",
-          "url": "https://www.news.cn/local/20270101/302bbaf6c99a4e88be701130217f0045/c.html",
+          "title": "元旦启新 欢度假期",
+          "url": "https://www.news.cn/photo/20270101/f88fd3f641094e00961fff2dade4acc6/c.html",
           "date": "2027-01-01",
           "keyword": "综合时政"
         },
         {
-          "id": "122aa552ad65ec",
+          "id": "08ff47fddffdaf",
           "source": "新华社",
-          "title": "古巴国家主席：可通过相互尊重的对话处理古美矛盾",
-          "url": "https://www.news.cn/20270101/559525164f7f426a88cbc322e1db62bf/c.html",
+          "title": "冰雪赴新约 长春大冬会火炬传递启动",
+          "url": "https://www.news.cn/sports/20270101/63e6261cfd3f408f9011c8dbbdef0d23/c.html",
           "date": "2027-01-01",
           "keyword": "综合时政"
         },
         {
-          "id": "dfe741174a3b09",
+          "id": "717cea857fb003",
           "source": "新华社",
-          "title": "向梦想进发 为赶路加油",
-          "url": "https://www.news.cn/politics/20270101/64863e0082314c2798051de394d541f7/c.html",
+          "title": "刘国中在北京调研农业普查工作",
+          "url": "https://www.news.cn/politics/leaders/20270101/8eaca73080854057be651b8ace6e08f6/c.html",
           "date": "2027-01-01",
           "keyword": "综合时政"
         },
         {
-          "id": "a2bcd3ef81f757",
+          "id": "8067a0a934c614",
           "source": "新华社",
-          "title": "告别百万元定价 “抗癌针”医保支付新标准落地实施",
-          "url": "https://www.news.cn/20270101/d929be8f67c0494e8ea96ad99e1a3e38/c.html",
+          "title": "劳尔·卡斯特罗：古巴将团结一致克服障碍",
+          "url": "https://www.news.cn/20270101/088a47088080448ca90bfdabcab5d3e4/c.html",
+          "date": "2027-01-01",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "141a1b96ded9d9",
+          "source": "新华社",
+          "title": "印尼中苏拉威西省洪水致5人死亡",
+          "url": "https://www.news.cn/20270101/abf7e409b58a48b0b47d9b41db652ef1/c.html",
+          "date": "2027-01-01",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "913a8927ec0f2b",
+          "source": "新华社",
+          "title": "台胞返乡 福马“小三通”进入新年客流旺季",
+          "url": "https://www.news.cn/tw/20270101/d05aceb8abc44f02bf601ce47b3d1829/c.html",
+          "date": "2027-01-01",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "27daff4713df13",
+          "source": "新华社",
+          "title": "各地群众喜迎2027新年",
+          "url": "https://www.news.cn/politics/20270101/550826eab40b408babf83faa96e6f56f/c.html",
           "date": "2027-01-01",
           "keyword": "综合时政"
         },
@@ -291961,14 +292073,6 @@ window.CURRENT_AFFAIRS_DATA = {
           "keyword": "综合时政"
         },
         {
-          "id": "65e7e991bd2175",
-          "source": "新华社",
-          "title": "回眸2026，那些难忘的“星月童话”",
-          "url": "https://www.news.cn/20270101/896b3616cd1b453e886ca110cc30ccb7/c.html",
-          "date": "2027-01-01",
-          "keyword": "综合时政"
-        },
-        {
           "id": "8286429de70a3c",
           "source": "新华社",
           "title": "团结一心 拼搏进取",
@@ -291977,66 +292081,50 @@ window.CURRENT_AFFAIRS_DATA = {
           "keyword": "综合时政"
         },
         {
-          "id": "d39e028dd7d544",
+          "id": "09eccc8ab7003c",
           "source": "新华社",
-          "title": "国防部：两岸同胞要携手为实现祖国完全统一而努力",
-          "url": "https://www.news.cn/20270101/8435c883f2fd433ab1313e80ed4f8178/c.html",
+          "title": "国家统计局2027年将继续组织开展劳动力调查",
+          "url": "https://www.news.cn/fortune/20270101/f0a3ec7524004fd1ad6dd0ec4bc73976/c.html",
           "date": "2027-01-01",
           "keyword": "综合时政"
         },
         {
-          "id": "cbeb4109f46846",
+          "id": "98796f60a15f14",
           "source": "新华社",
-          "title": "在场丨在2026次列车上迎接2027",
-          "url": "https://www.news.cn/politics/20270101/a0bcb6572bbf4d8aa5a9ca0ccec8d8c9/c.html",
+          "title": "学习进行时丨新年贺词创意壁纸",
+          "url": "https://www.news.cn/politics/xxjxs/20270101/855f75dece2b4e12b9e4fc5d98150a89/c.html",
           "date": "2027-01-01",
           "keyword": "综合时政"
         },
         {
-          "id": "da23c59f75ea2b",
+          "id": "d0f25ac0c12514",
           "source": "新华社",
-          "title": "多彩活动 欢乐跨年",
-          "url": "https://www.news.cn/photo/20270101/b2b9ffb709a34ad6baccc32e2348c3a5/c.html",
+          "title": "建军百年的第一缕晨光丨青春闪耀在西陲国门",
+          "url": "https://www.news.cn/politics/20270101/6c86ce5b65ea4616aaae41978ff1acb8/c.html",
           "date": "2027-01-01",
           "keyword": "综合时政"
         },
         {
-          "id": "d7e7e5bce2e67d",
+          "id": "d2ad515e4974a2",
           "source": "新华社",
-          "title": "天安门广场举行元旦升旗仪式",
-          "url": "https://www.news.cn/photo/20270101/0f808bf23aa94bafafdf439d9678ba1b/c.html",
+          "title": "我国2026年电影总票房超341亿元",
+          "url": "https://www.news.cn/20270101/2a8a1671fa924443a043f7c7f8a5b198/c.html",
           "date": "2027-01-01",
           "keyword": "综合时政"
         },
         {
-          "id": "db7debbc4959e5",
+          "id": "6b1b97a304403b",
           "source": "新华社",
-          "title": "定格日照金山 在丽江赴一场雪山之约",
-          "url": "http://www.yn.news.cn/20270101/2b34096c912444329ef02d23cb7a5257/c.html",
+          "title": "文旅新探·冰雪游龙江丨在抚远，迎接新年第一缕阳光",
+          "url": "https://www.news.cn/politics/20270101/6d3d90241c42460cb68fba35bab55539/c.html",
           "date": "2027-01-01",
           "keyword": "综合时政"
         },
         {
-          "id": "3770da7f46ad1e",
+          "id": "e2937b11b4f27b",
           "source": "新华社",
-          "title": "建军百年的第一缕晨光丨火箭军某部官兵、",
-          "url": "https://www.news.cn/politics/20270101/6d87b9dea4f3489fa0f1d88990228f51/c.html",
-          "date": "2027-01-01",
-          "keyword": "综合时政"
-        },
-        {
-          "id": "236881e6d84dbd",
-          "source": "新华社",
-          "title": "悉尼：烟花庆新年",
-          "url": "https://www.news.cn/world/20270101/658c86fe7b8e45e1afe20b8402809fe5/c.html",
-          "date": "2027-01-01",
-          "keyword": "综合时政"
-        },
-        {
-          "id": "58ab5401c9f021",
-          "source": "新华社",
-          "title": "挪威将担任2027年欧安组织轮值主席国",
-          "url": "https://www.news.cn/20270101/21f5243ccd674fe3bc4266f3eb7afe13/c.html",
+          "title": "新华社七大总分社社长观天下风云",
+          "url": "https://www.news.cn/world/20270101/65dc4f396e9145289e385323077060c4/c.html",
           "date": "2027-01-01",
           "keyword": "综合时政"
         },
@@ -292049,10 +292137,10 @@ window.CURRENT_AFFAIRS_DATA = {
           "keyword": "综合时政"
         },
         {
-          "id": "41c1545827234f",
+          "id": "f75781f6d5ba4e",
           "source": "新华社",
-          "title": "新华社权威快报丨我国2026年电影总票房为341.1亿元",
-          "url": "https://www.news.cn/politics/20270101/2ad9aa3ae3524385bc3169ce14d84372/c.html",
+          "title": "新年新起点，他们早已出发",
+          "url": "https://www.news.cn/politics/20270101/8941e6c8250440ed8e3bbfb71567148a/c.html",
           "date": "2027-01-01",
           "keyword": "综合时政"
         },
@@ -292065,26 +292153,42 @@ window.CURRENT_AFFAIRS_DATA = {
           "keyword": "综合时政"
         },
         {
-          "id": "d91f557c1226b9",
+          "id": "d32099062f9bd4",
           "source": "新华社",
-          "title": "权威快报丨我国2026年电影总票房为341.1亿元",
-          "url": "https://www.news.cn/20270101/471562fda8844794aaa86083f9d18d92/c.html",
+          "title": "新年贺词里的民生牵挂",
+          "url": "https://www.news.cn/20270101/3ee362829c5b41e9b7d5506eb3319765/c.html",
           "date": "2027-01-01",
           "keyword": "综合时政"
         },
         {
-          "id": "0d501aa0f6ac61",
+          "id": "83e4d6df347c81",
           "source": "新华社",
-          "title": "法国发生新年篝火爆燃致20人受伤",
-          "url": "https://www.news.cn/world/20270101/19de5eca08d14a218f2608eafe1023e9/c.html",
+          "title": "新年首发 重庆中欧班列驶向欧洲",
+          "url": "https://www.news.cn/photo/20270101/d4a2f3ce42974e2f8a11a0b2ed9b5130/c.html",
           "date": "2027-01-01",
           "keyword": "综合时政"
         },
         {
-          "id": "e1026796854dc4",
+          "id": "9f9f065bab8ed1",
           "source": "新华社",
-          "title": "泽连斯基解除扎卢日内驻英大使等职务",
-          "url": "https://www.news.cn/20270101/3397127089a446aab753014b31f4790c/c.html",
+          "title": "法国北部新年篝火发生爆燃 约20人受伤",
+          "url": "https://www.news.cn/20270101/0e78cb3d61554b7b9d7e401fad0f4d60/c.html",
+          "date": "2027-01-01",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "56663713a19015",
+          "source": "新华社",
+          "title": "浙江安吉白茶有了“法律护身符”",
+          "url": "https://www.news.cn/20270101/7198f3d88b034317a7375f9d4e2ae412/c.html",
+          "date": "2027-01-01",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "571b98bd486711",
+          "source": "新华社",
+          "title": "港珠澳大桥举行三地联合升旗仪式",
+          "url": "https://www.news.cn/20270101/26fcba9862da4fe79c7911db48abba85/c.html",
           "date": "2027-01-01",
           "keyword": "综合时政"
         },
@@ -292097,98 +292201,138 @@ window.CURRENT_AFFAIRS_DATA = {
           "keyword": "综合时政"
         },
         {
-          "id": "96f0e0102613c9",
+          "id": "88ae28efba60fb",
           "source": "新华社",
-          "title": "特朗普称尚未决定是否再袭伊朗",
-          "url": "https://www.news.cn/20270101/07a70ad1ebe74a838cd62ff950e8234b/c.html",
+          "title": "激励全国人民带着热爱和期许走好新的征程",
+          "url": "https://www.news.cn/politics/leaders/20270101/2d436ba645f34e2fb63f88a1648a9d38/c.html",
           "date": "2027-01-01",
           "keyword": "综合时政"
         },
         {
-          "id": "5e46711a92d2b0",
+          "id": "e7b9166ca844fc",
           "source": "新华社",
-          "title": "特朗普称暂无对伊朗“迫在眉睫”的行动计划",
-          "url": "https://www.news.cn/world/20270101/21a79252ff4f4ef0a16128e3ee6e07b8/c.html",
+          "title": "第一观察丨总书记旗帜鲜明回答全面从严治党“五问”",
+          "url": "https://www.news.cn/politics/leaders/20270101/5a72606c90444f95a54c18759229c9b3/c.html",
           "date": "2027-01-01",
           "keyword": "综合时政"
         },
         {
-          "id": "2e3a08e143910f",
+          "id": "dd3d9782641cc4",
           "source": "新华社",
-          "title": "登高岗什卡，踏雪迎新年",
-          "url": "https://www.news.cn/20270101/8364193c9f36486aa5f5cd39b0a57e79/c.html",
+          "title": "第四次全国农业普查现场登记工作全面展开",
+          "url": "https://www.news.cn/photo/20270101/7cff739c6c3a40849ccc6920a5f9a589/c.html",
           "date": "2027-01-01",
           "keyword": "综合时政"
         },
         {
-          "id": "e0355eaae73156",
+          "id": "1d09d91449e5c9",
           "source": "新华社",
-          "title": "美国白宫宣布对加拿大乘用车加征关税",
-          "url": "https://www.news.cn/world/20270101/8dd1cfd2f11b4871986b2f638cc8931b/c.html",
+          "title": "美国再次批准太空数据中心项目",
+          "url": "https://www.news.cn/20270101/c6ec850df54e4bbebca1c462caf5083b/c.html",
           "date": "2027-01-01",
           "keyword": "综合时政"
         },
         {
-          "id": "cd75c9d2cfbdd4",
+          "id": "4bf5e94cc07911",
           "source": "新华社",
-          "title": "胡塞武装媒体：沙特空袭也门塞利夫港致4人死亡",
-          "url": "https://www.news.cn/20270101/168a8f9049f9444eaadbba419800766d/c.html",
+          "title": "胡塞武装媒体称沙特空袭也门致10人死亡",
+          "url": "https://www.news.cn/20270101/5ae33870634a448e95e974ec7e3e142c/c.html",
           "date": "2027-01-01",
           "keyword": "综合时政"
         },
         {
-          "id": "262d27631b77eb",
+          "id": "d79f0540375530",
           "source": "新华社",
-          "title": "观唐摹《万岁通天帖》 赴千年笔墨之约",
-          "url": "https://www.news.cn/politics/20270101/d0dbc95fe9684ab09c555d12cdf14fb7/c.html",
+          "title": "西昭高速为何牵动人心？一起去大凉山深处寻找答案",
+          "url": "https://www.news.cn/local/20270101/a072f24ab4d948aa91f45efbba2d1803/c.html",
           "date": "2027-01-01",
           "keyword": "综合时政"
         },
         {
-          "id": "5b081b733fee02",
+          "id": "77cec0af9e913b",
           "source": "新华社",
-          "title": "金正恩向古巴国家主席致贺电",
-          "url": "https://www.news.cn/20270101/7e81534697154460b7ce7ae9665eefbd/c.html",
+          "title": "超341亿元 三个关键词看2026年中国电影市场",
+          "url": "https://www.news.cn/fortune/20270101/461e7bb5b38a4656af42cadcdd5da56b/c.html",
           "date": "2027-01-01",
           "keyword": "综合时政"
         },
         {
-          "id": "d813be3b640b67",
+          "id": "8889c786801c67",
           "source": "新华社",
-          "title": "铁路12306优化候补购票功能",
-          "url": "https://www.news.cn/politics/20270101/9f95326996d34b55af9f8ed8b5638e9c/c.html",
+          "title": "铁路预计发送1888万人次",
+          "url": "https://www.news.cn/fortune/20270101/c54027a34e0d4d9e8bc266d0550ffb5f/c.html",
           "date": "2027-01-01",
           "keyword": "综合时政"
         },
         {
-          "id": "696c23c6fed8dd",
+          "id": "4d9fe1d196a686",
+          "source": "新华社",
+          "title": "镜观中国丨在第一缕晨光中奔赴新程",
+          "url": "https://www.news.cn/politics/20270101/670859be8cad4db89295abfc022e9008/c.html",
+          "date": "2027-01-01",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "5d0fdba4e5b6d9",
           "source": "新华社",
           "title": "长春大冬会火炬传递启动",
-          "url": "https://www.news.cn/sports/20270101/cfb0e5740ea9405993cb17d7277595e3/c.html",
+          "url": "https://www.news.cn/20270101/07c07a9590df48598e317f7d0a4bfa4a/c.html",
           "date": "2027-01-01",
           "keyword": "综合时政"
         },
         {
-          "id": "7a285c6afa4f68",
+          "id": "fdaf6dabebd405",
           "source": "新华社",
-          "title": "阿巴斯承诺巴勒斯坦2027年举行总统和立法委员会选举",
-          "url": "https://www.news.cn/20270101/53b5e8f0994a44b4adca4fa149b8d8be/c.html",
+          "title": "阳光洒在青春的脸庞上",
+          "url": "https://www.news.cn/politics/20270101/a15e5e756e674ea39eee9c5e7537c8af/c.html",
           "date": "2027-01-01",
           "keyword": "综合时政"
         },
         {
-          "id": "7cec704e0cba29",
-          "source": "新华社",
-          "title": "零下十度，天安门广场这一幕让人热血沸腾",
-          "url": "https://www.news.cn/local/20270101/58baa55873a4405098d983abf4e5f47f/c.html",
+          "id": "712195fbf00f78",
+          "source": "新闻联播",
+          "title": "《新闻联播》 20270101 19:00",
+          "url": "https://tv.cctv.com/2027/01/01/VIDEKW6pE1xVbwydbRDgmjs3270101.shtml",
           "date": "2027-01-01",
           "keyword": "综合时政"
         },
         {
-          "id": "e930598e2e4af2",
-          "source": "新华社",
-          "title": "高速通到大凉山深处的三河村",
-          "url": "https://www.news.cn/20270101/4d34bbee6b034d239f2d8c5b52b3c8be/c.html",
+          "id": "22e731f5787488",
+          "source": "新闻联播",
+          "title": "北京天安门广场隆重举行2027年元旦升国旗仪式",
+          "url": "https://tv.cctv.com/2027/01/01/VIDEdgUFlyVV7DvWlUT8Nelk270101.shtml",
+          "date": "2027-01-01",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "c24a87e66d2697",
+          "source": "新闻联播",
+          "title": "国内联播快讯",
+          "url": "https://tv.cctv.com/2027/01/01/VIDEvwfMP6oCXFx2678ir0vg270101.shtml",
+          "date": "2027-01-01",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "9110c70d7be474",
+          "source": "新闻联播",
+          "title": "国际联播快讯",
+          "url": "https://tv.cctv.com/2027/01/01/VIDEiQWSlxlF8BuZON7ZqN5x270101.shtml",
+          "date": "2027-01-01",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "730e2e75402d88",
+          "source": "新闻联播",
+          "title": "天南地北迎新年 喜气洋洋庆元旦",
+          "url": "https://tv.cctv.com/2027/01/01/VIDESMGcGjTK79sO96mQOblh270101.shtml",
+          "date": "2027-01-01",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "b5a535c9651c54",
+          "source": "新闻联播",
+          "title": "央视快评：积聚奋发向上的力量 成就每个人的荣光和梦想",
+          "url": "https://tv.cctv.com/2027/01/01/VIDEfLPdqx2lr2AOd3d37J2E270101.shtml",
           "date": "2027-01-01",
           "keyword": "综合时政"
         }
@@ -292196,67 +292340,66 @@ window.CURRENT_AFFAIRS_DATA = {
       "sourceStatus": [
         {
           "source": "新闻联播",
-          "status": "error",
-          "count": 0,
-          "duration": 36.6,
-          "message": "404 Client Error: Not Found for url: https://tv.cctv.com/lm/xwlb/day/20270101.shtml"
+          "status": "ok",
+          "count": 12,
+          "duration": 0.6
         },
         {
           "source": "人民日报",
           "status": "ok",
           "count": 17,
-          "duration": 3.1
+          "duration": 3.0
         },
         {
           "source": "新华社",
           "status": "ok",
-          "count": 57,
-          "duration": 5.4
+          "count": 60,
+          "duration": 1.9
         },
         {
           "source": "半月谈",
           "status": "ok",
           "count": 1,
-          "duration": 15.5
+          "duration": 19.9
         },
         {
           "source": "求是",
           "status": "ok",
-          "count": 2,
-          "duration": 6.2
+          "count": 3,
+          "duration": 6.0
         },
         {
           "source": "光明日报",
           "status": "ok",
           "count": 24,
-          "duration": 2.2
+          "duration": 1.0
         },
         {
           "source": "南方周末",
           "status": "ok",
           "count": 0,
-          "duration": 14.9
+          "duration": 17.6
         },
         {
           "source": "学习强国",
           "status": "ok",
-          "count": 1,
-          "duration": 3.3
+          "count": 2,
+          "duration": 2.3
         },
         {
           "source": "中国政府网",
           "status": "ok",
-          "count": 2,
-          "duration": 10.0
+          "count": 3,
+          "duration": 8.5
         },
         {
           "source": "广东发布",
           "status": "ok",
           "count": 2,
-          "duration": 22.5
+          "duration": 18.8
         }
       ]
     }
   ],
-  "generatedAt": "2027-01-01T12:57:21+08:00"
+  "generatedAt": "2027-01-01T21:22:32+08:00"
 };
