@@ -291336,10 +291336,18 @@ window.CURRENT_AFFAIRS_DATA = {
       "keywords": [
         {
           "name": "习近平",
-          "count": 2
+          "count": 3
         }
       ],
       "articles": [
+        {
+          "id": "3c2d7b0a4a8301",
+          "source": "人民日报",
+          "title": "国家主席习近平发表二〇二七年新年贺词",
+          "url": "https://paper.people.com.cn/rmrb/pc/content/202701/01/content_30201507.html",
+          "date": "2027-01-01",
+          "keyword": "习近平"
+        },
         {
           "id": "92a9ff3e956d63",
           "source": "光明日报",
@@ -291355,6 +291363,134 @@ window.CURRENT_AFFAIRS_DATA = {
           "url": "https://www.news.cn/politics/leaders/20270101/2d436ba645f34e2fb63f88a1648a9d38/c.html",
           "date": "2027-01-01",
           "keyword": "习近平"
+        },
+        {
+          "id": "69b7ba9150db94",
+          "source": "人民日报",
+          "title": "​中华人民共和国主席令",
+          "url": "https://paper.people.com.cn/rmrb/pc/content/202701/01/content_30201521.html",
+          "date": "2027-01-01",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "68f14fc3389a79",
+          "source": "人民日报",
+          "title": "中俄两国元首互致新年贺电",
+          "url": "https://paper.people.com.cn/rmrb/pc/content/202701/01/content_30201509.html",
+          "date": "2027-01-01",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "640567feeba9c5",
+          "source": "人民日报",
+          "title": "全国政协举行新年茶话会",
+          "url": "https://paper.people.com.cn/rmrb/pc/content/202701/01/content_30201510.html",
+          "date": "2027-01-01",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "950aa1ac7f612f",
+          "source": "人民日报",
+          "title": "公布《国务院关于修改和废止部分行政法规的决定》",
+          "url": "https://paper.people.com.cn/rmrb/pc/content/202701/01/content_30201524.html",
+          "date": "2027-01-01",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "a034926118aed8",
+          "source": "人民日报",
+          "title": "加强国际传播能力建设创新传播载体和方式 展现可信可爱可敬的中国形象",
+          "url": "https://paper.people.com.cn/rmrb/pc/content/202701/01/content_30201508.html",
+          "date": "2027-01-01",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "2a6b71aea829e6",
+          "source": "人民日报",
+          "title": "十四届全国人大常委会举行第七十九次委员长会议",
+          "url": "https://paper.people.com.cn/rmrb/pc/content/202701/01/content_30201527.html",
+          "date": "2027-01-01",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "37f8bdc130906d",
+          "source": "人民日报",
+          "title": "十四届全国人大常委会第二十六次会议在京闭幕",
+          "url": "https://paper.people.com.cn/rmrb/pc/content/202701/01/content_30201525.html",
+          "date": "2027-01-01",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "23915bed72714c",
+          "source": "人民日报",
+          "title": "在全国政协新年茶话会上的致辞",
+          "url": "https://paper.people.com.cn/rmrb/pc/content/202701/01/content_30201515.html",
+          "date": "2027-01-01",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "df304597b5b125",
+          "source": "人民日报",
+          "title": "在全国政协新年茶话会上的讲话",
+          "url": "https://paper.people.com.cn/rmrb/pc/content/202701/01/content_30201511.html",
+          "date": "2027-01-01",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "2a48fd14bdc904",
+          "source": "人民日报",
+          "title": "带着热爱和期许，一起奔赴二〇二七",
+          "url": "https://paper.people.com.cn/rmrb/pc/content/202701/01/content_30201519.html",
+          "date": "2027-01-01",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "5ad1e67a4a4a86",
+          "source": "人民日报",
+          "title": "新征程上的每一步，都凝结着大家辛勤的付出",
+          "url": "https://paper.people.com.cn/rmrb/pc/content/202701/01/content_30201513.html",
+          "date": "2027-01-01",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "a8305b636b58ec",
+          "source": "人民日报",
+          "title": "李强主持召开国务院常务会议",
+          "url": "https://paper.people.com.cn/rmrb/pc/content/202701/01/content_30201523.html",
+          "date": "2027-01-01",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "ca5306630a4614",
+          "source": "人民日报",
+          "title": "汇聚海内外中华儿女团结奋进的磅礴力量",
+          "url": "https://paper.people.com.cn/rmrb/pc/content/202701/01/content_30201514.html",
+          "date": "2027-01-01",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "3a39db7c1fb84c",
+          "source": "人民日报",
+          "title": "深入学习贯彻党的二十届五中全会精神",
+          "url": "https://paper.people.com.cn/rmrb/pc/content/202701/01/content_30201512.html",
+          "date": "2027-01-01",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "79d13acb1181f9",
+          "source": "人民日报",
+          "title": "用新的奋斗书写新的华章（社论）",
+          "url": "https://paper.people.com.cn/rmrb/pc/content/202701/01/content_30201522.html",
+          "date": "2027-01-01",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "b8bb1522a3e765",
+          "source": "人民日报",
+          "title": "贯彻党中央决策部署 立足人大职能职责抓好落实",
+          "url": "https://paper.people.com.cn/rmrb/pc/content/202701/01/content_30201526.html",
+          "date": "2027-01-01",
+          "keyword": "综合时政"
         },
         {
           "id": "6ced32a5b6c571",
@@ -291541,10 +291677,74 @@ window.CURRENT_AFFAIRS_DATA = {
           "keyword": "综合时政"
         },
         {
+          "id": "4efeba1ecaf3dd",
+          "source": "广东发布",
+          "title": "全国政协举行新年茶话会",
+          "url": "https://www.gd.gov.cn/gdywdt/ttxw/content/post_5013268.html",
+          "date": "2027-01-01",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "8973688eb77683",
+          "source": "广东发布",
+          "title": "李强主持召开国务院常务会议 部署“两重”建设有关工作等",
+          "url": "https://www.gd.gov.cn/gdywdt/gdyw/content/post_5013269.html",
+          "date": "2027-01-01",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "5483d09e2f8813",
+          "source": "新华社",
+          "title": "2026年新华社年度照片·体育新闻",
+          "url": "https://www.news.cn/photo/20270101/07536bfdc4294df38caf8f52eae490b1/c.html",
+          "date": "2027-01-01",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "544e25c8b98ca9",
+          "source": "新华社",
+          "title": "2026年新华社年度照片·国内新闻",
+          "url": "https://www.news.cn/photo/20270101/1c96a5e6d56f4385ba5418f05ecd12ad/c.html",
+          "date": "2027-01-01",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "2caf40de2ada8a",
+          "source": "新华社",
+          "title": "2026年新华社年度照片·国际新闻",
+          "url": "https://www.news.cn/photo/20270101/c4aae353bb3f49189c7a3b7b362756ac/c.html",
+          "date": "2027-01-01",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "083f5ef985ecf6",
+          "source": "新华社",
+          "title": "2026年新华社年度照片·飞阅中国",
+          "url": "https://www.news.cn/photo/20270101/76031b4077374985ab7b6214196718c5/c.html",
+          "date": "2027-01-01",
+          "keyword": "综合时政"
+        },
+        {
           "id": "6fd606f266b3f5",
           "source": "新华社",
           "title": "2026年贺岁档电影票房超19亿元",
           "url": "https://www.news.cn/20270101/b3b9919d8f3d43b08ebd548c2eacf82e/c.html",
+          "date": "2027-01-01",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "dbf44229a9099c",
+          "source": "新华社",
+          "title": "2027晨光启新",
+          "url": "https://www.news.cn/photo/20270101/55dcf094dcde452596ec8654a1f690b7/c.html",
+          "date": "2027-01-01",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "90c48d50ef3bc8",
+          "source": "新华社",
+          "title": "“火热的太阳，火热的我”",
+          "url": "https://www.news.cn/politics/20270101/5616ef5dfc1747078e557308eb72c8cc/c.html",
           "date": "2027-01-01",
           "keyword": "综合时政"
         },
@@ -291557,10 +291757,74 @@ window.CURRENT_AFFAIRS_DATA = {
           "keyword": "综合时政"
         },
         {
+          "id": "4373d3d01c7f93",
+          "source": "新华社",
+          "title": "一起奔赴2027",
+          "url": "https://www.news.cn/politics/leaders/20270101/c3169c6cc2534e629ff4bfeb32f1e7b9/c.html",
+          "date": "2027-01-01",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "d6b8bfca909b70",
+          "source": "新华社",
+          "title": "三部门发文 做好军人家属证发放和使用管理工作",
+          "url": "https://www.news.cn/politics/20270101/0589a1d699434ac7bc0541661e7fe79a/c.html",
+          "date": "2027-01-01",
+          "keyword": "综合时政"
+        },
+        {
           "id": "87fbfff0e6a3e2",
           "source": "新华社",
           "title": "世界各地迎新年",
           "url": "https://www.news.cn/photo/20270101/be93614ba57e4c7b9aa86137cf9329c1/c.html",
+          "date": "2027-01-01",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "0b4ed8c58e308e",
+          "source": "新华社",
+          "title": "中国使馆确认在古巴中国同胞均安全",
+          "url": "https://www.news.cn/20270101/afb56e0774ac4c559b13c532892a7547/c.html",
+          "date": "2027-01-01",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "4136579028a9e5",
+          "source": "新华社",
+          "title": "亚运的余温，让杭州更“热乎”了",
+          "url": "https://www.news.cn/20270101/8f1ab5264b5e465a94ecc82caed327c0/c.html",
+          "date": "2027-01-01",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "3b1cc4d214e0a2",
+          "source": "新华社",
+          "title": "伊朗称捣毁一涉摩萨德武器走私网络",
+          "url": "https://www.news.cn/20270101/30f9cfa66f994e80a9d01dd49f4b3863/c.html",
+          "date": "2027-01-01",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "49f70ba46a36b3",
+          "source": "新华社",
+          "title": "元旦假期寒潮影响持续 南方冷意回归北方寒意加剧",
+          "url": "https://www.news.cn/politics/20270101/2f06954153a344e9b8baa4d9ca6ae726/c.html",
+          "date": "2027-01-01",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "2334a52f81af7c",
+          "source": "新华社",
+          "title": "刚果（金）政府与反政府联盟同意人道主义停火",
+          "url": "https://www.news.cn/world/20270101/62abdb3963684d6b91e7480931fc6b34/c.html",
+          "date": "2027-01-01",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "122aa552ad65ec",
+          "source": "新华社",
+          "title": "古巴国家主席：可通过相互尊重的对话处理古美矛盾",
+          "url": "https://www.news.cn/20270101/559525164f7f426a88cbc322e1db62bf/c.html",
           "date": "2027-01-01",
           "keyword": "综合时政"
         },
@@ -291589,6 +291853,62 @@ window.CURRENT_AFFAIRS_DATA = {
           "keyword": "综合时政"
         },
         {
+          "id": "da23c59f75ea2b",
+          "source": "新华社",
+          "title": "多彩活动 欢乐跨年",
+          "url": "https://www.news.cn/photo/20270101/b2b9ffb709a34ad6baccc32e2348c3a5/c.html",
+          "date": "2027-01-01",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "d7e7e5bce2e67d",
+          "source": "新华社",
+          "title": "天安门广场举行元旦升旗仪式",
+          "url": "https://www.news.cn/photo/20270101/0f808bf23aa94bafafdf439d9678ba1b/c.html",
+          "date": "2027-01-01",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "3770da7f46ad1e",
+          "source": "新华社",
+          "title": "建军百年的第一缕晨光丨阳光灿烂在心头",
+          "url": "https://www.news.cn/politics/20270101/6d87b9dea4f3489fa0f1d88990228f51/c.html",
+          "date": "2027-01-01",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "236881e6d84dbd",
+          "source": "新华社",
+          "title": "悉尼：烟花庆新年",
+          "url": "https://www.news.cn/world/20270101/658c86fe7b8e45e1afe20b8402809fe5/c.html",
+          "date": "2027-01-01",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "58ab5401c9f021",
+          "source": "新华社",
+          "title": "挪威将担任2027年欧安组织轮值主席国",
+          "url": "https://www.news.cn/20270101/21f5243ccd674fe3bc4266f3eb7afe13/c.html",
+          "date": "2027-01-01",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "d91f557c1226b9",
+          "source": "新华社",
+          "title": "权威快报丨我国2026年电影总票房为341.1亿元",
+          "url": "https://www.news.cn/20270101/471562fda8844794aaa86083f9d18d92/c.html",
+          "date": "2027-01-01",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "e1026796854dc4",
+          "source": "新华社",
+          "title": "泽连斯基解除扎卢日内驻英大使等职务",
+          "url": "https://www.news.cn/20270101/3397127089a446aab753014b31f4790c/c.html",
+          "date": "2027-01-01",
+          "keyword": "综合时政"
+        },
+        {
           "id": "81eabf9dff4228",
           "source": "新华社",
           "title": "满怀热爱期许 追逐荣光梦想——聆听二〇二七年新年贺词",
@@ -291601,6 +291921,46 @@ window.CURRENT_AFFAIRS_DATA = {
           "source": "新华社",
           "title": "特朗普称尚未决定是否再袭伊朗",
           "url": "https://www.news.cn/20270101/07a70ad1ebe74a838cd62ff950e8234b/c.html",
+          "date": "2027-01-01",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "2e3a08e143910f",
+          "source": "新华社",
+          "title": "登高岗什卡，踏雪迎新年",
+          "url": "https://www.news.cn/20270101/8364193c9f36486aa5f5cd39b0a57e79/c.html",
+          "date": "2027-01-01",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "e0355eaae73156",
+          "source": "新华社",
+          "title": "美国白宫宣布对加拿大乘用车加征关税",
+          "url": "https://www.news.cn/world/20270101/8dd1cfd2f11b4871986b2f638cc8931b/c.html",
+          "date": "2027-01-01",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "cd75c9d2cfbdd4",
+          "source": "新华社",
+          "title": "胡塞武装媒体：沙特空袭也门塞利夫港致4人死亡",
+          "url": "https://www.news.cn/20270101/168a8f9049f9444eaadbba419800766d/c.html",
+          "date": "2027-01-01",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "1002565cdbabde",
+          "source": "新华社",
+          "title": "西昭高速通车 大凉山腹地添川滇大通道",
+          "url": "https://www.news.cn/20270101/a61c7b1436024c57a201d3af449e78fc/c.html",
+          "date": "2027-01-01",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "5b081b733fee02",
+          "source": "新华社",
+          "title": "金正恩向古巴国家主席致贺电",
+          "url": "https://www.news.cn/20270101/7e81534697154460b7ce7ae9665eefbd/c.html",
           "date": "2027-01-01",
           "keyword": "综合时政"
         },
@@ -291618,66 +291978,65 @@ window.CURRENT_AFFAIRS_DATA = {
           "source": "新闻联播",
           "status": "error",
           "count": 0,
-          "duration": 6.4,
+          "duration": 7.7,
           "message": "404 Client Error: Not Found for url: https://tv.cctv.com/lm/xwlb/day/20270101.shtml"
         },
         {
           "source": "人民日报",
-          "status": "error",
-          "count": 0,
-          "duration": 4.8,
-          "message": "404 Client Error: Not Found for url: https://paper.people.com.cn/rmrb/pc/layout/202701/01/node_01.html"
+          "status": "ok",
+          "count": 17,
+          "duration": 2.0
         },
         {
           "source": "新华社",
           "status": "ok",
-          "count": 10,
-          "duration": 4.6
+          "count": 36,
+          "duration": 2.0
         },
         {
           "source": "半月谈",
           "status": "ok",
           "count": 0,
-          "duration": 24.1
+          "duration": 10.2
         },
         {
           "source": "求是",
           "status": "ok",
           "count": 0,
-          "duration": 5.7
+          "duration": 6.3
         },
         {
           "source": "光明日报",
           "status": "ok",
           "count": 24,
-          "duration": 1.3
+          "duration": 1.2
         },
         {
           "source": "南方周末",
           "status": "ok",
           "count": 0,
-          "duration": 15.3
+          "duration": 14.0
         },
         {
           "source": "学习强国",
           "status": "ok",
           "count": 0,
-          "duration": 2.7
+          "duration": 2.3
         },
         {
           "source": "中国政府网",
           "status": "ok",
           "count": 0,
-          "duration": 7.8
+          "duration": 7.2
         },
         {
           "source": "广东发布",
           "status": "ok",
-          "count": 0,
-          "duration": 22.9
+          "count": 2,
+          "duration": 18.3
         }
       ]
     }
   ],
-  "generatedAt": "2027-01-01T04:22:43+08:00"
+  "generatedAt": "2027-01-01T10:32:19+08:00"
 };
