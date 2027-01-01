@@ -291336,10 +291336,30 @@
       "keywords": [
         {
           "name": "习近平",
-          "count": 3
+          "count": 10
+        },
+        {
+          "name": "十五五",
+          "count": 2
         }
       ],
       "articles": [
+        {
+          "id": "16136be262b1ea",
+          "source": "中国政府网",
+          "title": "习近平向瑞士新任联邦主席卡西斯致贺电",
+          "url": "https://www.gov.cn/yaowen/liebiao/202701/content_7090344.htm",
+          "date": "2027-01-01",
+          "keyword": "习近平"
+        },
+        {
+          "id": "33dac080089b8b",
+          "source": "中国政府网",
+          "title": "以习近平同志为核心的党中央“十五五”开局之年治国理政纪实",
+          "url": "https://www.gov.cn/yaowen/liebiao/202701/content_7090340.htm",
+          "date": "2027-01-01",
+          "keyword": "习近平"
+        },
         {
           "id": "3c2d7b0a4a8301",
           "source": "人民日报",
@@ -291357,10 +291377,50 @@
           "keyword": "习近平"
         },
         {
+          "id": "e811a206ec1a2d",
+          "source": "学习强国",
+          "title": "习近平向瑞士新任联邦主席卡西斯致贺电",
+          "url": "https://www.xuexi.cn/lgpage/detail/index.html?id=15477155506105436400&item_id=15477155506105436400",
+          "date": "2027-01-01",
+          "keyword": "习近平"
+        },
+        {
+          "id": "b268f8c8f8e7ab",
+          "source": "新华社",
+          "title": "习近平向瑞士新任联邦主席卡西斯致贺电",
+          "url": "https://www.news.cn/politics/leaders/20270101/f0992637f77e4737b5a1e903bc7cf213/c.html",
+          "date": "2027-01-01",
+          "keyword": "习近平"
+        },
+        {
           "id": "88ae28efba60fb",
           "source": "新华社",
           "title": "习近平总书记二〇二七年新年贺词激励全国人民带着热爱和期许走好新的征程",
           "url": "https://www.news.cn/politics/leaders/20270101/2d436ba645f34e2fb63f88a1648a9d38/c.html",
+          "date": "2027-01-01",
+          "keyword": "习近平"
+        },
+        {
+          "id": "9b5a1d10eff684",
+          "source": "新华社",
+          "title": "以习近平同志为核心的党中央“十五五”开局之年治国理政纪实",
+          "url": "https://www.news.cn/politics/leaders/20270101/c2b0da3bbaab4dbabaa562b1731904a8/c.html",
+          "date": "2027-01-01",
+          "keyword": "习近平"
+        },
+        {
+          "id": "21fe08cc6fa975",
+          "source": "求是",
+          "title": "习近平向瑞士新任联邦主席卡西斯致贺电",
+          "url": "https://www.qstheory.cn/20270101/74706ac36e5c4c37a53cf621ceaff573/c.html",
+          "date": "2027-01-01",
+          "keyword": "习近平"
+        },
+        {
+          "id": "740fade5c0038a",
+          "source": "求是",
+          "title": "习近平总书记贺信为国际传播事业发展指明方向",
+          "url": "https://www.qstheory.cn/20270101/f1d312b250b64a0a9bb8d0ff6099d220/c.html",
           "date": "2027-01-01",
           "keyword": "习近平"
         },
@@ -291677,6 +291737,14 @@
           "keyword": "综合时政"
         },
         {
+          "id": "9d8c2f70d4b919",
+          "source": "半月谈",
+          "title": "​从“改得了”到“用得好”：农村改厕进入“下半场”",
+          "url": "http://www.banyuetan.org/dfgc/detail/20270101/1000200033136151798771331752024255_1.html",
+          "date": "2027-01-01",
+          "keyword": "综合时政"
+        },
+        {
           "id": "4efeba1ecaf3dd",
           "source": "广东发布",
           "title": "全国政协举行新年茶话会",
@@ -291741,10 +291809,10 @@
           "keyword": "综合时政"
         },
         {
-          "id": "90c48d50ef3bc8",
+          "id": "5b6a7bf7094d04",
           "source": "新华社",
-          "title": "“火热的太阳，火热的我”",
-          "url": "https://www.news.cn/politics/20270101/5616ef5dfc1747078e557308eb72c8cc/c.html",
+          "title": "3名航天员在中国空间站为全国人民送上新年祝福",
+          "url": "https://www.news.cn/politics/20270101/e99329d23f77445aa6c02c0207a874e6/c.html",
           "date": "2027-01-01",
           "keyword": "综合时政"
         },
@@ -291753,6 +291821,14 @@
           "source": "新华社",
           "title": "一个“人”字，诠释大国胸怀担当",
           "url": "https://www.news.cn/politics/leaders/20270101/536990ffc146407583a45fbcced590b1/c.html",
+          "date": "2027-01-01",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "178dacb9abcaa0",
+          "source": "新华社",
+          "title": "一线听心声 启新向未来",
+          "url": "https://www.news.cn/politics/20270101/9dd9fd2de82d4ca89c8f47929d9dfab0/c.html",
           "date": "2027-01-01",
           "keyword": "综合时政"
         },
@@ -291773,6 +291849,14 @@
           "keyword": "综合时政"
         },
         {
+          "id": "2977c8a858f57c",
+          "source": "新华社",
+          "title": "专访丨深化合作是推动波中经贸关系的关键",
+          "url": "https://www.news.cn/world/20270101/9b372ba666764cef8f62394ae133b50c/c.html",
+          "date": "2027-01-01",
+          "keyword": "综合时政"
+        },
+        {
           "id": "87fbfff0e6a3e2",
           "source": "新华社",
           "title": "世界各地迎新年",
@@ -291781,10 +291865,26 @@
           "keyword": "综合时政"
         },
         {
+          "id": "90c48d50ef3bc8",
+          "source": "新华社",
+          "title": "东极哨所新年战位见闻",
+          "url": "https://www.news.cn/politics/20270101/5616ef5dfc1747078e557308eb72c8cc/c.html",
+          "date": "2027-01-01",
+          "keyword": "综合时政"
+        },
+        {
           "id": "0b4ed8c58e308e",
           "source": "新华社",
           "title": "中国使馆确认在古巴中国同胞均安全",
           "url": "https://www.news.cn/20270101/afb56e0774ac4c559b13c532892a7547/c.html",
+          "date": "2027-01-01",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "51a3906d1dea2e",
+          "source": "新华社",
+          "title": "为汽车安全划红线 车门把手、辅助驾驶国标实施",
+          "url": "https://www.news.cn/politics/20270101/1234e023b04944bda35b6eb9883ffce9/c.html",
           "date": "2027-01-01",
           "keyword": "综合时政"
         },
@@ -291821,6 +291921,14 @@
           "keyword": "综合时政"
         },
         {
+          "id": "73eba728d94f01",
+          "source": "新华社",
+          "title": "北京加快分级诊疗 鼓励社区开展儿科、血透等服务",
+          "url": "https://www.news.cn/local/20270101/302bbaf6c99a4e88be701130217f0045/c.html",
+          "date": "2027-01-01",
+          "keyword": "综合时政"
+        },
+        {
           "id": "122aa552ad65ec",
           "source": "新华社",
           "title": "古巴国家主席：可通过相互尊重的对话处理古美矛盾",
@@ -291833,6 +291941,30 @@
           "source": "新华社",
           "title": "向梦想进发 为赶路加油",
           "url": "https://www.news.cn/politics/20270101/64863e0082314c2798051de394d541f7/c.html",
+          "date": "2027-01-01",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "a2bcd3ef81f757",
+          "source": "新华社",
+          "title": "告别百万元定价 “抗癌针”医保支付新标准落地实施",
+          "url": "https://www.news.cn/20270101/d929be8f67c0494e8ea96ad99e1a3e38/c.html",
+          "date": "2027-01-01",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "6efffc6321ff00",
+          "source": "新华社",
+          "title": "商务部就美《2026年网联汽车安全法案》成法答问",
+          "url": "https://www.news.cn/legal/20270101/3c72be7d908e4505b033abf322d6ef63/c.html",
+          "date": "2027-01-01",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "65e7e991bd2175",
+          "source": "新华社",
+          "title": "回眸2026，那些难忘的“星月童话”",
+          "url": "https://www.news.cn/20270101/896b3616cd1b453e886ca110cc30ccb7/c.html",
           "date": "2027-01-01",
           "keyword": "综合时政"
         },
@@ -291853,6 +291985,14 @@
           "keyword": "综合时政"
         },
         {
+          "id": "cbeb4109f46846",
+          "source": "新华社",
+          "title": "在场丨在2026次列车上迎接2027",
+          "url": "https://www.news.cn/politics/20270101/a0bcb6572bbf4d8aa5a9ca0ccec8d8c9/c.html",
+          "date": "2027-01-01",
+          "keyword": "综合时政"
+        },
+        {
           "id": "da23c59f75ea2b",
           "source": "新华社",
           "title": "多彩活动 欢乐跨年",
@@ -291869,9 +292009,17 @@
           "keyword": "综合时政"
         },
         {
+          "id": "db7debbc4959e5",
+          "source": "新华社",
+          "title": "定格日照金山 在丽江赴一场雪山之约",
+          "url": "http://www.yn.news.cn/20270101/2b34096c912444329ef02d23cb7a5257/c.html",
+          "date": "2027-01-01",
+          "keyword": "综合时政"
+        },
+        {
           "id": "3770da7f46ad1e",
           "source": "新华社",
-          "title": "建军百年的第一缕晨光丨阳光灿烂在心头",
+          "title": "建军百年的第一缕晨光丨火箭军某部官兵、",
           "url": "https://www.news.cn/politics/20270101/6d87b9dea4f3489fa0f1d88990228f51/c.html",
           "date": "2027-01-01",
           "keyword": "综合时政"
@@ -291893,10 +292041,42 @@
           "keyword": "综合时政"
         },
         {
+          "id": "a461d36727fc01",
+          "source": "新华社",
+          "title": "新华社播发四篇学习快评",
+          "url": "https://www.news.cn/politics/leaders/20270101/88a303aee6ec423aa88e8b9618feca93/c.html",
+          "date": "2027-01-01",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "41c1545827234f",
+          "source": "新华社",
+          "title": "新华社权威快报丨我国2026年电影总票房为341.1亿元",
+          "url": "https://www.news.cn/politics/20270101/2ad9aa3ae3524385bc3169ce14d84372/c.html",
+          "date": "2027-01-01",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "3dfbea4b294df5",
+          "source": "新华社",
+          "title": "新年贺词里的2026",
+          "url": "https://www.news.cn/politics/leaders/20270101/5bac990210484b91b43bacb33b95feac/c.html",
+          "date": "2027-01-01",
+          "keyword": "综合时政"
+        },
+        {
           "id": "d91f557c1226b9",
           "source": "新华社",
           "title": "权威快报丨我国2026年电影总票房为341.1亿元",
           "url": "https://www.news.cn/20270101/471562fda8844794aaa86083f9d18d92/c.html",
+          "date": "2027-01-01",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "0d501aa0f6ac61",
+          "source": "新华社",
+          "title": "法国发生新年篝火爆燃致20人受伤",
+          "url": "https://www.news.cn/world/20270101/19de5eca08d14a218f2608eafe1023e9/c.html",
           "date": "2027-01-01",
           "keyword": "综合时政"
         },
@@ -291925,6 +292105,14 @@
           "keyword": "综合时政"
         },
         {
+          "id": "5e46711a92d2b0",
+          "source": "新华社",
+          "title": "特朗普称暂无对伊朗“迫在眉睫”的行动计划",
+          "url": "https://www.news.cn/world/20270101/21a79252ff4f4ef0a16128e3ee6e07b8/c.html",
+          "date": "2027-01-01",
+          "keyword": "综合时政"
+        },
+        {
           "id": "2e3a08e143910f",
           "source": "新华社",
           "title": "登高岗什卡，踏雪迎新年",
@@ -291949,10 +292137,10 @@
           "keyword": "综合时政"
         },
         {
-          "id": "1002565cdbabde",
+          "id": "262d27631b77eb",
           "source": "新华社",
-          "title": "西昭高速通车 大凉山腹地添川滇大通道",
-          "url": "https://www.news.cn/20270101/a61c7b1436024c57a201d3af449e78fc/c.html",
+          "title": "观唐摹《万岁通天帖》 赴千年笔墨之约",
+          "url": "https://www.news.cn/politics/20270101/d0dbc95fe9684ab09c555d12cdf14fb7/c.html",
           "date": "2027-01-01",
           "keyword": "综合时政"
         },
@@ -291965,10 +292153,42 @@
           "keyword": "综合时政"
         },
         {
+          "id": "d813be3b640b67",
+          "source": "新华社",
+          "title": "铁路12306优化候补购票功能",
+          "url": "https://www.news.cn/politics/20270101/9f95326996d34b55af9f8ed8b5638e9c/c.html",
+          "date": "2027-01-01",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "696c23c6fed8dd",
+          "source": "新华社",
+          "title": "长春大冬会火炬传递启动",
+          "url": "https://www.news.cn/sports/20270101/cfb0e5740ea9405993cb17d7277595e3/c.html",
+          "date": "2027-01-01",
+          "keyword": "综合时政"
+        },
+        {
           "id": "7a285c6afa4f68",
           "source": "新华社",
           "title": "阿巴斯承诺巴勒斯坦2027年举行总统和立法委员会选举",
           "url": "https://www.news.cn/20270101/53b5e8f0994a44b4adca4fa149b8d8be/c.html",
+          "date": "2027-01-01",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "7cec704e0cba29",
+          "source": "新华社",
+          "title": "零下十度，天安门广场这一幕让人热血沸腾",
+          "url": "https://www.news.cn/local/20270101/58baa55873a4405098d983abf4e5f47f/c.html",
+          "date": "2027-01-01",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "e930598e2e4af2",
+          "source": "新华社",
+          "title": "高速通到大凉山深处的三河村",
+          "url": "https://www.news.cn/20270101/4d34bbee6b034d239f2d8c5b52b3c8be/c.html",
           "date": "2027-01-01",
           "keyword": "综合时政"
         }
@@ -291978,65 +292198,65 @@
           "source": "新闻联播",
           "status": "error",
           "count": 0,
-          "duration": 7.7,
+          "duration": 36.6,
           "message": "404 Client Error: Not Found for url: https://tv.cctv.com/lm/xwlb/day/20270101.shtml"
         },
         {
           "source": "人民日报",
           "status": "ok",
           "count": 17,
-          "duration": 2.0
+          "duration": 3.1
         },
         {
           "source": "新华社",
           "status": "ok",
-          "count": 36,
-          "duration": 2.0
+          "count": 57,
+          "duration": 5.4
         },
         {
           "source": "半月谈",
           "status": "ok",
-          "count": 0,
-          "duration": 10.2
+          "count": 1,
+          "duration": 15.5
         },
         {
           "source": "求是",
           "status": "ok",
-          "count": 0,
-          "duration": 6.3
+          "count": 2,
+          "duration": 6.2
         },
         {
           "source": "光明日报",
           "status": "ok",
           "count": 24,
-          "duration": 1.2
+          "duration": 2.2
         },
         {
           "source": "南方周末",
           "status": "ok",
           "count": 0,
-          "duration": 14.0
+          "duration": 14.9
         },
         {
           "source": "学习强国",
           "status": "ok",
-          "count": 0,
-          "duration": 2.3
+          "count": 1,
+          "duration": 3.3
         },
         {
           "source": "中国政府网",
           "status": "ok",
-          "count": 0,
-          "duration": 7.2
+          "count": 2,
+          "duration": 10.0
         },
         {
           "source": "广东发布",
           "status": "ok",
           "count": 2,
-          "duration": 18.3
+          "duration": 22.5
         }
       ]
     }
   ],
-  "generatedAt": "2027-01-01T10:32:19+08:00"
+  "generatedAt": "2027-01-01T12:57:21+08:00"
 }
