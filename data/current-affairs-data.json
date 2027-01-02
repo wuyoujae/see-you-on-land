@@ -293306,7 +293306,216 @@
           "duration": 23.7
         }
       ]
+    },
+    {
+      "date": "2027-01-03",
+      "keyword": "东地区有关国",
+      "keywords": [
+        {
+          "name": "东地区有关国",
+          "count": 2
+        },
+        {
+          "name": "中东地区有关",
+          "count": 2
+        },
+        {
+          "name": "中国公民加强",
+          "count": 2
+        },
+        {
+          "name": "公民加强安全",
+          "count": 2
+        },
+        {
+          "name": "关国家中国公",
+          "count": 2
+        },
+        {
+          "name": "加强安全防范",
+          "count": 2
+        },
+        {
+          "name": "区有关国家中",
+          "count": 2
+        },
+        {
+          "name": "国公民加强安",
+          "count": 2
+        }
+      ],
+      "articles": [
+        {
+          "id": "363f2b75bb1535",
+          "source": "新华社",
+          "title": "外交部提醒在中东地区有关国家中国公民加强安全防范",
+          "url": "https://www.news.cn/20270103/c568d87e435641579169678a6b1bbad2/c.html",
+          "date": "2027-01-03",
+          "keyword": "东地区有关国"
+        },
+        {
+          "id": "2cbc5d09d2148d",
+          "source": "新华社",
+          "title": "提醒在中东地区有关国家中国公民加强安全防范",
+          "url": "https://www.news.cn/world/20270103/f9923d08a1304621822984964f445940/c.html",
+          "date": "2027-01-03",
+          "keyword": "东地区有关国"
+        },
+        {
+          "id": "1dc1cd33df78b7",
+          "source": "新华社",
+          "title": "一艘油轮在阿联酋富查伊拉附近海域遇袭起火",
+          "url": "https://www.news.cn/20270103/2f8bd237c7914adda3765f09265a1ff4/c.html",
+          "date": "2027-01-03",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "d074e0ad7f37f7",
+          "source": "新华社",
+          "title": "伊朗德黑兰至马什哈德铁路遭袭后恢复运行",
+          "url": "https://www.news.cn/20270103/e0968ce57aa54ea095506c638b0d1668/c.html",
+          "date": "2027-01-03",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "4db92c4d42b5e0",
+          "source": "新华社",
+          "title": "伊朗武装部队发言人：最高领袖下令继续打击美以目标",
+          "url": "https://www.news.cn/20270103/8f6e17abd9aa402283c8e2bdd26353cd/c.html",
+          "date": "2027-01-03",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "536ef2fb830392",
+          "source": "新华社",
+          "title": "伊朗称打击8艘“违规”船只",
+          "url": "https://www.news.cn/20270103/d0b3942832db497d9710be7f6b9dba73/c.html",
+          "date": "2027-01-03",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "ad546815606e33",
+          "source": "新华社",
+          "title": "在港澳台同胞和海外侨胞中引发热烈反响",
+          "url": "https://www.news.cn/politics/leaders/20270103/d80557f278554b7a949bbd9e05d523aa/c.html",
+          "date": "2027-01-03",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "0c335689d0afac",
+          "source": "新华社",
+          "title": "本轮美以伊交锋有何特点",
+          "url": "https://www.news.cn/world/20270103/98b9252e083a4a8b989ae45ed03aeb36/c.html",
+          "date": "2027-01-03",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "0748d5bb9c6071",
+          "source": "新华社",
+          "title": "泽连斯基与特朗普讨论俄乌第三轮停火问题",
+          "url": "https://www.news.cn/20270103/88167125d2224cb193851b81786a3832/c.html",
+          "date": "2027-01-03",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "330921d5b6c159",
+          "source": "新华社",
+          "title": "特朗普称美军将继续对伊朗展开军事行动",
+          "url": "https://www.news.cn/world/20270103/c93d53b061534ae2be509f163c1d1c0d/c.html",
+          "date": "2027-01-03",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "c8987a40ac211c",
+          "source": "新华社",
+          "title": "白宫称美多个使馆在伊朗反击中受损",
+          "url": "https://www.news.cn/20270103/e92a67a251674e6586726abea07a70bc/c.html",
+          "date": "2027-01-03",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "8e57b8047b5d3c",
+          "source": "新华社",
+          "title": "美军披露 打击伊朗细节",
+          "url": "https://www.news.cn/world/20270103/bdeee89136f746a7bfc89a4504d3b54e/c.html",
+          "date": "2027-01-03",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "fca43c3709f594",
+          "source": "新华社",
+          "title": "阿联酋国防部：伊朗导弹等袭击致1死14伤",
+          "url": "https://www.news.cn/20270103/9c39b760d4624bfeb4b4030cf429e2e7/c.html",
+          "date": "2027-01-03",
+          "keyword": "综合时政"
+        }
+      ],
+      "sourceStatus": [
+        {
+          "source": "新闻联播",
+          "status": "error",
+          "count": 0,
+          "duration": 6.9,
+          "message": "404 Client Error: Not Found for url: https://tv.cctv.com/lm/xwlb/day/20270103.shtml"
+        },
+        {
+          "source": "人民日报",
+          "status": "error",
+          "count": 0,
+          "duration": 5.9,
+          "message": "404 Client Error: Not Found for url: https://paper.people.com.cn/rmrb/pc/layout/202701/03/node_01.html"
+        },
+        {
+          "source": "新华社",
+          "status": "ok",
+          "count": 13,
+          "duration": 2.5
+        },
+        {
+          "source": "半月谈",
+          "status": "ok",
+          "count": 0,
+          "duration": 23.8
+        },
+        {
+          "source": "求是",
+          "status": "ok",
+          "count": 0,
+          "duration": 5.8
+        },
+        {
+          "source": "光明日报",
+          "status": "error",
+          "count": 0,
+          "duration": 5.0,
+          "message": "404 Client Error: Not Found for url: https://epaper.gmw.cn/gmrb/html/layout/202701/03/node_01.html"
+        },
+        {
+          "source": "南方周末",
+          "status": "ok",
+          "count": 0,
+          "duration": 17.1
+        },
+        {
+          "source": "学习强国",
+          "status": "ok",
+          "count": 0,
+          "duration": 3.1
+        },
+        {
+          "source": "中国政府网",
+          "status": "ok",
+          "count": 0,
+          "duration": 20.6
+        },
+        {
+          "source": "广东发布",
+          "status": "ok",
+          "count": 0,
+          "duration": 34.4
+        }
+      ]
     }
   ],
-  "generatedAt": "2027-01-02T19:55:05+08:00"
+  "generatedAt": "2027-01-03T01:48:58+08:00"
 }
