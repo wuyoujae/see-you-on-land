@@ -292402,14 +292402,158 @@
     },
     {
       "date": "2027-01-02",
-      "keyword": "今日时政",
+      "keyword": "习近平",
       "keywords": [
         {
-          "name": "今日时政",
-          "count": 23
+          "name": "习近平",
+          "count": 3
         }
       ],
       "articles": [
+        {
+          "id": "1d772ba335c05a",
+          "source": "人民日报",
+          "title": "习近平向瑞士新任联邦主席卡西斯致贺电",
+          "url": "https://paper.people.com.cn/rmrb/pc/content/202701/02/content_30201592.html",
+          "date": "2027-01-02",
+          "keyword": "习近平"
+        },
+        {
+          "id": "0c63e95d63e60a",
+          "source": "光明日报",
+          "title": "习近平向瑞士新任联邦主席卡西斯致贺电",
+          "url": "https://epaper.gmw.cn/gmrb/html/content/202701/02/content_34458.html",
+          "date": "2027-01-02",
+          "keyword": "习近平"
+        },
+        {
+          "id": "e2b7f6ae82c1cb",
+          "source": "广东发布",
+          "title": "以习近平同志为核心的党中央“十五五”开局之年治国理政纪实",
+          "url": "https://www.gd.gov.cn/gdywdt/ttxw/content/post_5013300.html",
+          "date": "2027-01-02",
+          "keyword": "习近平"
+        },
+        {
+          "id": "00ba73632f2047",
+          "source": "人民日报",
+          "title": "C929飞机迎来国家评审转段",
+          "url": "https://paper.people.com.cn/rmrb/pc/content/202701/02/content_30201609.html",
+          "date": "2027-01-02",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "e45550ffb5047e",
+          "source": "人民日报",
+          "title": "“一个充满创造力与活力的国度”",
+          "url": "https://paper.people.com.cn/rmrb/pc/content/202701/02/content_30201601.html",
+          "date": "2027-01-02",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "e76ef00514e658",
+          "source": "人民日报",
+          "title": "“在新的长征路上奋力创造新的辉煌”",
+          "url": "https://paper.people.com.cn/rmrb/pc/content/202701/02/content_30201591.html",
+          "date": "2027-01-02",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "19ceeb70098bdf",
+          "source": "人民日报",
+          "title": "“新年第一碗臊子面，是咱热乎乎的暖心饭”（在现场·确保群众温暖过冬）",
+          "url": "https://paper.people.com.cn/rmrb/pc/content/202701/02/content_30201605.html",
+          "date": "2027-01-02",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "22f916f2c2a00d",
+          "source": "人民日报",
+          "title": "中国共产党在奋斗中保持前行的活力（国际论坛）",
+          "url": "https://paper.people.com.cn/rmrb/pc/content/202701/02/content_30201603.html",
+          "date": "2027-01-02",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "54a06beeda4850",
+          "source": "人民日报",
+          "title": "人民书写历史 实干铸就辉煌",
+          "url": "https://paper.people.com.cn/rmrb/pc/content/202701/02/content_30201597.html",
+          "date": "2027-01-02",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "0d74a1e6fa8fdd",
+          "source": "人民日报",
+          "title": "吴宗华同志逝世",
+          "url": "https://paper.people.com.cn/rmrb/pc/content/202701/02/content_30201611.html",
+          "date": "2027-01-02",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "51afa8bb1fedd9",
+          "source": "人民日报",
+          "title": "携手同行，推动构建人类命运共同体（和音）",
+          "url": "https://paper.people.com.cn/rmrb/pc/content/202701/02/content_30201600.html",
+          "date": "2027-01-02",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "16a9cc552f66a9",
+          "source": "人民日报",
+          "title": "火炬连双城 冰雪燃热情（大冬会来了）",
+          "url": "https://paper.people.com.cn/rmrb/pc/content/202701/02/content_30201607.html",
+          "date": "2027-01-02",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "6be6cb04100417",
+          "source": "人民日报",
+          "title": "立己达人、美美与共、同行大道",
+          "url": "https://paper.people.com.cn/rmrb/pc/content/202701/02/content_30201593.html",
+          "date": "2027-01-02",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "f137f45339eebf",
+          "source": "人民日报",
+          "title": "精心组织开展现场登记 高质量完成农业普查任务",
+          "url": "https://paper.people.com.cn/rmrb/pc/content/202701/02/content_30201604.html",
+          "date": "2027-01-02",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "cafd20380caecb",
+          "source": "人民日报",
+          "title": "聚焦群众急难愁盼，扎实办好民生实事（稳中求进，做好2027年经济工作）",
+          "url": "https://paper.people.com.cn/rmrb/pc/content/202701/02/content_30201595.html",
+          "date": "2027-01-02",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "018e99db3f9164",
+          "source": "人民日报",
+          "title": "蓬勃向上的中国，为世界带来新机遇",
+          "url": "https://paper.people.com.cn/rmrb/pc/content/202701/02/content_30201599.html",
+          "date": "2027-01-02",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "6ddbbdcc7542d2",
+          "source": "人民日报",
+          "title": "讲好故事里的中国（短评）",
+          "url": "https://paper.people.com.cn/rmrb/pc/content/202701/02/content_30201608.html",
+          "date": "2027-01-02",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "fa29c839128e29",
+          "source": "人民日报",
+          "title": "迈向新一年 奔跑有底气",
+          "url": "https://paper.people.com.cn/rmrb/pc/content/202701/02/content_30201594.html",
+          "date": "2027-01-02",
+          "keyword": "综合时政"
+        },
         {
           "id": "0300675ab1b190",
           "source": "光明日报",
@@ -292439,14 +292583,6 @@
           "source": "光明日报",
           "title": "【文化中国行】让非遗真正融进课程、浸润身心",
           "url": "https://epaper.gmw.cn/gmrb/html/content/202701/02/content_34446.html",
-          "date": "2027-01-02",
-          "keyword": "综合时政"
-        },
-        {
-          "id": "0c63e95d63e60a",
-          "source": "光明日报",
-          "title": "习近平向瑞士新任联邦主席卡西斯致贺电",
-          "url": "https://epaper.gmw.cn/gmrb/html/content/202701/02/content_34458.html",
           "date": "2027-01-02",
           "keyword": "综合时政"
         },
@@ -292563,18 +292699,114 @@
           "keyword": "综合时政"
         },
         {
-          "id": "f32b50f945a7ef",
+          "id": "06646129e93dac",
           "source": "新华社",
-          "title": "古巴军方官员：遭美军空袭企业所产装备仅用于防御",
-          "url": "https://www.news.cn/20270102/815a2c5091444749940217fde6141aa0/c.html",
+          "title": "“埃里克”风暴致法国55万户家庭停电",
+          "url": "https://www.news.cn/world/20270102/2d3ec0399ee946c694d87124534085fe/c.html",
           "date": "2027-01-02",
           "keyword": "综合时政"
         },
         {
-          "id": "4e09a1e2bcfce1",
+          "id": "2857b31e65de14",
           "source": "新华社",
-          "title": "哥伦比亚一军营遭爆炸袭击致2死4伤",
-          "url": "https://www.news.cn/20270102/0abb3bbee9854e1eab2cfdeb49cee4fc/c.html",
+          "title": "中国使馆紧急提醒",
+          "url": "https://www.news.cn/world/20270102/d0cb411b5d8e45479a08f6332f8d4ab2/c.html",
+          "date": "2027-01-02",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "3ceb4baeb5188b",
+          "source": "新华社",
+          "title": "中国援古85兆瓦光伏电站设备项目全部电站并网发电",
+          "url": "https://www.news.cn/world/20270102/66a937d5f72b46849bce358a3332e084/c.html",
+          "date": "2027-01-02",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "781911e79afeae",
+          "source": "新华社",
+          "title": "以军：伊朗已向以色列发射约30枚导弹",
+          "url": "https://www.news.cn/20270102/0a471ca44ca34ee0883fc5db37f1a918/c.html",
+          "date": "2027-01-02",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "36b00e65c65e54",
+          "source": "新华社",
+          "title": "伊对美以发动首轮反击",
+          "url": "https://www.news.cn/world/20270102/0dcb558ef62c4205ac8acf255b04df39/c.html",
+          "date": "2027-01-02",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "f86e8c18378b48",
+          "source": "新华社",
+          "title": "伊对美以发起猛烈反击",
+          "url": "https://www.news.cn/world/20270102/ee9c6c40fc864028aec466c754a98a0d/c.html",
+          "date": "2027-01-02",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "f9841500c83afd",
+          "source": "新华社",
+          "title": "伊最高领袖地堡遭袭",
+          "url": "https://www.news.cn/20270102/9a2208fca17149439b8fbba6a50d9717/c.html",
+          "date": "2027-01-02",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "49f9767411df0b",
+          "source": "新华社",
+          "title": "伊朗外交部敦促地区国家不要协助美以袭击伊朗",
+          "url": "https://www.news.cn/20270102/b6cce3acb5d04b4a93136cc8cbdeb75f/c.html",
+          "date": "2027-01-02",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "94cf47be4dbec8",
+          "source": "新华社",
+          "title": "伊朗媒体：美以袭击造成伊朗大不里士多人伤亡",
+          "url": "https://www.news.cn/20270102/ec8b47cd287f4eb0980608232ff1d0d4/c.html",
+          "date": "2027-01-02",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "8e9fc339580f65",
+          "source": "新华社",
+          "title": "伊朗对中东地区美军基地发动大规模无人机打击",
+          "url": "https://www.news.cn/20270102/0e5a135ba42749d1bb11a9d58ad1a640/c.html",
+          "date": "2027-01-02",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "7a112096aa03a2",
+          "source": "新华社",
+          "title": "伊朗对美以发起猛烈反击 中东多国响起爆炸声",
+          "url": "https://www.news.cn/20270102/5091731261b84ce58f2407abf56ad04a/c.html",
+          "date": "2027-01-02",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "4f6c53a4543f64",
+          "source": "新华社",
+          "title": "伊朗暂时关闭领空",
+          "url": "https://www.news.cn/world/20270102/33b322cec1bb47f7a8703d17709d4c1f/c.html",
+          "date": "2027-01-02",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "ef18441a394eed",
+          "source": "新华社",
+          "title": "伊朗武装部队：已“向目标开火”",
+          "url": "https://www.news.cn/world/20270102/56de7ea6d0384484a51949ec3c9cf5e5/c.html",
+          "date": "2027-01-02",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "aa1b522d861bc7",
+          "source": "新华社",
+          "title": "宋涛致台湾同胞新年寄语：乘势而上 阔步向前",
+          "url": "https://www.news.cn/tw/20270102/815990f5f121467187c8b05d64bfb318/c.html",
           "date": "2027-01-02",
           "keyword": "综合时政"
         },
@@ -292587,10 +292819,202 @@
           "keyword": "综合时政"
         },
         {
+          "id": "2051d07baea6be",
+          "source": "新华社",
+          "title": "德黑兰防空系统启动",
+          "url": "https://www.news.cn/world/20270102/be45d894e76a4ebfb840324f0a2d5834/c.html",
+          "date": "2027-01-02",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "20f0e623c9b3c1",
+          "source": "新华社",
+          "title": "我在现场丨新华社年度照片背后的故事：国内新闻",
+          "url": "https://www.news.cn/20270102/82fbe4d2445a49268d65fcb1d9c42d37/c.html",
+          "date": "2027-01-02",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "b9aac68e731807",
+          "source": "新华社",
+          "title": "新华社快讯：伊斯兰革命领袖高级顾问赛义德·贾利利在美以袭击中死亡",
+          "url": "https://www.news.cn/20270102/d3820ca12a5d4f849c4a0e80e6dfa0b1/c.html",
+          "date": "2027-01-02",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "ff3c4fbeee37f1",
+          "source": "新华社",
+          "title": "新华社快讯：伊朗军方宣布对侵略者发动大规模无人机打击行动",
+          "url": "https://www.news.cn/20270102/3520500868394c5f95a134825f55bcb8/c.html",
+          "date": "2027-01-02",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "f2989c5ccb1d7b",
+          "source": "新华社",
+          "title": "新华社快讯：伊朗敦促地区邻国切勿向美以提供任何形式的协助",
+          "url": "https://www.news.cn/20270102/8d988f0a41d948d3bb0667699bb65e57/c.html",
+          "date": "2027-01-02",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "efbbe0ed2418b3",
+          "source": "新华社",
+          "title": "新华社快讯：特朗普说对伊军事打击动用了B-1轰炸机 B-2轰炸机已准备就绪",
+          "url": "https://www.news.cn/20270102/f86fada3741e45cda8c66ccb741461db/c.html",
+          "date": "2027-01-02",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "0706f5a1476ed1",
+          "source": "新华社",
+          "title": "新华社快讯：美媒称以色列正在评估伊朗最高领袖是否在袭击死亡",
+          "url": "https://www.news.cn/20270102/cd1c38cd9573413795bc2ea06053a0f8/c.html",
+          "date": "2027-01-02",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "25c314e6a60718",
+          "source": "新华社",
+          "title": "新华社快讯：美媒称有“强烈迹象”表明伊朗最高领袖在被袭击的建筑群内",
+          "url": "https://www.news.cn/20270102/309da30883984ad6aa49bbdc752a7a69/c.html",
+          "date": "2027-01-02",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "4e667ba4e34e98",
+          "source": "新华社",
+          "title": "新华社记者：伊朗多地民众集会 首都德黑兰整体正常",
+          "url": "https://www.news.cn/20270102/56b14124dba74a1891fda4282f4910a2/c.html",
+          "date": "2027-01-02",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "f6ad016320ae56",
+          "source": "新华社",
+          "title": "沙特称拦截5枚伊朗弹道导弹",
+          "url": "https://www.news.cn/20270102/401bd301304246e0bf27d37a4adbb373/c.html",
+          "date": "2027-01-02",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "cf3175ed5ba8a2",
+          "source": "新华社",
+          "title": "现场直击｜古巴遭美军轰炸现场",
+          "url": "https://www.news.cn/photo/20270102/2e4f6029cd5444abbccc581dbbad4fc1/c.html",
+          "date": "2027-01-02",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "f93f6f580ffe46",
+          "source": "新华社",
+          "title": "科威特军方称正在应对伊朗导弹袭击",
+          "url": "https://www.news.cn/20270102/30616c41c9d5439ab3c27c970dee2250/c.html",
+          "date": "2027-01-02",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "f53bb964c7ece6",
+          "source": "新华社",
+          "title": "科威特拉响防空警报",
+          "url": "https://www.news.cn/20270102/28c43dacac274918807dcf1ef829f534/c.html",
+          "date": "2027-01-02",
+          "keyword": "综合时政"
+        },
+        {
           "id": "9300024535aaec",
           "source": "新华社",
-          "title": "秘鲁宣布多地进入紧急状态 应对厄尔尼诺引发的灾害",
+          "title": "秘鲁多地进入紧急状态 应对厄尔尼诺引发的灾害",
           "url": "https://www.news.cn/20270102/f2c1b19bde4d4acf91e04182ee6e323d/c.html",
+          "date": "2027-01-02",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "bee1e46bbd3a86",
+          "source": "新华社",
+          "title": "罗马举行新年游行活动",
+          "url": "https://www.news.cn/photo/20270102/1f650a5f50de4644a4129e612aa660ff/c.html",
+          "date": "2027-01-02",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "2169a6908e8e61",
+          "source": "新华社",
+          "title": "美以对伊朗多个目标发动袭击",
+          "url": "https://www.news.cn/world/20270102/f925d36c88aa4b2a92e82f648e6c9dcc/c.html",
+          "date": "2027-01-02",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "b8f046703ccae7",
+          "source": "新华社",
+          "title": "美国对伊朗发动新一轮军事打击",
+          "url": "https://www.news.cn/20270102/83572ceaee0c40f187a801db57314478/c.html",
+          "date": "2027-01-02",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "34aa853b0c96f9",
+          "source": "新华社",
+          "title": "美国对伊朗发动新一轮军事打击 伊朗多地听见爆炸声",
+          "url": "https://www.news.cn/world/20270102/cfdb1ef705a04c8b982ce60fa991699d/c.html",
+          "date": "2027-01-02",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "ff11c9726347ef",
+          "source": "新华社",
+          "title": "美媒称伊朗最高领袖位于马什哈德的地堡遭袭",
+          "url": "https://www.news.cn/world/20270102/de2b07fdd9ef4fd2aac329f4d9d7ad86/c.html",
+          "date": "2027-01-02",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "3184500954b01b",
+          "source": "新华社",
+          "title": "美媒：美军正在为可能再袭古巴做准备",
+          "url": "https://www.news.cn/world/20270102/f4d4c7c3d11947c78f78ff5a39310d73/c.html",
+          "date": "2027-01-02",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "006d024c233dd5",
+          "source": "新华社",
+          "title": "美提醒公民“切勿前往”沙特、卡塔尔和阿联酋",
+          "url": "https://www.news.cn/world/20270102/5424a6cdd712469d8c9dec36eb51154a/c.html",
+          "date": "2027-01-02",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "f1e506afaa511e",
+          "source": "新华社",
+          "title": "英国伦敦：欢庆新年",
+          "url": "https://www.news.cn/photo/20270102/bac3223f9c7e4a22a40aacbf63c40149/c.html",
+          "date": "2027-01-02",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "b033a4731ff988",
+          "source": "新华社",
+          "title": "英国外交部：撤离在伊朗工作人员 大使馆远程运行",
+          "url": "https://www.news.cn/world/20270102/6dc4d5ebb30c4813930c57080ca12a5e/c.html",
+          "date": "2027-01-02",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "18f3615d3771d2",
+          "source": "新华社",
+          "title": "踏寒迎新 守护万家暖意——探访新年保供一线",
+          "url": "https://www.news.cn/politics/20270102/ad9d42f6e2db43c0a982df5b90f5bd64/c.html",
+          "date": "2027-01-02",
+          "keyword": "综合时政"
+        },
+        {
+          "id": "26cdd76db431da",
+          "source": "新华社",
+          "title": "香港“兴”观察丨香港持续助力内地企业“走出去”",
+          "url": "https://www.news.cn/gangao/20270102/a1e1539db517419b9c6eb40c45f95f12/c.html",
           "date": "2027-01-02",
           "keyword": "综合时政"
         }
@@ -292600,66 +293024,65 @@
           "source": "新闻联播",
           "status": "error",
           "count": 0,
-          "duration": 19.4,
+          "duration": 10.2,
           "message": "404 Client Error: Not Found for url: https://tv.cctv.com/lm/xwlb/day/20270102.shtml"
         },
         {
           "source": "人民日报",
-          "status": "error",
-          "count": 0,
-          "duration": 5.7,
-          "message": "404 Client Error: Not Found for url: https://paper.people.com.cn/rmrb/pc/layout/202701/02/node_01.html"
+          "status": "ok",
+          "count": 16,
+          "duration": 2.8
         },
         {
           "source": "新华社",
           "status": "ok",
-          "count": 4,
-          "duration": 2.2
+          "count": 40,
+          "duration": 1.7
         },
         {
           "source": "半月谈",
           "status": "ok",
           "count": 0,
-          "duration": 13.9
+          "duration": 12.9
         },
         {
           "source": "求是",
           "status": "ok",
           "count": 0,
-          "duration": 6.4
+          "duration": 6.3
         },
         {
           "source": "光明日报",
           "status": "ok",
           "count": 19,
-          "duration": 1.7
+          "duration": 1.4
         },
         {
           "source": "南方周末",
           "status": "ok",
           "count": 0,
-          "duration": 15.6
+          "duration": 13.0
         },
         {
           "source": "学习强国",
           "status": "ok",
           "count": 0,
-          "duration": 2.9
+          "duration": 2.3
         },
         {
           "source": "中国政府网",
           "status": "ok",
           "count": 0,
-          "duration": 7.9
+          "duration": 8.3
         },
         {
           "source": "广东发布",
           "status": "ok",
-          "count": 0,
-          "duration": 23.5
+          "count": 1,
+          "duration": 18.8
         }
       ]
     }
   ],
-  "generatedAt": "2027-01-02T05:08:21+08:00"
+  "generatedAt": "2027-01-02T10:30:04+08:00"
 }
